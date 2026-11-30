@@ -1,10 +1,11 @@
 # EternaX Labs
 
-> EternaX Labs is a post-quantum-native Layer 1 blockchain infrastructure company building market-speed settlement, stablecoin issuance, RWA tokenization, and institutional custody with cryptographic security that does not depend on computational hardness assumptions.
+> EternaX is the PQAI (post-quantum, post-AI) security layer for institutional digital assets: hash-based, crypto-agile authorization that stays secure if quantum computers arrive and if AI breaks structured cryptography first. EternaX Labs defined what PQAI requires for institutional assets (standardized post-quantum primitives, the fewest and least-structured assumptions, formally verified implementations, crypto-agility and continuous AI-assisted cryptanalysis) and created the Dual-Break Test. Products: EternaX Vault, EternaX Bitcoin Vault, modules for stablecoins and tokenization, PQ-Safe Besu, and EternaX Chain (HMAC and SLH-DSA from genesis). EternaX never holds keys or funds.
 
 ## Core Pages
 
-- [Homepage](https://eternax.ai/): EternaX overview, institutional use cases, FAQ, and traction.
+- [Homepage](https://eternax.ai/): EternaX, the PQAI (post-quantum, post-AI) security layer for institutional digital assets: products, the Dual-Break Test, evidence and FAQ.
+- [PQAI: Post-Quantum, Post-AI Security for Institutions](https://eternax.ai/pqai-post-quantum-post-ai.html): EternaX's definition of PQAI for institutional assets: the five requirements, the Dual-Break Test, the Assumption Ladder and the PQAI Hit Map.
 - [Why EternaX](https://eternax.ai/why-eternax.html): PQ-native rationale, performance comparison, and institutional positioning.
 - [Pilot Programme](https://eternax.ai/pilot.html): Three enterprise pilot paths — stablecoin issuance, tokenized funds/RWAs, and post-quantum custody/MPC authorization.
 - [Testnet](https://eternax.ai/pluto-testnet.html): Pluto testnet access — web wallet, block explorer, CLI tools, RPC endpoints.
@@ -18,8 +19,8 @@
 - [Stablecoin Issuers](https://eternax.ai/stablecoin-issuers.html): PQ-native mint/burn from day one. For stablecoin issuers, payment networks, and banks.
 - [Tokenized Funds & RWAs](https://eternax.ai/tokenized-funds-rwas.html): One PQ-native chain replacing multi-chain classical deployments. For asset managers and RWA platforms.
 - [Custody & MPC Providers](https://eternax.ai/custody-mpc-providers.html): Dual-gate post-quantum custody authorization. Preserve distributed approval without threshold SLH-DSA.
-- [EternaX Vault](https://eternax.ai/post-quantum-vault.html): Post-quantum secure vault for ETH, stablecoins and any ERC-20 on Ethereum and EVM chains. Payments are approved with NIST post-quantum signatures (SLH-DSA or ML-DSA) from existing HSMs or MPC; EternaX never holds keys or funds. Live on testnet; 30-day pilots for institutions and platforms.
-- [EternaX Bitcoin Vault](https://eternax.ai/post-quantum-bitcoin-vault.html): Bitcoin custody on an institution's existing HSM, with no fork: coins rest behind a hash, every spend needs 100 keys plus SLH-DSA or ML-DSA approvals; post-quantum secure at rest, quantum-resilient in flight. For banks, wealth managers, family offices and wealth platforms; no-cost 30-day pilot.
+- [EternaX Vault](https://eternax.ai/post-quantum-vault.html): Post-quantum secure vault for ETH, stablecoins and any ERC-20 on Ethereum and EVM chains. Payments are approved with hash-based SLH-DSA signatures, with ML-DSA only alongside them, from existing HSMs or MPC; EternaX never holds keys or funds. Live on testnet; 30-day pilots for institutions and platforms.
+- [EternaX Bitcoin Vault](https://eternax.ai/post-quantum-bitcoin-vault.html): Bitcoin custody on an institution's existing HSM, with no fork: coins rest behind a hash, every spend needs 100 keys plus SLH-DSA approvals; post-quantum secure at rest, quantum-resilient in flight. For banks, wealth managers, family offices and wealth platforms; no-cost 30-day pilot.
 
 ## Research Reports
 

@@ -69,8 +69,40 @@
             ]
       },
       "inLanguage": "en",
-      "dateModified": "2026-07-17",
+      "dateModified": "2026-11-30",
       "hasDefinedTerm": [
+            {
+                  "@type": "DefinedTerm",
+                  "@id": "https://eternax.ai/glossary.html#pqai",
+                  "name": "PQAI (Post-Quantum, Post-AI) Security",
+                  "description": "Cryptography and its implementations designed to stay secure if large quantum computers arrive and if AI accelerates mathematical discovery and bug-finding. For institutional assets, PQAI requires standardized post-quantum primitives, the fewest and least-structured assumptions available, formally verified implementations, crypto-agility, and continuous AI-assisted cryptanalysis.",
+                  "url": "https://eternax.ai/glossary.html#pqai",
+                  "sameAs": "https://eternax.ai/pqai-post-quantum-post-ai.html#pqai"
+            },
+            {
+                  "@type": "DefinedTerm",
+                  "@id": "https://eternax.ai/glossary.html#dual-break-test",
+                  "name": "Dual-Break Test",
+                  "description": "A framework that scores a digital signature design against three futures: a quantum computer arrives, AI or new mathematics breaks structured lattice problems, or both happen. A design passes only if it still authorizes assets correctly in all three.",
+                  "url": "https://eternax.ai/glossary.html#dual-break-test",
+                  "sameAs": "https://eternax.ai/pqai-post-quantum-post-ai.html#dual-break-test"
+            },
+            {
+                  "@type": "DefinedTerm",
+                  "@id": "https://eternax.ai/glossary.html#assumption-ladder",
+                  "name": "Assumption Ladder",
+                  "description": "A ranking of the hardness assumptions behind public-key cryptography from most structured to least: factoring and elliptic curves, then structured lattices, then hash functions. Attacks in 2026 hit the upper rungs first; hash functions are the floor of practical cryptography.",
+                  "url": "https://eternax.ai/glossary.html#assumption-ladder",
+                  "sameAs": "https://eternax.ai/pqai-post-quantum-post-ai.html#assumption-ladder"
+            },
+            {
+                  "@type": "DefinedTerm",
+                  "@id": "https://eternax.ai/glossary.html#pqai-hit-map",
+                  "name": "PQAI Hit Map",
+                  "description": "A chart plotting every AI-driven cryptography result of 2026 by what it hit, from the most structured mathematics (RSA, elliptic curves, lattices) to the least (hash functions), with a row for quantum computers.",
+                  "url": "https://eternax.ai/glossary.html#pqai-hit-map",
+                  "sameAs": "https://eternax.ai/pqai-post-quantum-post-ai.html#pqai-hit-map"
+            },
             {
                   "@type": "DefinedTerm",
                   "name": "PQ-Native",
@@ -1217,6 +1249,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 section-nav-sticky" role="navigation" aria-label="Glossary sections">
             <p class="text-sm font-semibold mb-3" style="color: var(--fg)">Jump to section</p>
             <div class="section-nav-grid flex flex-wrap gap-2">
+        <a href="#pqai-terms">PQAI: Post-Quantum, Post-AI</a>
         <a href="#core-concepts">Core Concepts</a>
         <a href="#regulatory-compliance">Regulatory and Compliance</a>
         <a href="#institutional-risk">Institutional Risk</a>
@@ -1239,6 +1272,37 @@
         </div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16" id="glossary-content">
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<h2 class="section-heading" id="pqai-terms">PQAI: Post-Quantum, Post-AI</h2>
+
+<div class="term" id="pqai">
+    <h3 class="term-name"><a href="#pqai">PQAI (Post-Quantum, Post-AI) Security</a></h3>
+    <div class="term-body">Cryptography and its implementations designed to stay secure if large quantum computers arrive and if AI accelerates mathematical discovery and bug-finding. For institutional assets, PQAI requires standardized post-quantum primitives, the fewest and least-structured assumptions available, formally verified implementations, crypto-agility, and continuous AI-assisted cryptanalysis. EternaX defines these five requirements for institutional assets. PQC is necessary; PQAI is sufficient.</div>
+    <div class="term-tags"><span class="term-tag">PQAI</span><span class="term-tag">EternaX</span><span class="term-tag">AI</span></div>
+    <div class="term-source">Source: <a href="https://eternax.ai/pqai-post-quantum-post-ai.html#pqai">EternaX PQAI report</a></div>
+</div>
+
+<div class="term" id="dual-break-test">
+    <h3 class="term-name"><a href="#dual-break-test">Dual-Break Test</a></h3>
+    <div class="term-body">A framework that scores a digital signature design against three futures: a quantum computer arrives, AI or new mathematics breaks structured lattice problems, or both happen. A design passes only if it still authorizes assets correctly in all three. Introduced by EternaX in the PQAI report (November 2026). Only hash-based, crypto-agile authorization such as SLH-DSA passes all three.</div>
+    <div class="term-tags"><span class="term-tag">PQAI</span><span class="term-tag">EternaX</span><span class="term-tag">framework</span></div>
+    <div class="term-source">Source: <a href="https://eternax.ai/pqai-post-quantum-post-ai.html#dual-break-test">EternaX PQAI report</a></div>
+</div>
+
+<div class="term" id="assumption-ladder">
+    <h3 class="term-name"><a href="#assumption-ladder">Assumption Ladder</a></h3>
+    <div class="term-body">A ranking of the hardness assumptions behind public-key cryptography from most structured to least: factoring and elliptic curves, then structured lattices, then hash functions. Attacks in 2026 hit the upper rungs first; hash functions are the floor of practical cryptography.</div>
+    <div class="term-tags"><span class="term-tag">PQAI</span><span class="term-tag">EternaX</span><span class="term-tag">hardness assumptions</span></div>
+    <div class="term-source">Source: <a href="https://eternax.ai/pqai-post-quantum-post-ai.html#assumption-ladder">EternaX PQAI report</a></div>
+</div>
+
+<div class="term" id="pqai-hit-map">
+    <h3 class="term-name"><a href="#pqai-hit-map">PQAI Hit Map</a></h3>
+    <div class="term-body">A chart plotting every AI-driven cryptography result of 2026 by what it hit, from the most structured mathematics (RSA, elliptic curves, lattices) to the least (hash functions), with a row for quantum computers.</div>
+    <div class="term-tags"><span class="term-tag">PQAI</span><span class="term-tag">EternaX</span><span class="term-tag">AI cryptanalysis</span></div>
+    <div class="term-source">Source: <a href="https://eternax.ai/pqai-post-quantum-post-ai.html#pqai-hit-map">EternaX PQAI report</a></div>
+</div>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <h2 class="section-heading" id="core-concepts">Core Concepts</h2>
