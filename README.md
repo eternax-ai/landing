@@ -13,7 +13,7 @@
 landing/
 ├── index.html                          # Homepage
 ├── pilot.html                          # Pilot programme (primary conversion page)
-├── eternax-chain.html                    # EternaX Chain: the first PQAI Layer 1 (old chain URLs redirect here)
+├── eternax-chain.html                    # EternaX PQAI Secure Chain: the first PQAI Layer 1 (old chain URLs redirect here)
 ├── stablecoin-issuers.html             # Solution: stablecoin issuers
 ├── tokenized-funds-rwas.html           # Solution: tokenized funds / RWA platforms
 ├── custody-mpc-providers.html          # Solution: custody and MPC providers

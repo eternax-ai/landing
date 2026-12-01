@@ -1,6 +1,6 @@
-# EternaX Chain: The First PQAI Layer 1
+# EternaX PQAI Secure Chain: The First PQAI Layer 1
 
-> EternaX Chain is the first private, EVM-compatible PQAI Layer 1: a hash-based, post-quantum and post-AI blockchain for institutional settlement, built by EternaX Labs.
+> EternaX PQAI Secure Chain (EternaX Chain for short) is the first private, EVM-compatible PQAI Layer 1: a hash-based, post-quantum and post-AI blockchain for institutional settlement, built by EternaX Labs.
 
 Canonical page: https://eternax.ai/eternax-chain.html
 Last reviewed: December 1, 2026
@@ -90,7 +90,7 @@ Not yet. Ethereum accounts and validators use elliptic-curve and BLS signatures 
 
 **What is EternaX Chain?**
 
-EternaX Chain is the first private, EVM-compatible PQAI Layer 1: a hash-based, post-quantum and post-AI blockchain for institutional settlement, built by EternaX Labs. Each institution keeps its own private ledger, the network settles across institutions without reading their trades, and Solidity contracts deploy unchanged. Every algorithm is NIST-approved, with no elliptic curves and no lattices.
+EternaX Chain, in full EternaX PQAI Secure Chain, is the first private, EVM-compatible PQAI Layer 1: a hash-based, post-quantum and post-AI blockchain for institutional settlement, built by EternaX Labs. Each institution keeps its own private ledger, the network settles across institutions without reading their trades, and Solidity contracts deploy unchanged. Every algorithm is NIST-approved, with no elliptic curves and no lattices.
 
 **Is EternaX Chain a Layer 1 blockchain?**
 
