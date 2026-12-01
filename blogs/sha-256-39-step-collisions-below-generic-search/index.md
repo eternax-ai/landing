@@ -1,3 +1,7 @@
+<aside class="blog-banner" aria-label="Update: the preprint is out" style="background: #eaf6ee; border: 1px solid #b7dcc3; border-left: 4px solid #2e7d4f; border-radius: 6px; padding: 0.9em 1.1em; margin: 0 0 1.75em; font-size: 0.95rem; line-height: 1.6;">
+<strong>The preprint is out.</strong> The full write-up of this attack is on arXiv: <a href="https://arxiv.org/abs/2611.38903">“Free State Words, Claws and Lists: A Collision Attack on 39-Step SHA-256 in One MiB”</a> (arXiv:2611.38903, 28 November 2026). It cuts the cost of the attack below from 2^118.35 to about 2^98.7 compression-equivalents per expected collision, in one MiB of memory. The same technique extends to 39-step SHA-512, where it lowers the best published estimate from 2^131.3 to about 2^101 compressions per expected collision.
+</aside>
+
 # Pushing Collision Attacks on 39-Step SHA-256 Below Generic Search
 
 ![Two walks, from even and from odd inputs, meet at one point and continue together to a distinguished point](hero-claw.svg)
