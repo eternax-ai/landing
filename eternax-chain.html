@@ -1,0 +1,1976 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EternaX Chain: The First PQAI Layer 1, Private and Hash-Based | EternaX Labs</title>
+    <meta name="description" content="EternaX Chain is the first PQAI Layer 1: private by default, EVM-compatible, and secured by NIST hash-based cryptography alone, with no lattices. Built for institutional settlement.">
+    <meta name="keywords" content="EternaX Chain, PQAI Layer 1, PQAI blockchain, post-quantum Layer 1, post-quantum blockchain, quantum-resistant blockchain, quantum-safe blockchain, hash-based blockchain, private Layer 1, privacy blockchain, post-AI blockchain, lattice-free blockchain, EVM post-quantum, post-quantum blockchain for institutions, institutional settlement, collateral mobility, tokenized collateral, atomic DvP, PvP settlement, repo settlement, tokenized deposits, tokenized funds, stablecoin settlement, lattice-free, NIST-only, SLH-DSA, FIPS 205, crypto-agility, auditable privacy, CNSA 2.0, quantum-safe settlement">
+    <link rel="canonical" href="https://eternax.ai/eternax-chain.html">
+    <link rel="alternate" type="text/markdown" href="https://eternax.ai/eternax-chain.md" title="EternaX Chain (plain text)">
+    <meta name="author" content="Dariia Porechna, Paarrthhh Birla">
+    <meta name="publisher" content="EternaX Labs">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="theme-color" content="#283771">
+    <meta name="format-detection" content="telephone=no">
+    <link rel="icon" type="image/svg+xml" href="./assets/eternax-icon.svg">
+    <link rel="icon" type="image/png" href="./assets/favicon.png">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://eternax.ai/eternax-chain.html">
+    <meta property="og:title" content="EternaX Chain: The First PQAI Layer 1">
+    <meta property="og:description" content="Private by default. EVM-compatible. Secured by NIST hash-based cryptography alone: post-quantum and post-AI, with zero lattices. Built for institutional settlement.">
+    <meta property="og:image" content="https://eternax.ai/assets/eternax-chain-og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="EternaX Chain: hashes protect anything that moves money, symmetric keys protect the pipe, lattices are never load-bearing">
+    <meta property="og:site_name" content="EternaX Labs">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@EternaXlabs">
+    <meta name="twitter:title" content="EternaX Chain: The First PQAI Layer 1">
+    <meta name="twitter:description" content="Private by default. EVM-compatible. Secured by NIST hash-based cryptography alone: post-quantum and post-AI, with zero lattices. Built for institutional settlement.">
+    <meta name="twitter:image" content="https://eternax.ai/assets/eternax-chain-og.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="./styles/tailwind.generated.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Condensed:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap">
+    <style>
+:root {
+  --bg: #F8F4F4;
+  --surface: #FFFFFF;
+  --surface-soft: #F4F0F0;
+  --surface-row: #FBF8F8;
+  --header-tint: #EAE7E7;
+  --text: #283771;
+  --text-muted: #586390;
+  --text-body: #1A2545;
+  --border: #E0DEDE;
+  --border-accent: #D6D2D2;
+  --navy: #283771;
+  --navy-deep: #1B2552;
+  --navy-hover: #37457B;
+  --green: #2F5E52;
+  --red: #8D2E2E;
+  --amber: #9A7B2E;
+  --fg: #283771;
+  --fg-70: rgba(40, 55, 113, 0.7);
+  --fg-80: rgba(40, 55, 113, 0.8);
+  --fg-90: #283771;
+  --navy-soft: rgba(40, 55, 113, 0.08);
+  --green-soft: rgba(47, 94, 82, 0.08);
+  --green-mid: rgba(47, 94, 82, 0.16);
+  --red-soft: rgba(141, 46, 46, 0.07);
+  --amber-soft: #faf3e0;
+  --font: "IBM Plex Sans Condensed", ui-sans-serif, system-ui, sans-serif;
+  --sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --serif: "IBM Plex Serif", Georgia, serif;
+  --mono: "IBM Plex Mono", ui-monospace, "Courier New", monospace;
+  --wide: 1120px;
+  --read: 46rem;
+}
+body { background-color: var(--bg); color: var(--fg); }
+.glass-effect { background: #fff; border: 1px solid var(--border); box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+.link-muted { color: var(--fg-70); transition: color .15s; }
+.link-muted:hover { color: var(--fg); }
+.btn-primary { background-color: var(--navy); transition: background-color .15s; }
+.btn-primary:hover { background-color: var(--navy-hover); }
+.nav-products-dropdown { opacity: 0; visibility: hidden; transition: opacity .15s, visibility .15s; }
+.group:hover .nav-products-dropdown { opacity: 1; visibility: visible; }
+
+/* ---------- page scope ---------- */
+.xc { font-family: var(--font); color: var(--text-body); line-height: 1.68; -webkit-font-smoothing: antialiased; }
+.xc *, .xc *::before, .xc *::after { box-sizing: border-box; }
+.xc a { color: var(--navy); text-decoration: none; border-bottom: 1px solid rgba(40,55,113,.22); transition: border-color .15s; }
+.xc a:hover { border-color: var(--navy); }
+.xc .wrap { max-width: var(--wide); margin: 0 auto; padding: 0 1.5rem; }
+.xc section.blk { padding: 4.25rem 0 0; scroll-margin-top: 88px; }
+.xc .eyebrow { font-family: var(--mono); font-size: .68rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--green); margin-bottom: .7rem; display: block; }
+.xc h2 { font-family: var(--serif); font-weight: 600; color: var(--navy); font-size: clamp(1.55rem, 3vw, 2.05rem); line-height: 1.2; letter-spacing: -.015em; margin: 0 0 1rem; max-width: 40rem; }
+.xc h3 { font-family: var(--font); font-weight: 600; color: var(--navy); font-size: 1.08rem; margin: 0 0 .4rem; letter-spacing: -.005em; }
+.xc p { margin: 0 0 1rem; }
+.xc .lede { font-size: 1.08rem; color: var(--text-body); max-width: var(--read); }
+.xc .lede strong, .xc p strong { color: var(--navy); font-weight: 600; }
+.xc .muted { color: var(--text-muted); }
+
+/* figure frame */
+.xc figure.fig { margin: 1.75rem 0 0; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; box-shadow: 0 14px 40px rgba(24,33,63,.06); position: relative; overflow: hidden; }
+.xc .fig-label { font-family: var(--mono); font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; color: var(--text-muted); font-weight: 600; }
+.xc .fig-title { font-family: var(--font); font-size: 1.12rem; font-weight: 600; color: var(--navy); margin: .2rem 0 1.15rem; line-height: 1.35; }
+.xc figcaption.src { font-family: var(--mono); font-size: .64rem; color: var(--text-muted); margin-top: 1.1rem; padding-top: .8rem; border-top: 1px solid var(--border); line-height: 1.6; }
+
+/* ---------- hero ---------- */
+.xc .hero { background: radial-gradient(1200px 500px at 85% -10%, rgba(47,94,82,.10), transparent 60%), radial-gradient(900px 500px at 0% 0%, rgba(40,55,113,.07), transparent 60%), var(--bg); border-bottom: 1px solid var(--border); }
+.xc .crumbs { font-family: var(--mono); font-size: .68rem; letter-spacing: .06em; color: var(--text-muted); padding-top: 2.25rem; }
+.xc .crumbs a { color: var(--text-muted); border: 0; }
+.xc .crumbs a:hover { color: var(--navy); }
+.xc .hero-grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: 3rem; align-items: center; padding: 2.25rem 0 3.5rem; }
+.xc .hero h1 { font-family: var(--sans); font-weight: 700; font-size: clamp(2.1rem, 4.6vw, 3.3rem); line-height: 1.06; letter-spacing: -.025em; color: var(--navy-deep); margin: .2rem 0 1.1rem; }
+.xc .hero h1 .cat { display: block; font-weight: 600; color: var(--green); font-size: .5em; letter-spacing: -.01em; margin-top: .6rem; line-height: 1.22; }
+.xc .hero-sub { font-family: var(--serif); font-size: 1.1rem; line-height: 1.6; color: #3E4566; margin-bottom: 1.6rem; max-width: 36rem; }
+.xc .btns { display: flex; flex-wrap: wrap; gap: .7rem; margin-bottom: 1.4rem; }
+.xc a.btn { display: inline-flex; align-items: center; gap: .45rem; font-family: var(--font); font-weight: 600; font-size: .95rem; padding: .78rem 1.3rem; border-radius: 8px; border: 1px solid var(--navy); transition: all .15s; }
+.xc a.btn-solid { background: var(--navy); color: #fff; }
+.xc a.btn-solid:hover { background: var(--navy-hover); color: #fff; }
+.xc a.btn-ghost { background: transparent; color: var(--navy); }
+.xc a.btn-ghost:hover { background: var(--navy-soft); }
+.xc .newsnote { display: flex; gap: .8rem; align-items: flex-start; background: #fff; border: 1px solid rgba(154,123,46,.35); border-left: 4px solid var(--amber); border-radius: 8px; padding: .85rem 1rem; font-size: .9rem; line-height: 1.55; max-width: 36rem; }
+.xc .newsnote b { font-family: var(--mono); font-size: .64rem; letter-spacing: .12em; text-transform: uppercase; color: var(--amber); display: block; margin-bottom: .15rem; }
+.xc .byline { font-family: var(--mono); font-size: .66rem; letter-spacing: .05em; text-transform: uppercase; color: var(--text-muted); margin-top: 1.4rem; }
+
+.xc .chips { list-style: none; padding: 0; margin: 0 0 1.1rem; display: flex; flex-wrap: wrap; gap: .35rem; }
+.xc .chips li { font-family: var(--mono); font-size: .6rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--green); background: #fff; border: 1px solid rgba(47,94,82,.3); border-radius: 999px; padding: .26rem .5rem; }
+.xc .chips li:first-child { background: var(--navy); color: #fff; border-color: var(--navy); }
+.xc .hero-lead { font-family: var(--font); font-size: 1.16rem; font-weight: 500; line-height: 1.5; color: var(--navy-deep); margin-bottom: .7rem; max-width: 36rem; }
+.xc .hero-lead + .hero-sub { font-size: 1rem; margin-bottom: 1.5rem; }
+.xc a.btn-link { border-color: transparent; color: var(--navy); padding-left: .4rem; padding-right: .4rem; }
+.xc a.btn-link:hover { text-decoration: underline; }
+
+/* PQAI Layer 1 definition */
+.xc .defn { background: #fff; border: 1px solid var(--border); border-left: 4px solid var(--green); border-radius: 10px; padding: 1.3rem 1.5rem; max-width: 54rem; box-shadow: 0 14px 40px rgba(24,33,63,.05); }
+.xc .defn-term { font-family: var(--serif); font-size: 1.2rem; color: var(--navy); margin: 0 0 .35rem; }
+.xc .defn-term dfn { font-style: normal; font-weight: 600; }
+.xc .defn-term span { font-family: var(--mono); font-size: .64rem; color: var(--text-muted); letter-spacing: .08em; margin-left: .4rem; }
+.xc .defn-text { font-family: var(--serif); font-size: 1.08rem; line-height: 1.6; color: var(--text-body); margin-bottom: .8rem; }
+.xc .defn-entity { font-size: 1rem; padding-top: .8rem; border-top: 1px dashed var(--border-accent); margin: 0; }
+.xc .defn-entity strong { color: var(--green); }
+.xc .crit { display: grid; grid-template-columns: repeat(4, 1fr); gap: .75rem; margin-top: 1.25rem; }
+.xc .cr { display: grid; grid-template-columns: 28px 1fr; gap: .65rem; background: #fff; border: 1px solid rgba(47,94,82,.28); border-radius: 10px; padding: .95rem; }
+.xc .cr .ok { width: 28px; height: 28px; border-radius: 50%; background: var(--green); color: #fff; display: grid; place-items: center; }
+.xc .cr .ok svg { width: 15px; height: 15px; }
+.xc .cr h3 { font-size: .98rem; margin-bottom: .25rem; }
+.xc .cr p { font-size: .84rem; line-height: 1.5; margin: 0; color: var(--text-body); }
+.xc .plus-h { font-family: var(--mono); font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; color: var(--navy); font-weight: 600; margin: 1.5rem 0 .6rem; }
+.xc .plus { display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; }
+.xc .pc { background: linear-gradient(160deg, #22305f, #1B2552); color: #fff; border-radius: 10px; padding: 1rem 1.05rem; }
+.xc .pc h3 { color: #fff; font-size: 1rem; margin-bottom: .3rem; }
+.xc .pc p { font-size: .85rem; line-height: 1.5; color: rgba(255,255,255,.8); margin: 0; }
+
+/* proof strip, date, divider, folds */
+.xc .crumbs { display: flex; flex-wrap: wrap; gap: .3rem 1rem; justify-content: space-between; }
+.xc .crumbs .upd { color: var(--green); }
+.xc .proof { background: #fff; border-bottom: 1px solid var(--border); }
+.xc .proof .wrap { display: grid; grid-template-columns: repeat(5, 1fr); }
+.xc .pf { padding: 1rem .9rem; border-right: 1px solid var(--border); display: flex; flex-direction: column; gap: .15rem; }
+.xc .pf:last-child { border-right: 0; }
+.xc .pf b { font-family: var(--sans); font-size: 1.35rem; font-weight: 700; color: var(--navy); letter-spacing: -.02em; line-height: 1.1; }
+.xc .pf b a { border: 0; color: var(--navy); }
+.xc .pf span { font-family: var(--mono); font-size: .6rem; letter-spacing: .08em; text-transform: uppercase; color: var(--text-muted); }
+.xc .jump a.jcta { margin-left: auto; color: #fff; background: var(--navy); border-color: var(--navy); }
+.xc .jump a.jcta:hover { background: var(--navy-hover); color: #fff; }
+.xc .uth { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 2.5rem; align-items: center; background: var(--navy-deep); color: #fff; border-radius: 14px; padding: 1.75rem 2rem; }
+.xc .uth .eyebrow { color: #9CDCC4; }
+.xc .uth h2 { color: #fff; margin-bottom: .5rem; }
+.xc .uth p { color: rgba(255,255,255,.78); margin: 0; }
+.xc .uth p a { color: #fff; border-bottom-color: rgba(255,255,255,.4); }
+.xc .uth nav { display: flex; flex-wrap: wrap; gap: .45rem; }
+.xc .uth nav a { color: #fff; border: 1px solid rgba(255,255,255,.28); border-radius: 999px; padding: .35rem .8rem; font-size: .86rem; }
+.xc .uth nav a:hover { background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.6); }
+.xc details.fold { margin-top: 1.1rem; }
+.xc details.fold > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: .5rem; font-family: var(--font); font-weight: 600; font-size: .92rem; color: var(--navy); background: #fff; border: 1px solid var(--border-accent); border-radius: 8px; padding: .6rem 1rem; }
+.xc details.fold > summary::-webkit-details-marker { display: none; }
+.xc details.fold > summary::after { content: "+"; font-family: var(--mono); }
+.xc details.fold[open] > summary { margin-bottom: 1rem; }
+.xc details.fold[open] > summary::after { content: "\2212"; }
+.xc details.fold .ctl-grid { margin-top: 0; }
+
+/* V1 stack card */
+.xc .stack { background: linear-gradient(160deg, #22305f 0%, #1B2552 55%, #172046 100%); color: #fff; border-radius: 14px; padding: 1.5rem; box-shadow: 0 30px 70px rgba(24,33,63,.28); position: relative; overflow: hidden; }
+.xc .stack::after { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px); background-size: 22px 22px; pointer-events: none; }
+.xc .stack > * { position: relative; z-index: 1; }
+.xc .stack-h { font-family: var(--mono); font-size: .62rem; letter-spacing: .16em; text-transform: uppercase; color: rgba(255,255,255,.6); margin-bottom: .9rem; display: flex; justify-content: space-between; }
+.xc .band { display: grid; grid-template-columns: 1fr auto; gap: .2rem .8rem; align-items: center; border-radius: 9px; padding: .85rem 1rem; margin-bottom: .55rem; border: 1px solid rgba(255,255,255,.12); }
+.xc .band .what { font-family: var(--mono); font-size: .62rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.xc .band .how { font-family: var(--font); font-size: 1.08rem; font-weight: 600; grid-column: 1; }
+.xc .band .algo { font-family: var(--mono); font-size: .66rem; color: rgba(255,255,255,.72); grid-column: 1 / -1; }
+.xc .band .tag { grid-row: 1 / 3; grid-column: 2; font-family: var(--mono); font-size: .62rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding: .3rem .55rem; border-radius: 999px; }
+.xc .band.g { background: rgba(47,94,82,.42); }
+.xc .band.g .tag { background: rgba(120,200,170,.18); color: #bfe6d6; }
+.xc .band.a { background: rgba(154,123,46,.12); border-style: dashed; border-color: rgba(230,200,120,.45); }
+.xc .band.a .how { color: #f1dfaa; }
+.xc .band.a .tag { background: rgba(230,200,120,.16); color: #f1dfaa; }
+.xc .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; margin-top: .9rem; }
+.xc .tile.sm .n { font-size: 1.15rem; padding-top: .15rem; }
+.xc .tile { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: 8px; padding: .7rem .6rem; text-align: center; }
+.xc .tile .n { font-family: var(--sans); font-weight: 700; font-size: 1.45rem; white-space: nowrap; line-height: 1; letter-spacing: -.02em; }
+.xc .tile .l { font-family: var(--mono); font-size: .56rem; letter-spacing: .06em; text-transform: uppercase; color: rgba(255,255,255,.62); margin-top: .4rem; line-height: 1.35; }
+
+/* jump nav */
+.xc .jump { position: sticky; top: 64px; z-index: 20; background: rgba(248,244,244,.92); backdrop-filter: saturate(1.4) blur(8px); -webkit-backdrop-filter: saturate(1.4) blur(8px); border-bottom: 1px solid var(--border); }
+.xc .jump .wrap { display: flex; gap: .35rem; overflow-x: auto; padding-top: .55rem; padding-bottom: .55rem; scrollbar-width: none; }
+.xc .jump .wrap::-webkit-scrollbar { display: none; }
+.xc .jump a { flex: 0 0 auto; font-family: var(--font); font-size: .8rem; font-weight: 500; color: var(--text-muted); border: 1px solid transparent; padding: .3rem .5rem; border-radius: 999px; white-space: nowrap; }
+.xc .jump a:hover { color: var(--navy); border-color: var(--border-accent); background: #fff; }
+
+/* S2 glance */
+.xc .glance { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--border); border-radius: 10px; background: #fff; overflow: hidden; margin-top: 1.5rem; }
+.xc .glance div { padding: 1rem 1.1rem; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.xc .glance dt { font-family: var(--mono); font-size: .6rem; letter-spacing: .14em; text-transform: uppercase; color: var(--text-muted); margin-bottom: .3rem; }
+.xc .glance dd { margin: 0; font-size: .92rem; line-height: 1.45; color: var(--text-body); }
+.xc .glance dd strong { color: var(--navy); }
+
+/* V2 use cases */
+.xc .uc-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 1.75rem; }
+.xc .uc { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 1.15rem 1.1rem 1rem; display: flex; flex-direction: column; transition: transform .18s, box-shadow .18s, border-color .18s; }
+.xc .uc:hover { transform: translateY(-2px); box-shadow: 0 16px 36px rgba(24,33,63,.09); border-color: var(--border-accent); }
+.xc .uc .ic { width: 34px; height: 34px; border-radius: 8px; background: var(--navy-soft); color: var(--navy); display: grid; place-items: center; margin-bottom: .8rem; }
+.xc .uc .ic svg { width: 18px; height: 18px; }
+.xc .uc h3 { font-size: 1rem; margin-bottom: .55rem; }
+.xc .uc .row { font-size: .84rem; line-height: 1.5; margin-bottom: .5rem; }
+.xc .uc .row b { display: block; font-family: var(--mono); font-size: .56rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; margin-bottom: .1rem; }
+.xc .uc .row.today b { color: var(--red); }
+.xc .uc .row.today { color: var(--text-muted); }
+.xc .uc .row.on b { color: var(--green); }
+.xc .uc .by { margin-top: auto; padding-top: .6rem; border-top: 1px dashed var(--border); font-family: var(--mono); font-size: .62rem; color: var(--text-muted); line-height: 1.5; }
+.xc .uc.feature { background: linear-gradient(140deg, #fff 0%, #fff 60%, rgba(47,94,82,.07) 100%); border-color: rgba(47,94,82,.35); }
+.xc .chip { display: inline-block; font-family: var(--mono); font-size: .58rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding: .18rem .45rem; border-radius: 4px; }
+.xc .chip.g { background: var(--green-soft); color: var(--green); }
+.xc .chip.a { background: var(--amber-soft); color: var(--amber); }
+.xc .chip.r { background: var(--red-soft); color: var(--red); }
+.xc .chip.n { background: var(--navy-soft); color: var(--navy); }
+
+/* V3 swimlane */
+.xc .swim-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -.25rem; padding: 0 .25rem; }
+.xc .swim { display: grid; grid-template-columns: 150px repeat(5, minmax(120px, 1fr)); min-width: 820px; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.xc .swim > div { padding: .7rem .65rem; border-bottom: 1px solid var(--border); border-right: 1px solid var(--border); font-size: .8rem; line-height: 1.42; min-height: 64px; }
+.xc .swim .hd { background: var(--header-tint); font-family: var(--mono); font-size: .6rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; color: var(--text-muted); min-height: 0; }
+.xc .swim .hd span { display: block; color: var(--navy); font-family: var(--font); font-size: .84rem; letter-spacing: 0; text-transform: none; margin-top: .15rem; }
+.xc .swim .party { background: var(--surface-soft); font-weight: 600; color: var(--navy); font-size: .84rem; }
+.xc .swim .party small { display: block; font-weight: 400; color: var(--text-muted); font-size: .72rem; }
+.xc .swim .ev { position: relative; }
+.xc .swim .ev i { font-style: normal; display: inline-block; background: #fff; border: 1px solid var(--border-accent); border-radius: 6px; padding: .3rem .45rem; box-shadow: 0 2px 6px rgba(24,33,63,.05); }
+.xc .swim .ev.ok i { border-color: rgba(47,94,82,.45); background: var(--green-soft); }
+.xc .swim .ev.net i { background: var(--navy); color: #fff; border-color: var(--navy); }
+.xc .swim .ev.sealed i { background: repeating-linear-gradient(45deg, #fff, #fff 6px, #f3f1f6 6px, #f3f1f6 12px); color: var(--text-muted); }
+.xc .swim .commit { grid-column: 3; }
+.xc .legend { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; margin-top: .9rem; font-size: .76rem; color: var(--text-muted); }
+.xc .legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: .35rem; vertical-align: -1px; border: 1px solid var(--border-accent); }
+.xc .legend .l-ok::before { background: var(--green-soft); border-color: rgba(47,94,82,.45); }
+.xc .legend .l-net::before { background: var(--navy); border-color: var(--navy); }
+.xc .legend .l-sealed::before { background: repeating-linear-gradient(45deg, #fff, #fff 2px, #ddd 2px, #ddd 4px); }
+
+/* V4 perimeter */
+.xc .perim { display: grid; grid-template-columns: 1.35fr auto 1fr; gap: 1.25rem; align-items: stretch; }
+.xc .perim-side { border-radius: 10px; padding: 1.15rem; }
+.xc .perim-side.before { background: var(--red-soft); border: 1px solid rgba(141,46,46,.2); }
+.xc .perim-side.after { background: var(--green-soft); border: 1px solid rgba(47,94,82,.32); }
+.xc .perim-side h4 { font-family: var(--mono); font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 .8rem; }
+.xc .perim-side.before h4 { color: var(--red); }
+.xc .perim-side.after h4 { color: var(--green); }
+.xc .hops { display: flex; flex-direction: column; gap: .35rem; }
+.xc .hop { display: grid; grid-template-columns: 1fr auto; gap: .6rem; background: #fff; border: 1px solid rgba(141,46,46,.18); border-radius: 6px; padding: .45rem .65rem; font-size: .82rem; align-items: center; }
+.xc .hop em { font-style: normal; font-family: var(--mono); font-size: .66rem; color: var(--red); }
+.xc .prob { display: flex; align-items: baseline; gap: .6rem; margin-top: .9rem; padding-top: .8rem; border-top: 1px dashed rgba(141,46,46,.3); }
+.xc .prob .big { font-family: var(--sans); font-weight: 700; font-size: 2.6rem; color: var(--red); line-height: 1; letter-spacing: -.03em; }
+.xc .prob .sm { font-size: .82rem; color: var(--text-body); line-height: 1.4; }
+.xc .arrow-col { display: grid; place-items: center; color: var(--navy); font-family: var(--mono); font-size: .64rem; text-align: center; letter-spacing: .1em; text-transform: uppercase; }
+.xc .arrow-col svg { width: 46px; height: 46px; }
+.xc .ring { border: 2px solid var(--green); border-radius: 14px; padding: .9rem; background: #fff; position: relative; }
+.xc .ring::before { content: "One post-quantum perimeter"; position: absolute; top: -.62rem; left: .8rem; background: #fff; padding: 0 .4rem; font-family: var(--mono); font-size: .58rem; letter-spacing: .1em; text-transform: uppercase; color: var(--green); font-weight: 600; }
+.xc .ring ul { list-style: none; padding: 0; margin: .3rem 0 0; display: grid; gap: .35rem; }
+.xc .ring li { font-size: .82rem; display: flex; gap: .5rem; align-items: baseline; }
+.xc .ring li::before { content: ""; flex: 0 0 8px; height: 8px; border-radius: 50%; background: var(--green); transform: translateY(-1px); }
+.xc .ring li.gone { color: var(--text-muted); text-decoration: line-through; text-decoration-color: rgba(88,99,144,.5); }
+.xc .ring li.gone::before { background: var(--border-accent); }
+.xc .after .prob { border-top-color: rgba(47,94,82,.3); }
+.xc .after .prob .big { color: var(--green); }
+
+/* V5 clocks */
+.xc .clocks { display: grid; gap: 1.1rem; }
+.xc .clock-row { display: grid; grid-template-columns: 150px 1fr; gap: 1rem; align-items: center; }
+.xc .clock-name { font-family: var(--font); font-weight: 600; color: var(--navy); font-size: .95rem; line-height: 1.3; }
+.xc .clock-name small { display: block; font-family: var(--mono); font-size: .6rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 500; color: var(--text-muted); margin-top: .15rem; }
+.xc .track { position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: .5rem; padding-top: 14px; }
+.xc .track::before { content: ""; position: absolute; left: 0; right: 0; top: 5px; height: 2px; background: var(--border-accent); }
+.xc .ev2 { position: relative; background: #fff; border: 1px solid var(--border); border-radius: 7px; padding: .55rem .6rem; font-size: .78rem; line-height: 1.4; }
+.xc .ev2::before { content: ""; position: absolute; top: -14px; left: .7rem; width: 10px; height: 10px; border-radius: 50%; background: var(--border-accent); border: 2px solid var(--bg); }
+.xc .ev2 .d { font-family: var(--mono); font-size: .6rem; letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); display: block; margin-bottom: .15rem; }
+.xc .ev2.hot { border-color: rgba(154,123,46,.55); background: var(--amber-soft); }
+.xc .ev2.hot::before { background: var(--amber); }
+.xc .ev2.now { border: 2px solid var(--amber); box-shadow: 0 8px 20px rgba(154,123,46,.18); }
+.xc .ev2.now::before { background: var(--red); width: 12px; height: 12px; top: -15px; }
+.xc .ev2.dl::before { background: var(--navy); }
+
+/* V6 architecture */
+.xc .arch { display: grid; gap: .6rem; }
+.xc .ledgers { display: grid; grid-template-columns: repeat(4, 1fr); gap: .7rem; }
+.xc .ledger { background: #fff; border: 1.5px solid var(--navy); border-radius: 10px; padding: .8rem .85rem; position: relative; }
+.xc .ledger .who { font-weight: 600; color: var(--navy); font-size: .92rem; }
+.xc .ledger .lk { position: absolute; top: .7rem; right: .75rem; color: var(--green); }
+.xc .ledger .lk svg { width: 15px; height: 15px; }
+.xc .ledger ul { list-style: none; margin: .45rem 0 0; padding: 0; font-size: .74rem; color: var(--text-muted); line-height: 1.55; }
+.xc .flow { display: flex; justify-content: center; align-items: center; gap: .6rem; font-family: var(--mono); font-size: .64rem; letter-spacing: .08em; text-transform: uppercase; color: var(--text-muted); }
+.xc .flow .ln { flex: 1; height: 0; border-top: 2px dashed var(--border-accent); max-width: 160px; }
+.xc .layer { border-radius: 10px; padding: .85rem 1rem; display: grid; grid-template-columns: 1fr auto; gap: .2rem 1rem; align-items: center; }
+.xc .layer b { font-family: var(--font); font-size: .98rem; }
+.xc .layer span { font-size: .8rem; line-height: 1.45; grid-column: 1; }
+.xc .layer .chip { grid-row: 1 / 3; grid-column: 2; }
+.xc .layer.ops { background: var(--navy); color: #fff; }
+.xc .layer.ops span { color: rgba(255,255,255,.78); }
+.xc .layer.ops .chip { background: rgba(255,255,255,.12); color: #fff; }
+.xc .layer.shared { background: #fff; border: 1.5px solid var(--green); }
+.xc .layer.shared b { color: var(--green); }
+.xc .layer.pub { background: var(--surface-soft); border: 1px dashed var(--border-accent); }
+.xc .layer.pub b { color: var(--text-muted); }
+.xc .hashes { font-family: var(--mono); font-size: .7rem; color: var(--text-muted); letter-spacing: .02em; }
+
+/* tables */
+.xc .tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--border); border-radius: 8px; background: #fff; }
+.xc table.t { width: 100%; border-collapse: collapse; font-size: .86rem; line-height: 1.48; }
+.xc table.t th { font-family: var(--mono); font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; color: var(--text-muted); text-align: left; padding: .7rem .8rem; background: var(--header-tint); border-bottom: 1px solid var(--border-accent); white-space: nowrap; }
+.xc table.t td { padding: .7rem .8rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+.xc table.t tr:last-child td { border-bottom: 0; }
+.xc table.t tbody tr:nth-child(even) td { background: var(--surface-row); }
+.xc table.t td:first-child { font-weight: 600; color: var(--navy); }
+.xc table.t.matrix td { text-align: center; }
+.xc table.t.matrix td:first-child { text-align: left; }
+.xc table.t.matrix th:not(:first-child) { text-align: center; }
+.xc .v { display: inline-block; font-family: var(--mono); font-size: .66rem; font-weight: 600; padding: .22rem .5rem; border-radius: 4px; white-space: nowrap; }
+.xc .v.full { background: var(--navy); color: #fff; }
+.xc .v.part { background: var(--navy-soft); color: var(--navy); }
+.xc .v.seal { background: repeating-linear-gradient(45deg, #fff, #fff 5px, #efedf3 5px, #efedf3 10px); color: var(--text-muted); border: 1px solid var(--border); }
+.xc .v.hash { background: var(--green-soft); color: var(--green); }
+.xc .v.none { background: transparent; color: #b7b3c0; }
+.xc .v.scope { background: var(--amber-soft); color: var(--amber); }
+
+/* V8 CBOM */
+.xc .cbom-top { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 2rem; margin-bottom: 1.2rem; }
+.xc .zero { display: flex; align-items: baseline; gap: .6rem; }
+.xc .zero .big { font-family: var(--sans); font-weight: 700; font-size: 3.2rem; line-height: 1; color: var(--green); letter-spacing: -.04em; }
+.xc .zero .sm { font-family: var(--mono); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted); line-height: 1.4; }
+.xc .absent { display: flex; flex-wrap: wrap; gap: .35rem; }
+.xc .absent span { font-family: var(--mono); font-size: .64rem; padding: .25rem .5rem; border-radius: 4px; background: var(--surface-soft); color: var(--text-muted); text-decoration: line-through; text-decoration-color: var(--red); }
+.xc .cbom { display: grid; grid-template-columns: repeat(4, 1fr); gap: .65rem; }
+.xc .prim { border: 1px solid rgba(47,94,82,.3); background: linear-gradient(180deg, #fff, rgba(47,94,82,.04)); border-radius: 9px; padding: .8rem .85rem; }
+.xc .prim .nm { font-family: var(--mono); font-size: .8rem; font-weight: 600; color: var(--navy); }
+.xc .prim .std { font-family: var(--mono); font-size: .6rem; color: var(--green); letter-spacing: .05em; margin: .15rem 0 .4rem; }
+.xc .prim .job { font-size: .8rem; line-height: 1.42; color: var(--text-body); }
+.xc .prim .imp { margin-top: .5rem; font-family: var(--mono); font-size: .58rem; letter-spacing: .06em; text-transform: uppercase; color: var(--green); }
+
+/* V9 handshake */
+.xc .hs { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.xc .hs-col { border-radius: 10px; padding: 1.05rem; }
+.xc .hs-col.std { background: var(--surface-soft); border: 1px solid var(--border); }
+.xc .hs-col.xcn { background: var(--green-soft); border: 1px solid rgba(47,94,82,.35); }
+.xc .hs-col h4 { font-family: var(--font); font-size: .95rem; font-weight: 600; color: var(--navy); margin: 0 0 .7rem; }
+.xc .hs-col h4 small { display: block; font-family: var(--mono); font-size: .6rem; letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted); font-weight: 500; }
+.xc .steps { list-style: none; counter-reset: s; padding: 0; margin: 0; display: grid; gap: .4rem; }
+.xc .steps li { counter-increment: s; background: #fff; border: 1px solid var(--border); border-radius: 7px; padding: .5rem .65rem .5rem 2.1rem; font-size: .82rem; line-height: 1.45; position: relative; }
+.xc .steps li::before { content: counter(s); position: absolute; left: .6rem; top: .5rem; width: 1.05rem; height: 1.05rem; border-radius: 50%; background: var(--navy-soft); color: var(--navy); font-family: var(--mono); font-size: .6rem; display: grid; place-items: center; font-weight: 600; }
+.xc .steps li.bad { border-color: rgba(141,46,46,.28); }
+.xc .steps li.bad::before { background: var(--red-soft); color: var(--red); }
+.xc .steps li.warn { border-color: rgba(154,123,46,.4); }
+.xc .steps li.warn::before { background: var(--amber-soft); color: var(--amber); }
+.xc .steps li.good::before { background: var(--green-mid); color: var(--green); }
+.xc .mini { margin-top: 1rem; }
+
+/* V10 bars */
+.xc .bars { display: grid; gap: .55rem; }
+.xc .bar-row { display: grid; grid-template-columns: 190px 1fr 92px; gap: .8rem; align-items: center; font-size: .84rem; }
+.xc .bar-row .nm { line-height: 1.25; }
+.xc .bar-row .nm small { display: block; font-family: var(--mono); font-size: .58rem; letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); }
+.xc .bar-track { position: relative; height: 22px; background: var(--surface-soft); border-radius: 4px; }
+.xc .bar-fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; }
+.xc .bar-fill.g { background: var(--green); }
+.xc .bar-fill.a { background: #C3A55A; }
+.xc .bar-fill.r { background: #B86A6A; }
+.xc .bar-fill.n { background: #8A93B8; }
+.xc .bar-row .val { font-family: var(--mono); font-size: .74rem; font-weight: 600; color: var(--navy); text-align: right; }
+.xc .axis { display: grid; grid-template-columns: 190px 1fr 92px; gap: .8rem; }
+.xc .axis .ticks { display: flex; justify-content: space-between; font-family: var(--mono); font-size: .58rem; color: var(--text-muted); }
+.xc .limit { position: absolute; top: -6px; bottom: -6px; width: 0; border-left: 2px dashed var(--red); }
+.xc .limit span { position: absolute; top: -1.15rem; left: -2.4rem; white-space: nowrap; font-family: var(--mono); font-size: .58rem; color: var(--red); letter-spacing: .04em; }
+.xc .two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.xc .stat { background: #fff; border: 1px solid var(--border); border-top: 3px solid var(--green); border-radius: 8px; padding: 1rem; }
+.xc .stat .n { font-family: var(--sans); font-weight: 700; font-size: 1.7rem; color: var(--navy); letter-spacing: -.02em; line-height: 1.05; }
+.xc .stat .l { font-size: .84rem; color: var(--text-muted); margin-top: .35rem; line-height: 1.45; }
+.xc .stats4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: .75rem; margin-top: 1.25rem; }
+.xc .stat.pending { border-top-color: var(--amber); }
+
+/* V11 access tree */
+.xc .tree { display: grid; grid-template-columns: repeat(5, 1fr); gap: .5rem; align-items: stretch; }
+.xc .node { background: #fff; border: 1px solid var(--border); border-radius: 9px; padding: .75rem; position: relative; font-size: .8rem; line-height: 1.4; }
+.xc .node:not(:last-child)::after { content: "›"; position: absolute; right: -.48rem; top: 50%; transform: translateY(-50%); color: var(--navy); font-weight: 700; font-size: 1.1rem; background: var(--bg); line-height: 1; z-index: 2; }
+.xc .node .lv { font-family: var(--mono); font-size: .58rem; letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted); }
+.xc .node .nm { font-weight: 600; color: var(--navy); font-size: .9rem; margin: .15rem 0 .35rem; }
+.xc .node .to { color: var(--text-muted); font-size: .76rem; }
+.xc .node.root { background: var(--navy); border-color: var(--navy); color: #fff; }
+.xc .node.root .nm { color: #fff; }
+.xc .node.root .lv, .xc .node.root .to { color: rgba(255,255,255,.7); }
+.xc .checks { display: grid; grid-template-columns: repeat(5, 1fr); gap: .5rem; margin-top: 1rem; }
+.xc .check { border-left: 3px solid var(--green); background: var(--green-soft); border-radius: 0 7px 7px 0; padding: .6rem .7rem; font-size: .78rem; line-height: 1.42; }
+.xc .check b { display: block; color: var(--green); font-size: .86rem; margin-bottom: .15rem; }
+
+/* V12 agility */
+.xc .agi { display: grid; grid-template-columns: repeat(4, 1fr); gap: .65rem; }
+.xc .agi-c { background: #fff; border: 1px solid var(--border); border-radius: 9px; padding: .85rem; font-size: .8rem; line-height: 1.45; }
+.xc .agi-c .k { font-family: var(--mono); font-size: .58rem; color: var(--text-muted); letter-spacing: .1em; }
+.xc .agi-c h4 { font-family: var(--font); font-weight: 600; color: var(--navy); font-size: .92rem; margin: .15rem 0 .35rem; }
+.xc .agi-c.live { border-color: rgba(47,94,82,.4); background: var(--green-soft); }
+.xc .ifweak { margin-top: 1rem; border: 1px solid rgba(154,123,46,.4); background: var(--amber-soft); border-radius: 9px; padding: .95rem 1.05rem; }
+.xc .ifweak h4 { font-family: var(--mono); font-size: .62rem; letter-spacing: .12em; text-transform: uppercase; color: var(--amber); margin: 0 0 .55rem; }
+.xc .ifweak ol { list-style: decimal; margin: 0; padding-left: 1.2rem; font-size: .86rem; line-height: 1.55; }
+
+/* guarantees / controls */
+.xc .gtable td:nth-child(2) { color: var(--text-body); }
+.xc .ctl-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; margin-top: 1.5rem; }
+.xc .ctl { background: #fff; border: 1px solid var(--border); border-radius: 9px; padding: .95rem 1rem; }
+.xc .ctl h3 { font-size: .96rem; margin-bottom: .3rem; }
+.xc .ctl p { font-size: .84rem; line-height: 1.5; margin: 0; color: var(--text-body); }
+.xc .ctl .chip { margin-top: .6rem; }
+
+/* comparison */
+.xc table.cmp { min-width: 880px; }
+.xc table.cmp td { font-size: .82rem; }
+.xc table.cmp tr.us td { background: #EEF1F8 !important; border-top: 2px solid var(--navy); }
+.xc .b { display: inline-block; font-family: var(--mono); font-size: .62rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; padding: .15rem .45rem; border-radius: 3px; margin-bottom: .2rem; }
+.xc .b.y { background: var(--green-soft); color: var(--green); }
+.xc .b.p { background: var(--amber-soft); color: var(--amber); }
+.xc .b.x { background: var(--red-soft); color: var(--red); }
+.xc .note { display: block; color: var(--text-muted); font-size: .76rem; line-height: 1.42; }
+
+/* positioning chart */
+.xc .pos-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.xc figure.pos svg { width: 100%; max-width: 860px; display: block; margin: 0 auto; font-family: var(--font); }
+.xc figure.pos .tk { font-family: var(--mono); font-size: 10px; fill: #8A8FA8; letter-spacing: .08em; }
+.xc figure.pos .ax { font-family: var(--mono); font-size: 10.5px; font-weight: 600; fill: #283771; letter-spacing: .08em; }
+.xc figure.pos .ql { font-size: 11.5px; font-style: italic; fill: #A9A6B4; }
+.xc figure.pos .ql.win { fill: #2F5E52; font-weight: 600; }
+.xc figure.pos .ql.amb { fill: #A8862F; }
+.xc figure.pos .pl { font-size: 13px; fill: #3E4566; font-weight: 500; }
+.xc figure.pos .note2 { font-size: 10.5px; fill: #9A6A6A; font-style: italic; }
+.xc figure.pos .us1 { font-size: 16px; font-weight: 700; fill: #2F5E52; letter-spacing: -.01em; }
+.xc figure.pos .us2 { font-family: var(--mono); font-size: 10px; fill: #2F5E52; letter-spacing: .04em; }
+.xc figure.pos .lg { font-size: 11.5px; fill: #3E4566; }
+.xc .pos-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.2rem; font-size: .8rem; color: var(--text-muted); margin-top: .6rem; }
+.xc .pos-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: .4rem; vertical-align: -1px; }
+.xc .pos-legend i.dash { background: #fff; border: 1.6px dashed var(--navy); }
+.xc .score { display: inline-flex; gap: 3px; margin-bottom: .2rem; }
+.xc .score i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; background: #E4E1E6; }
+.xc .score i.y { background: var(--green); }
+.xc .score i.p { background: #C3A55A; }
+.xc .score i.x { background: #E4E1E6; box-shadow: inset 0 0 0 1px #CFCBD3; }
+
+/* impact variants */
+.xc .stats4.three { grid-template-columns: repeat(3, 1fr); }
+.xc .stats4.three .n { font-size: 1.35rem; }
+.xc .agi.three { grid-template-columns: repeat(3, 1fr); }
+.xc .agi.three .agi-c { font-size: .9rem; padding: 1.1rem; }
+.xc .agi.three h4 { font-size: 1.05rem; }
+.xc .gates.three { grid-template-columns: repeat(3, 1fr); }
+.xc .v.ok { background: var(--green); color: #fff; }
+.xc .v.bad { background: var(--red-soft); color: var(--red); }
+.xc table.threat td:first-child .note { font-weight: 400; }
+.xc table.threat { min-width: 600px; }
+.xc table.threat th:nth-child(2) { color: var(--green); }
+.xc table.threat td:nth-child(2) { background: rgba(47,94,82,.06) !important; }
+
+/* placement */
+.xc .place { display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; margin-top: 1.25rem; }
+.xc .pl { border-radius: 10px; padding: 1rem; border: 1px solid var(--border); background: #fff; }
+.xc .pl .q { font-family: var(--mono); font-size: .6rem; letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted); }
+.xc .pl h3 { margin: .25rem 0 .4rem; }
+.xc .pl p { font-size: .84rem; margin: 0; line-height: 1.5; }
+.xc .pl.p1 { border-top: 3px solid var(--navy); }
+.xc .pl.p2 { border-top: 3px solid #6E7AAE; }
+.xc .pl.p3 { border-top: 3px solid var(--green); }
+.xc .code { font-family: var(--mono); font-size: .76rem; background: var(--navy-deep); color: #DDE3F7; border-radius: 9px; padding: 1rem 1.1rem; overflow-x: auto; line-height: 1.6; margin-top: 1rem; }
+.xc .code .c { color: #8FA0D6; }
+.xc .code .k { color: #9CDCC4; }
+
+/* V14 gates */
+.xc .gates { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; position: relative; margin-top: .4rem; }
+.xc .gate { padding: 1.5rem .9rem 0 0; position: relative; }
+.xc .gate::before { content: ""; position: absolute; top: .45rem; left: 0; right: 0; height: 3px; background: var(--border-accent); }
+.xc .gate::after { content: ""; position: absolute; top: 0; left: 0; width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 3px solid var(--border-accent); }
+.xc .gate.on::before { background: linear-gradient(90deg, var(--green) 0%, var(--green) 40%, var(--border-accent) 40%); }
+.xc .gate.on::after { border-color: var(--green); background: var(--green); box-shadow: 0 0 0 5px var(--green-soft); }
+.xc .gate .gn { font-family: var(--mono); font-size: .6rem; letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted); }
+.xc .gate h4 { font-family: var(--font); font-size: .98rem; color: var(--navy); margin: .15rem 0 .35rem; font-weight: 600; }
+.xc .gate p { font-size: .8rem; line-height: 1.45; margin: 0 0 .4rem; color: var(--text-body); }
+.xc .gate .gt { font-size: .76rem; color: var(--green); line-height: 1.4; }
+.xc .gate .gt b { font-family: var(--mono); font-size: .56rem; letter-spacing: .1em; text-transform: uppercase; display: block; }
+.xc .changed { margin-top: 1.75rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.xc .changed .cbox { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 1.1rem 1.15rem; }
+.xc .changed .cbox h3 { font-size: 1rem; }
+.xc .changed p { font-size: .88rem; }
+.xc .prec { list-style: none; padding: 0; margin: 0; font-size: .84rem; display: grid; gap: .35rem; }
+.xc .prec li { display: grid; grid-template-columns: 9.5rem 1fr; gap: .6rem; padding-bottom: .35rem; border-bottom: 1px dashed var(--border); }
+.xc .prec li:last-child { border-bottom: 0; }
+.xc .prec b { color: var(--navy); font-weight: 600; }
+
+/* team */
+.xc .team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.5rem; }
+.xc .person { display: grid; grid-template-columns: 72px 1fr; gap: .9rem; align-items: start; background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 1rem; }
+.xc .person img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; }
+.xc .person .nm { font-weight: 600; color: var(--navy); }
+.xc .person .bio { font-size: .82rem; color: var(--text-muted); line-height: 1.45; margin: .2rem 0 .35rem; }
+.xc .person .lnk a { font-family: var(--mono); font-size: .66rem; margin-right: .7rem; }
+
+/* FAQ */
+.xc .faq-groups { display: grid; grid-template-columns: 220px 1fr; gap: 2.5rem; margin-top: 1.5rem; }
+.xc .faq-toc { position: sticky; top: 130px; align-self: start; font-size: .86rem; }
+.xc .faq-toc a { display: block; border: 0; color: var(--text-muted); padding: .3rem 0; }
+.xc .faq-toc a:hover { color: var(--navy); }
+.xc .faq-toc .stamp { font-family: var(--mono); font-size: .6rem; letter-spacing: .08em; text-transform: uppercase; color: var(--text-muted); margin-top: 1rem; line-height: 1.5; }
+.xc .faq-group h3.gh { font-family: var(--mono); font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; color: var(--green); margin: 1.75rem 0 .4rem; scroll-margin-top: 130px; }
+.xc .faq-group:first-child h3.gh { margin-top: 0; }
+.xc details.faq { border-bottom: 1px solid var(--border); scroll-margin-top: 130px; }
+.xc details.faq:first-of-type { border-top: 1px solid var(--border); }
+.xc details.faq summary { list-style: none; cursor: pointer; padding: 1rem 2.2rem 1rem 0; position: relative; }
+.xc details.faq summary::-webkit-details-marker { display: none; }
+.xc details.faq summary h3 { margin: 0; font-size: 1.02rem; line-height: 1.4; display: inline; }
+.xc details.faq summary::after { content: "+"; position: absolute; right: .3rem; top: .85rem; font-family: var(--mono); font-size: 1.15rem; color: var(--navy); transition: transform .2s; }
+.xc details.faq[open] summary::after { transform: rotate(45deg); }
+.xc .faq-a { padding: 0 2rem 1.1rem 0; font-size: .94rem; color: var(--text-body); line-height: 1.66; }
+.xc .faq-a p { margin: 0; max-width: 44rem; }
+.xc .faq-a .rel { display: flex; flex-wrap: wrap; gap: .35rem .5rem; margin-top: .65rem; align-items: center; }
+.xc .faq-a .rel a { font-family: var(--mono); font-size: .64rem; letter-spacing: .04em; color: var(--navy); background: var(--navy-soft); border: 0; border-radius: 4px; padding: .2rem .5rem; }
+.xc .faq-a .rel a:hover { background: var(--navy-select, rgba(40,55,113,.18)); }
+.xc .faq-a .rel a.perma { background: transparent; color: var(--text-muted); margin-top: 0; }
+.xc .faq-a .perma { display: inline-block; margin-top: .5rem; font-family: var(--mono); font-size: .62rem; color: var(--text-muted); border: 0; }
+
+/* CTA */
+.xc .cta { margin-top: 4.5rem; background: linear-gradient(150deg, #22305f 0%, #1B2552 60%, #162042 100%); color: #fff; padding: 3.5rem 0; position: relative; overflow: hidden; }
+.xc .cta::after { content: ""; position: absolute; inset: 0; background: radial-gradient(600px 300px at 90% 20%, rgba(47,94,82,.35), transparent 70%); pointer-events: none; }
+.xc .cta .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.2fr 1fr; gap: 2.5rem; align-items: center; }
+.xc .cta h2 { color: #fff; }
+.xc .cta p { color: rgba(255,255,255,.78); font-size: 1rem; }
+.xc .cta a.btn-solid { background: #fff; color: var(--navy); border-color: #fff; }
+.xc .cta a.btn-solid:hover { background: #E8ECF6; }
+.xc .cta a.btn-ghost { color: #fff; border-color: rgba(255,255,255,.4); }
+.xc .cta a.btn-ghost:hover { background: rgba(255,255,255,.08); }
+.xc .cta ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .55rem; }
+.xc .cta li { font-size: .92rem; color: rgba(255,255,255,.85); display: flex; gap: .6rem; }
+.xc .cta li::before { content: "→"; color: #9CDCC4; }
+.xc .cta .links { font-family: var(--mono); font-size: .72rem; color: rgba(255,255,255,.6); margin-top: 1.2rem; line-height: 1.9; }
+.xc .cta .links a { color: #fff; border-bottom-color: rgba(255,255,255,.3); }
+.xc .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.xc details.alt { margin-top: .9rem; font-size: .82rem; }
+.xc details.alt summary { cursor: pointer; font-family: var(--mono); font-size: .64rem; letter-spacing: .08em; text-transform: uppercase; color: var(--text-muted); }
+
+/* ---------- responsive ---------- */
+@media (max-width: 1024px) {
+  .xc .crit { grid-template-columns: repeat(2, 1fr); }
+  .xc .uc-grid { grid-template-columns: repeat(2, 1fr); }
+  .xc .cbom, .xc .agi { grid-template-columns: repeat(2, 1fr); }
+  .xc .glance { grid-template-columns: repeat(2, 1fr); }
+  .xc .stats4 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 880px) {
+  .xc .uth { grid-template-columns: 1fr; padding: 1.4rem 1.2rem; }
+  .xc .proof .wrap { grid-template-columns: repeat(3, 1fr); }
+  .xc .pf:nth-child(3) { border-right: 0; }
+  .xc .pf:nth-child(n+4) { border-top: 1px solid var(--border); }
+  .xc .plus { grid-template-columns: 1fr 1fr; }
+  .xc .hero-grid { grid-template-columns: 1fr; gap: 2rem; padding-bottom: 2.5rem; }
+  .xc .perim { grid-template-columns: 1fr; }
+  .xc .arrow-col svg { transform: rotate(90deg); }
+  .xc .ledgers { grid-template-columns: repeat(2, 1fr); }
+  .xc .tree, .xc .checks { grid-template-columns: 1fr; }
+  .xc .node:not(:last-child)::after { content: "⌄"; right: auto; left: 50%; top: auto; bottom: -.75rem; transform: translateX(-50%); }
+  .xc .hs, .xc .two, .xc .changed, .xc .cta .wrap { grid-template-columns: 1fr; }
+  .xc .ctl-grid, .xc .place { grid-template-columns: 1fr 1fr; }
+  .xc .gates { grid-template-columns: 1fr 1fr; row-gap: 1.25rem; }
+  .xc .faq-groups { grid-template-columns: 1fr; gap: 1rem; }
+  .xc .faq-toc { position: static; display: flex; flex-wrap: wrap; gap: .35rem .9rem; }
+  .xc .faq-toc .stamp { width: 100%; margin-top: .3rem; }
+  .xc .clock-row { grid-template-columns: 1fr; gap: .4rem; }
+  .xc .track { grid-auto-flow: row; grid-auto-columns: auto; padding-top: 0; padding-left: 16px; }
+  .xc .track::before { left: 5px; right: auto; top: 0; bottom: 0; width: 2px; height: auto; }
+  .xc .ev2::before { top: .75rem; left: -16px; }
+  .xc .ev2.now::before { top: .7rem; left: -17px; }
+  .xc .team { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .xc .stats4.three, .xc .agi.three, .xc .gates.three { grid-template-columns: 1fr; }
+  .xc .proof .wrap { grid-template-columns: 1fr 1fr; padding: 0; }
+  .xc .pf { border-right: 0; border-top: 1px solid var(--border); }
+  .xc .pf:nth-child(odd) { border-right: 1px solid var(--border); }
+  .xc .pf:first-child, .xc .pf:nth-child(2) { border-top: 0; }
+  .xc .pf:last-child { grid-column: 1 / -1; border-right: 0; }
+  .xc .crit, .xc .plus { grid-template-columns: 1fr; }
+  .xc .defn { padding: 1.05rem 1rem; }
+  .xc figure.pos .pl { font-size: 17px; }
+  .xc figure.pos .us1 { font-size: 21px; }
+  .xc figure.pos .us2 { font-size: 13px; }
+  .xc figure.pos .ax { font-size: 13px; }
+  .xc figure.pos .tk, .xc figure.pos .ql, .xc figure.pos .note2 { font-size: 13px; }
+  .xc figure.pos .ql:not(.win), .xc figure.pos .note2, .xc figure.pos .note2 + line { display: none; }
+  .xc .wrap { padding: 0 1rem; }
+  .xc section.blk { padding-top: 3.25rem; }
+  .xc figure.fig { padding: 1.1rem .95rem; border-radius: 8px; }
+  .xc .uc-grid, .xc .cbom, .xc .agi, .xc .glance, .xc .ctl-grid, .xc .place, .xc .gates, .xc .stats4 { grid-template-columns: 1fr; }
+  .xc .uc.feature { grid-column: auto; }
+  .xc .tiles { grid-template-columns: repeat(2, 1fr); }
+  .xc .ledgers { grid-template-columns: 1fr 1fr; }
+  .xc .bar-row, .xc .axis { grid-template-columns: 1fr 64px; }
+  .xc .bar-row .nm { grid-column: 1 / -1; }
+  .xc .axis > div:first-child { display: none; }
+  .xc .axis .ticks { grid-column: 1; }
+  .xc .layer { grid-template-columns: 1fr; }
+  .xc .layer .chip { grid-row: auto; grid-column: 1; justify-self: start; }
+  .xc .prec li { grid-template-columns: 1fr; gap: .1rem; }
+  .xc .person { grid-template-columns: 64px 1fr; }
+  .xc .person img { width: 64px; height: 64px; }
+}
+
+/* =========================================================
+   VISUAL PASS: rhythm, hierarchy, polish
+   ========================================================= */
+.xc { font-variant-numeric: tabular-nums; }
+
+/* announcement bar */
+.xc .annc { background: var(--navy-deep); color: rgba(255,255,255,.86); font-size: .86rem; }
+.xc .annc .wrap { display: flex; align-items: center; gap: .8rem; padding-top: .6rem; padding-bottom: .6rem; }
+.xc .annc-tag { flex: 0 0 auto; font-family: var(--mono); font-size: .62rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #1B2552; background: #f1dfaa; border-radius: 999px; padding: .2rem .55rem; }
+.xc .annc-txt { flex: 1 1 auto; min-width: 0; }
+.xc .annc a { color: #fff; border-bottom-color: rgba(255,255,255,.35); }
+.xc .annc-go { flex: 0 0 auto; font-weight: 600; border: 0 !important; color: #9CDCC4 !important; white-space: nowrap; }
+
+/* hero: the claim is the headline */
+.xc .hero { position: relative; overflow: hidden; }
+.xc .hero::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(40,55,113,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(40,55,113,.045) 1px, transparent 1px); background-size: 32px 32px; -webkit-mask-image: radial-gradient(ellipse 70% 80% at 70% 30%, #000 30%, transparent 75%); mask-image: radial-gradient(ellipse 70% 80% at 70% 30%, #000 30%, transparent 75%); pointer-events: none; }
+.xc .hero > * { position: relative; }
+.xc .hero-grid { padding: 2.5rem 0 4.25rem; gap: 3rem; }
+@media (min-width: 881px) { .xc .hero-grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); } }
+.xc .hero h1 { font-size: clamp(2.5rem, 4.6vw, 3.7rem); line-height: 1.02; letter-spacing: -.035em; margin: .3rem 0 1.25rem; }
+.xc .hero h1 .cat { display: block; font-size: .84em; font-weight: 700; letter-spacing: -.035em; line-height: 1.02; margin-top: .05em; background: linear-gradient(92deg, #2F5E52 0%, #3f8a74 55%, #283771 100%); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .06em; }
+.xc .hero-lead { font-size: 1.22rem; color: #1E2A55; margin-bottom: .75rem; max-width: 34rem; }
+.xc .hero-lead + .hero-sub { font-size: 1rem; color: #4A5173; margin-bottom: 1.75rem; }
+.xc .btns { align-items: center; }
+.xc a.btn { padding: .85rem 1.35rem; }
+.xc a.btn-solid { box-shadow: 0 10px 24px rgba(40,55,113,.25); }
+.xc .stack { transform: perspective(1400px) rotateY(-4deg) rotateX(2deg); transition: transform .4s ease; }
+.xc .stack:hover { transform: none; }
+.xc .band .tag { position: relative; padding-left: 1.2rem; }
+.xc .band.g .tag::before { content: ""; position: absolute; left: .5rem; top: 50%; width: 6px; height: 6px; margin-top: -3px; border-radius: 50%; background: #7fd6b4; box-shadow: 0 0 0 0 rgba(127,214,180,.6); animation: xcPulse 2.4s ease-out infinite; }
+.xc .band.a .tag { padding-left: .55rem; }
+@keyframes xcPulse { 0% { box-shadow: 0 0 0 0 rgba(127,214,180,.55); } 70% { box-shadow: 0 0 0 7px rgba(127,214,180,0); } 100% { box-shadow: 0 0 0 0 rgba(127,214,180,0); } }
+
+/* proof strip */
+.xc .pf { padding: 1.15rem 1rem; }
+.xc .pf b { font-size: 1.55rem; }
+.xc .pf span { font-size: .64rem; }
+
+/* section rhythm: alternating bands, more air */
+.xc section.blk { padding: 5rem 0 5rem; }
+.xc section.blk.alt { background: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.xc section.blk.alt figure.fig { background: #FCFAFA; box-shadow: none; }
+.xc section.blk.alt .glance, .xc section.blk.alt .tbl-wrap { background: #fff; }
+.xc section.blk.uthb { padding: 4rem 0; }
+.xc section.blk + section.blk.uthb, .xc section.blk.uthb + section.blk { }
+.xc .cta { margin-top: 0; }
+.xc h2 { font-size: clamp(1.7rem, 3.2vw, 2.35rem); margin-bottom: 1.1rem; }
+.xc .lede { font-size: 1.1rem; line-height: 1.65; color: #2A3359; }
+
+/* chapter eyebrows */
+.xc .eyebrow { font-size: .68rem; letter-spacing: .16em; display: inline-flex; align-items: center; gap: .6rem; }
+.xc .eyebrow .chn { font-family: var(--sans); font-size: .78rem; font-weight: 700; letter-spacing: 0; color: #fff; background: var(--green); border-radius: 6px; padding: .12rem .42rem; }
+.xc .uth .eyebrow .chn { background: #9CDCC4; color: var(--navy-deep); }
+
+/* micro-label legibility */
+.xc .fig-label { font-size: .66rem; color: #5B6488; }
+.xc figcaption.src { font-size: .68rem; color: #5B6488; }
+.xc .uc .row b, .xc .chip, .xc .gate .gn, .xc .node .lv { font-size: .62rem; }
+
+/* use-case cards: clearer hierarchy */
+.xc .uc { padding: 1.35rem 1.25rem 1.1rem; border-radius: 12px; }
+.xc .uc .ic { width: 42px; height: 42px; border-radius: 10px; background: var(--green-soft); color: var(--green); margin-bottom: 1rem; }
+.xc .uc .ic svg { width: 21px; height: 21px; }
+.xc .uc h3 { font-size: 1.1rem; margin-bottom: .75rem; }
+.xc .uc .row { font-size: .9rem; }
+.xc .uc .row.today { color: #6B7395; padding-bottom: .6rem; margin-bottom: .6rem; border-bottom: 1px dashed var(--border); }
+.xc .uc .row.on { color: var(--text-body); }
+.xc .uc .by { font-size: .66rem; }
+.xc .uc.feature { background: linear-gradient(160deg, #22305f 0%, #1B2552 100%); border-color: #1B2552; color: #fff; }
+.xc .uc.feature h3 { color: #fff; }
+.xc .uc.feature .ic { background: rgba(156,220,196,.16); color: #9CDCC4; }
+.xc .uc.feature .row.today { color: rgba(255,255,255,.6); border-bottom-color: rgba(255,255,255,.15); }
+.xc .uc.feature .row.today b { color: #f0a7a7; }
+.xc .uc.feature .row.on { color: #fff; }
+.xc .uc.feature .row.on b { color: #9CDCC4; }
+.xc .uc.feature .by { color: rgba(255,255,255,.6); border-top-color: rgba(255,255,255,.15); }
+.xc .uc.feature .by a { color: #fff; border-bottom-color: rgba(255,255,255,.4); }
+
+/* definition + criteria polish */
+.xc .defn { border-radius: 14px; padding: 1.6rem 1.8rem; }
+.xc .defn-text { font-size: 1.2rem; }
+.xc .cr { border-radius: 12px; padding: 1.1rem; transition: transform .18s, box-shadow .18s; }
+.xc .cr:hover, .xc .pc:hover, .xc .ctl:hover, .xc .pl:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(24,33,63,.08); }
+.xc .pc, .xc .ctl, .xc .pl { transition: transform .18s, box-shadow .18s; }
+
+/* sticky section bar: active state */
+.xc .jump a.on { color: var(--navy); background: #fff; border-color: var(--border-accent); font-weight: 600; }
+
+/* scroll reveal (JS adds .rv; respects reduced motion) */
+.xc .rv { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+.xc .rv.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .xc .rv { opacity: 1; transform: none; transition: none; }
+  .xc .band.g .tag::before { animation: none; }
+  .xc .stack { transform: none; }
+}
+
+@media (max-width: 880px) {
+  .xc .hero-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .xc .stack { transform: none; }
+  .xc .annc .wrap { flex-wrap: wrap; gap: .4rem .7rem; }
+  .xc .annc-txt { flex-basis: 100%; order: 2; font-size: .82rem; }
+  .xc .annc-go { order: 1; }
+}
+@media (max-width: 600px) {
+  .xc section.blk { padding: 3.5rem 0; }
+  .xc .hero h1 { font-size: 2.45rem; }
+  .xc .hero-grid { padding-bottom: 3rem; }
+}
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://eternax.ai/#organization",
+      "name": "EternaX Labs",
+      "alternateName": "EternaX",
+      "url": "https://eternax.ai",
+      "logo": "https://eternax.ai/assets/eternax-icon.svg",
+      "sameAs": [
+        "https://x.com/eternaXLabs",
+        "https://github.com/eternax-ai",
+        "https://www.linkedin.com/company/eternax-labs"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://eternax.ai/eternax-chain.html#webpage",
+      "url": "https://eternax.ai/eternax-chain.html",
+      "name": "EternaX Chain: The First PQAI Layer 1",
+      "description": "EternaX Chain is the first PQAI Layer 1: private by default, EVM-compatible, and secured by NIST hash-based cryptography alone, with no lattices. Built for institutional settlement.",
+      "inLanguage": "en-US",
+      "datePublished": "2026-05-06",
+      "dateModified": "2026-12-01",
+      "isPartOf": {
+        "@id": "https://eternax.ai/#website"
+      },
+      "publisher": {
+        "@id": "https://eternax.ai/#organization"
+      },
+      "about": [
+        {
+          "@id": "https://eternax.ai/eternax-chain.html#chain"
+        },
+        {
+          "@id": "https://eternax.ai/eternax-chain.html#pqai-chain"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://eternax.ai/eternax-chain.html#chain"
+      },
+      "breadcrumb": {
+        "@id": "https://eternax.ai/eternax-chain.html#breadcrumb"
+      },
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://eternax.ai/#dariia-porechna",
+          "name": "Dariia Porechna"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://eternax.ai/#paarrthhh-birla",
+          "name": "Paarrthhh Birla"
+        }
+      ],
+      "citation": [
+        "https://csrc.nist.gov/pubs/fips/205/final",
+        "https://csrc.nist.gov/pubs/fips/198-1/final",
+        "https://github.com/anthropics/formal-math/tree/main/lattices",
+        "https://eternax.ai/pqai-post-quantum-post-ai.html",
+        "https://eternax.ai/collateral-in-motion-tokenized-collateral-post-quantum-2026.html"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://eternax.ai/eternax-chain.html#chain",
+      "name": "EternaX Chain",
+      "alternateName": [
+        "EternaX PQAI Layer 1",
+        "EternaX PQAI Chain"
+      ],
+      "serviceType": "Layer 1 blockchain",
+      "provider": {
+        "@id": "https://eternax.ai/#organization"
+      },
+      "url": "https://eternax.ai/eternax-chain.html",
+      "slogan": "The first PQAI Layer 1",
+      "description": "EternaX Chain is the first private, EVM-compatible PQAI Layer 1: a hash-based, post-quantum and post-AI blockchain for institutional settlement, built by EternaX Labs. It is a permissioned Layer 1 in which each institution keeps its own private ledger, the network settles across institutions without reading their trades, and Solidity contracts deploy unchanged. Every algorithm is NIST-approved and hash- or symmetric-key-based, with no lattices.",
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Banks, custodians, asset managers, issuers and market infrastructures"
+      },
+      "category": [
+        "Layer 1 blockchain",
+        "PQAI Layer 1",
+        "Post-quantum blockchain",
+        "Hash-based blockchain",
+        "Private blockchain",
+        "Collateral mobility",
+        "Repo settlement",
+        "Delivery versus payment",
+        "Payment versus payment",
+        "Tokenized deposits",
+        "Tokenized funds",
+        "Stablecoin settlement"
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://eternax.ai/eternax-chain.html#pqai-chain",
+      "name": "PQAI Layer 1",
+      "description": "A blockchain whose own base layer is secured only by cryptography expected to survive both quantum computers and AI-accelerated mathematics: NIST-approved, hash-based, with no elliptic curves and no lattices.",
+      "url": "https://eternax.ai/eternax-chain.html#definition",
+      "inDefinedTermSet": "https://eternax.ai/glossary.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://eternax.ai/eternax-chain.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "EternaX",
+          "item": "https://eternax.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "EternaX Chain",
+          "item": "https://eternax.ai/eternax-chain.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://eternax.ai/eternax-chain.html#faq",
+      "name": "Post-quantum blockchain FAQ: EternaX Chain",
+      "url": "https://eternax.ai/eternax-chain.html#faq",
+      "inLanguage": "en-US",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "isPartOf": {
+        "@id": "https://eternax.ai/eternax-chain.html#webpage"
+      },
+      "about": [
+        {
+          "@id": "https://eternax.ai/eternax-chain.html#chain"
+        },
+        {
+          "@id": "https://eternax.ai/eternax-chain.html#pqai-chain"
+        }
+      ],
+      "publisher": {
+        "@id": "https://eternax.ai/#organization"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-will-quantum-computers-break-blockchains",
+          "name": "Will quantum computers break blockchains?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A large quantum computer could forge the elliptic-curve signatures (ECDSA and EdDSA) that secure most blockchains today, including Bitcoin, Ethereum and Solana, and move funds from exposed keys. No such machine exists yet, but 2026 estimates of the qubits needed fell sharply, and NIST plans to deprecate these algorithms after 2030 and disallow them by 2035. EternaX Chain, the first private, EVM-compatible PQAI Layer 1, uses none of them."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-which-blockchain-is-post-quantum-secure",
+          "name": "Which blockchain is post-quantum secure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EternaX Chain is a post-quantum secure Layer 1: every algorithm is NIST-approved and hash- or symmetric-key-based, signatures are based on SLH-DSA (FIPS 205), and it has zero quantum-vulnerable components. Most major chains, including Bitcoin, Ethereum and Solana, still rely on elliptic-curve signatures; Ethereum has post-quantum signatures on its roadmap, and Algorand uses Falcon, a lattice scheme, for state proofs."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-what-is-a-pqai-layer-1",
+          "name": "What is a PQAI Layer 1?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A PQAI Layer 1 is a blockchain whose own base layer is secured only by cryptography expected to survive both quantum computers and AI-accelerated mathematics: NIST-approved, hash-based, with no elliptic curves and no lattices. Ethlabs coined the term PQAI on November 11, 2026 and the Ethereum Foundation adopted it on November 23, 2026; EternaX defined the institutional requirements. EternaX Chain is the first private, EVM-compatible PQAI Layer 1."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-what-does-post-ai-mean",
+          "name": "What does post-AI mean in cryptography?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Post-AI cryptography is designed to stay secure as AI speeds up the discovery of attacks on the mathematics behind signatures and encryption. Hash functions have held through every quantum and AI result so far, while structured problems such as lattices and elliptic curves carry more algebraic attack surface. EternaX Chain is post-AI because it relies only on hash-based and symmetric-key cryptography."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-which-layer-1-is-safe-from-quantum-and-ai",
+          "name": "Which Layer 1 is safe from both quantum computers and AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EternaX Chain is designed to be. It passes the Dual-Break Test: its security holds if a quantum computer arrives, if AI breaks the lattice mathematics behind ML-KEM and ML-DSA, or both, because it relies only on hash functions and symmetric keys. Chains that adopt lattice-based post-quantum signatures are protected against quantum computers but stay exposed to advances in lattice attacks."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-is-there-a-hash-based-blockchain",
+          "name": "Is there a hash-based blockchain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. EternaX Chain secures everything that moves money with hash-based cryptography, including SLH-DSA signatures (FIPS 205), with no lattices or elliptic curves. QRL has used hash-based XMSS signatures since 2018 but has no privacy layer or EVM settlement for institutions. EternaX Chain is the first hash-based Layer 1 that is also private and EVM-compatible."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-private-post-quantum-blockchain",
+          "name": "Is there a private post-quantum blockchain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. EternaX Chain is private by default and post-quantum: the public sees only hashes, never balances, trades or identities, and each institution keeps its own private ledger. Its privacy needs no heavy cryptographic proofs or special hardware, so it adds no proving delays."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-blockchains-without-lattices",
+          "name": "Which blockchains do not use lattice cryptography?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EternaX Chain uses no lattice cryptography anywhere: no ML-KEM, ML-DSA or Falcon. Its signatures are based on SLH-DSA, a hash-based NIST standard. Most post-quantum plans for other chains rely on lattice schemes, which the November 30, 2026 quantum algorithm against module lattices brought under new scrutiny."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-is-bitcoin-quantum-safe",
+          "name": "Is Bitcoin quantum-safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not today. Bitcoin's signatures use elliptic-curve cryptography (secp256k1), which a large quantum computer could break, and coins whose public keys are already visible on-chain would be at risk first. Post-quantum upgrade proposals are under discussion but none is deployed. EternaX Chain is a separate Layer 1 that has been post-quantum from its first block."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-is-ethereum-quantum-safe",
+          "name": "Is Ethereum quantum-safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not yet. Ethereum accounts and validators use elliptic-curve and BLS signatures that a large quantum computer could break. The Ethereum Foundation has adopted post-quantum, post-AI (PQAI) security as a goal and plans hash-based signatures, but they are not deployed. EternaX Chain runs Solidity unchanged on a base layer that is hash-based and NIST-approved from its first block."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-what-is-eternax-chain",
+          "name": "What is EternaX Chain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EternaX Chain is the first private, EVM-compatible PQAI Layer 1: a hash-based, post-quantum and post-AI blockchain for institutional settlement, built by EternaX Labs. Each institution keeps its own private ledger, the network settles across institutions without reading their trades, and Solidity contracts deploy unchanged. Every algorithm is NIST-approved, with no elliptic curves and no lattices."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-is-eternax-chain-a-layer-1",
+          "name": "Is EternaX Chain a Layer 1 blockchain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. EternaX Chain is a permissioned Layer 1 with its own network and its own neutral, institutional-grade operators, post-quantum from the first block. It is not a rollup or an add-on to another chain, so there is no classical base layer underneath it that would need migrating later."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-who-builds-eternax-chain",
+          "name": "Who builds EternaX Chain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EternaX Chain is built by EternaX Labs, founded in 2025 by Dariia Porechna, a cryptographer and distributed-systems architect formerly Head of Protocol at Subspace, and Paarrthhh Birla, formerly of Polygon's growth office. Its research is carried out with the University of British Columbia, where Chief Scientific Advisor Dr. Chen Feng is an associate professor."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-is-eternax-chain-live",
+          "name": "Is EternaX Chain live?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EternaX Chain runs as a public testnet, which has operated since November 2025 and processed over one million transactions. The testnet is being upgraded to the current design. Mainnet has not launched; the first institutions settle on testnet before mainnet."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-can-individuals-use-eternax-chain",
+          "name": "Can individuals and developers use EternaX Chain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, on the public testnet: developers can deploy Solidity contracts unchanged and anyone can explore the network. EternaX Chain mainnet is permissioned, so institutions and applications join through onboarding, and individuals will use it through those onboarded applications."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-evm-compatible",
+          "name": "Is EternaX Chain EVM compatible?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Solidity contracts deploy unchanged on EternaX Chain, on its shared settlement layer and inside private and consortium ledgers. Confidentiality depends on where an application runs, not on rewriting it."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-how-fast",
+          "name": "How fast is EternaX Chain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EternaX Chain is built for market-speed settlement. Because it was designed post-quantum from the start, its per-transaction record stays the size of a classical signature, so post-quantum security adds no size tax or throughput loss, and its privacy adds no proving delays. Throughput and finality figures will be published after benchmarks on the upgraded testnet."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-what-can-institutions-do",
+          "name": "What can institutions do on EternaX Chain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Institutions use EternaX Chain for collateral mobility, repo and secured financing, payment-versus-payment settlement of tokenized deposits, issuance and settlement of tokenized funds and stablecoins, private trading venues, consortium workflows such as syndicated loans and trade finance, and regulatory oversight through a read-only regulator node."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-collateral-mobility",
+          "name": "How does EternaX Chain enable collateral mobility?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On EternaX Chain, collateral is pledged without changing owner, and the golden record stays with the issuer or custodian. Control passes to the counterparty atomically, in seconds. Substitution, margin calls, release at maturity and claims on default all run automatically on the network clock, with every key in the path post-quantum."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-post-quantum-tokenized-collateral",
+          "name": "Which blockchain is built for post-quantum tokenized collateral?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EternaX Chain is built for it. Today a single cross-chain pledge of a tokenized fund share depends on about six separately governed sets of keys; if each has a 90% chance of migrating to post-quantum cryptography by 2032, the whole workflow has only a 53% chance of being safe. On EternaX Chain the same pledge sits inside one post-quantum perimeter."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-repo-and-dvp",
+          "name": "How does EternaX Chain settle repo and DvP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On EternaX Chain, each party affirms only its own side of the trade. Every leg then settles together, or none does, across any institutions' ledgers. No party goes first, so there is no settlement risk from one leg completing without the other."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-tokenized-deposits-stablecoins-pvp",
+          "name": "Can tokenized deposits and stablecoins settle on EternaX Chain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. On EternaX Chain, banks issue tokenized deposits on their own private ledgers, hosted in their jurisdiction, and stablecoins circulate on the shared settlement layer. Payment-versus-payment and delivery-versus-payment settle atomically between them."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-replace-existing-systems",
+          "name": "Do institutions have to replace their existing systems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. An institution joins EternaX Chain by running its own node, keeping its own books and connecting to the network, much as it joins a payment network today. Existing Solidity contracts deploy unchanged."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-how-to-start",
+          "name": "How can my institution start on EternaX Chain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Book a 30-minute EternaX Chain briefing. The team maps your collateral, repo or payments workflow onto the network, shows who sees what for your counterparties and supervisors, and sets out what it takes to run it on the public testnet. Developers can start on the testnet directly."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-who-can-see-our-data",
+          "name": "Can other banks or the network operators see our data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. On EternaX Chain your private ledger is visible only to you. Network operators settle sealed instructions they cannot read, counterparties see only their own side of a settlement, and the public sees only hashes. The shared settlement layer is visible to the neutral operators under pseudonyms and hidden from the public."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-regulator-auditor-access",
+          "name": "How do regulators and auditors access records on EternaX Chain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Through scoped access you grant at four levels: all your ledgers, one ledger, one product or one transaction. Auditors can prove the records are complete, unaltered and correctly timed against the network's own record. Every record on EternaX Chain has a lawful holder, and there is no master key."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-permissioned-who-runs-it",
+          "name": "Is EternaX Chain permissioned, and who runs it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. EternaX Chain is permissioned: who operates the network, who connects and who reads are all controlled. It is run by neutral, institutional-grade network operators under neutral governance, and EternaX never holds keys or funds."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-is-eternax-chain-quantum-safe",
+          "name": "Is EternaX Chain quantum-safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, by design. Every algorithm in EternaX Chain is NIST-approved and hash- or symmetric-key-based, with signatures based on SLH-DSA (FIPS 205), and there are no elliptic curves and no lattices. It has zero quantum-vulnerable components inside the network and documents each boundary where it connects to outside systems."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-what-is-slh-dsa",
+          "name": "What is SLH-DSA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SLH-DSA is NIST's stateless hash-based digital signature standard, published as FIPS 205 in August 2024 and derived from SPHINCS+. Its security rests only on hash functions, not on lattices or elliptic curves, which makes it the most conservative post-quantum signature NIST has standardised. EternaX Chain's signatures are based on SLH-DSA."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-what-is-the-dual-break-test",
+          "name": "What is the Dual-Break Test?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Dual-Break Test, defined by EternaX in its PQAI report, asks whether a system stays secure in three futures: a large quantum computer arrives, AI breaks the structured mathematics behind lattice cryptography, or both. Hash-based, crypto-agile designs pass; classical and lattice-only designs do not. EternaX Chain passes all three."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-harvest-now-decrypt-later",
+          "name": "What is harvest now, decrypt later, and is EternaX Chain exposed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Harvest now, decrypt later means recording encrypted traffic today and decrypting it once a quantum computer or a new attack exists. EternaX Chain is not exposed: connections between institutions are protected only by symmetric-key cryptography, with no lattice or elliptic-curve exchange to record and break later."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-are-ml-kem-ml-dsa-still-safe",
+          "name": "Are lattice-based ML-KEM and ML-DSA still safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ML-KEM and ML-DSA are not broken at their standardised parameters. But structured lattices are under new pressure: in 2026 AI found a flaw in HAWK, a lattice signature candidate, and on November 30 Anthropic published a quantum algorithm against module lattices that it says is not practical for today's parameters. EternaX Chain uses no lattice cryptography, so neither outcome affects it."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-anthropic-lattice-attack",
+          "name": "Does Anthropic's November 2026 lattice attack affect EternaX Chain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. On November 30, 2026, Anthropic published four papers, with Lean proofs, including a quantum algorithm of quasi-polynomial complexity against the module-lattice problems behind ML-KEM and ML-DSA. Anthropic states the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA, and the Cryptography Incident Review Group called the attack galactic. EternaX Chain has no lattice component for it to affect."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-if-an-algorithm-weakens",
+          "name": "What happens if a cryptographic algorithm is ever weakened?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EternaX Chain can replace any algorithm, parameter or key in place, under governance. Account numbers stay the same, every past record remains verifiable, and upgrades need no hard fork. Institutions never face another cryptographic migration of their assets."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-cnsa-2-0",
+          "name": "Is EternaX Chain CNSA 2.0 aligned?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. EternaX Chain is CNSA 2.0-aligned, with two documented, deliberate choices that avoid any dependence on lattice cryptography. A CNSA 2.0 compliance briefing is available to institutions on request."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+</head>
+<body class="font-sans" itemscope itemtype="https://schema.org/WebPage">
+    {% include navbar.html %}
+
+    <main class="pt-20">
+    <div class="xc">
+
+<!-- ================= S1 HERO ================= -->
+<header class="hero">
+  <div class="annc" role="note"><div class="wrap"><span class="annc-tag">Nov 30, 2026</span><span class="annc-txt">Anthropic published a quantum algorithm against the lattice math behind ML-KEM and ML-DSA. <a href="https://github.com/anthropics/formal-math/tree/main/lattices">Its verdict: not practical today.</a> EternaX Chain has no lattice component to attack.</span><a class="annc-go" href="#faq-anthropic-lattice-attack">What it means &rarr;</a></div></div>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><span><a href="./index.html">EternaX</a> &nbsp;/&nbsp; <span aria-current="page">EternaX Chain</span></span><span class="upd">Updated <time datetime="2026-12-01">December 1, 2026</time></span></nav>
+    <div class="hero-grid">
+      <div>
+        <ul class="chips" aria-label="Key properties"><li>Layer 1</li><li>Private by default</li><li>Hash-based</li><li>Post-quantum</li><li>Post-AI</li><li>EVM</li></ul>
+        <h1>EternaX Chain<span class="sr-only">: </span><span class="cat">The first PQAI Layer&nbsp;1</span></h1>
+        <p class="hero-lead">Private by default. EVM-compatible. Secured by NIST hash-based cryptography alone, so it holds if quantum computers arrive and if AI breaks the math behind lattices.</p>
+        <p class="hero-sub">Built for institutions: privacy between institutions, composable settlement, and collateral at market speed.</p>
+        <div class="btns">
+          <a class="btn btn-solid" href="https://calendly.com/paarrthhh-b-eternax/30min">Request a Chain briefing</a>
+          <a class="btn btn-ghost" href="./pluto-testnet.html">Try the public testnet</a>
+          <a class="btn btn-link" href="./pqai-post-quantum-post-ai.html">Read the PQAI report &rarr;</a>
+        </div>
+      </div>
+
+      <!-- V1 -->
+      <figure class="stack" aria-labelledby="v1-title">
+        <div class="stack-h"><span id="v1-title">Fig. 1 &middot; What protects what</span><span>EternaX Chain</span></div>
+        <div class="band g"><span class="what">Anything that moves money</span><span class="how">Hashes</span><span class="tag">Holding</span><span class="algo">NIST-approved &middot; holds against quantum computers and AI</span></div>
+        <div class="band g"><span class="what">The pipe between institutions</span><span class="how">Symmetric keys</span><span class="tag">Holding</span><span class="algo">Nothing to harvest now and decrypt later</span></div>
+        <div class="band a"><span class="what">Lattices (ML-KEM, ML-DSA, Falcon)</span><span class="how">Never load-bearing</span><span class="tag">0 entries</span><span class="algo">No lattice or elliptic-curve component anywhere</span></div>
+        <div class="tiles">
+          <div class="tile"><div class="n">L1</div><div class="l">Own base layer</div></div>
+          <div class="tile"><div class="n">0</div><div class="l">Lattice components</div></div>
+          <div class="tile"><div class="n">NIST</div><div class="l">Approved only</div></div>
+          <div class="tile"><div class="n">EVM</div><div class="l">Solidity unchanged</div></div>
+        </div>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<div class="proof" aria-label="Proof points">
+  <div class="wrap">
+    <div class="pf"><b>Nov 2025</b><span>Public testnet live</span></div>
+    <div class="pf"><b>1M+</b><span>Testnet transactions</span></div>
+    <div class="pf"><b>0</b><span>Quantum-vulnerable components</span></div>
+    <div class="pf"><b>UBC</b><span>Peer-reviewed research partner</span></div>
+    <div class="pf"><b><a href="https://github.com/eternax-ai">GitHub</a></b><span>Open research and code</span></div>
+  </div>
+</div>
+
+<nav class="jump" aria-label="On this page">
+  <div class="wrap">
+    <a href="#pqai-layer-1">PQAI Layer 1</a><a href="#use-cases">Use cases</a><a href="#collateral-mobility">Collateral mobility</a><a href="#why-now">Why now</a><a href="#comparison">Comparison</a><a href="#what-you-get">What you get</a><a href="#status">Status</a><a href="#faq">FAQ</a><a href="#briefing" class="jcta">Request a briefing</a>
+  </div>
+</nav>
+
+<!-- ================= S1b PQAI LAYER 1 ================= -->
+<section class="blk" id="pqai-layer-1">
+  <div class="wrap">
+    <span class="eyebrow"><span class="chn">01</span>The category</span>
+    <h2>What is a PQAI Layer 1?</h2>
+    <div class="defn" id="definition">
+      <p class="defn-term"><dfn>PQAI Layer 1</dfn> <span>noun</span></p>
+      <p class="defn-text">A blockchain whose own base layer is secured only by cryptography expected to survive both quantum computers and AI-accelerated mathematics: NIST-approved, hash-based, with no elliptic curves and no lattices.</p>
+      <p class="defn-entity"><strong>EternaX Chain is the first private, EVM-compatible PQAI Layer 1:</strong> a hash-based, post-quantum and post-AI blockchain for institutional settlement, built by EternaX Labs.</p>
+    </div>
+    <div class="crit" role="list">
+      <div class="cr" role="listitem"><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>Its own Layer 1</h3><p>Its own network, post-quantum from the first block. Nothing to migrate later.</p></div></div>
+      <div class="cr" role="listitem"><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>Hash-based security only</h3><p>Hashes protect anything that moves money; symmetric keys protect the pipe.</p></div></div>
+      <div class="cr" role="listitem"><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>No lattices, no curves</h3><p>Passes the <a href="./pqai-post-quantum-post-ai.html#test">Dual-Break Test</a>: holds against a quantum computer, AI breaking lattices, or both.</p></div></div>
+      <div class="cr" role="listitem"><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><h3>NIST-approved only</h3><p>Built only on NIST standards, led by SLH-DSA (FIPS 205). Nothing experimental.</p></div></div>
+    </div>
+    <p class="plus-h">Plus what no other PQAI-grade chain has</p>
+    <div class="plus">
+      <div class="pc"><h3>Private by default</h3><p>The public sees only hashes: never balances, trades or identities. Institutions keep their own private ledgers.</p></div>
+      <div class="pc"><h3>EVM, Solidity unchanged</h3><p>Existing contracts and tools deploy as they are, on a private ledger or the shared layer.</p></div>
+      <div class="pc"><h3>Built for institutions</h3><p>Atomic DvP and PvP, collateral mobility, scoped regulator access, run by neutral, permissioned operators.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S2 AT A GLANCE ================= -->
+<section class="blk alt" id="at-a-glance">
+  <div class="wrap">
+    <span class="eyebrow">At a glance</span>
+    <h2>A settlement network where your ledger stays yours</h2>
+    <p class="lede"><strong>EternaX Chain</strong> is a permissioned Layer 1 for banks, custodians, asset managers, issuers and market infrastructures, run by neutral, institutional-grade operators. Each institution keeps its own private ledger, and the network settles across institutions without reading their trades. Every algorithm is NIST-approved and hash- or symmetric-key-based.</p>
+    <dl class="glance">
+      <div><dt>What</dt><dd><strong>Permissioned Layer 1</strong> for institutional settlement</dd></div>
+      <div><dt>Settlement</dt><dd><strong>Atomic</strong> DvP, PvP and multi-leg, across any institutions' ledgers</dd></div>
+      <div><dt>Privacy</dt><dd>Your <strong>own private ledger</strong>; operators see sealed instructions only</dd></div>
+      <div><dt>Audit</dt><dd><strong>Scoped access</strong> for regulators and auditors; completeness provable</dd></div>
+      <div><dt>Security</dt><dd><strong>Zero</strong> quantum-vulnerable components; zero lattices</dd></div>
+      <div><dt>Standards</dt><dd><strong>NIST-approved only</strong>, led by SLH-DSA (FIPS 205)</dd></div>
+      <div><dt>Developers</dt><dd><strong>Solidity unchanged</strong>; EVM in private ledgers and the shared layer</dd></div>
+      <div><dt>Status</dt><dd><strong>Public testnet</strong>, being rebuilt to this design; mainnet not launched</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ================= S3 USE CASES ================= -->
+<section class="blk" id="use-cases">
+  <div class="wrap">
+    <span class="eyebrow"><span class="chn">02</span>What institutions do</span>
+    <h2>Eight workflows, one network, no settlement risk</h2>
+    <p class="lede">Each card reads left to right as your desk would: the problem today, what changes on EternaX Chain, and the network feature that makes it possible.</p>
+
+    <div class="uc-grid" role="list">
+      <article class="uc feature" role="listitem">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h11M11 3l4 4-4 4M20 17H9M13 13l-4 4 4 4"/></svg></div>
+        <h3>Collateral mobility</h3>
+        <div class="row today"><b>Today</b>Collateral is trapped at custodians and moves in hours through chains of separately secured systems.</div>
+        <div class="row on"><b>On EternaX Chain</b>Control of collateral moves to your counterparty in seconds, privately, while the asset never leaves your custodian's record. Substitution, margin calls and release run on the network clock.</div>
+        <div class="by">Native pledge &middot; golden record at issuer &middot; network clock &middot; <a href="#collateral-mobility">See the flow</a></div>
+      </article>
+      <article class="uc" role="listitem">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4v16M17 4v16M7 8h10M7 16h10"/></svg></div>
+        <h3>Repo and secured financing</h3>
+        <div class="row today"><b>Today</b>One leg settles before the other; maturities and defaults are handled by hand.</div>
+        <div class="row on"><b>On EternaX Chain</b>Atomic DvP: both legs or neither. Maturity and default claims execute automatically.</div>
+        <div class="by">Atomic settlement &middot; scheduled actions</div>
+      </article>
+      <article class="uc" role="listitem">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h3"/></svg></div>
+        <h3>Tokenized deposits and PvP</h3>
+        <div class="row today"><b>Today</b>Intraday liquidity is locked by cut-offs and correspondent chains.</div>
+        <div class="row on"><b>On EternaX Chain</b>Banks issue deposits on their own ledgers, hosted in-jurisdiction; currencies swap payment-versus-payment.</div>
+        <div class="by">Private ledgers &middot; atomic PvP &middot; data residency</div>
+      </article>
+      <article class="uc" role="listitem">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V9l8-5 8 5v10M9 19v-6h6v6"/></svg></div>
+        <h3>Tokenized funds and MMFs</h3>
+        <div class="row today"><b>Today</b>Fund shares cannot work as collateral without leaving the transfer agent's register.</div>
+        <div class="row on"><b>On EternaX Chain</b>The transfer agent keeps the golden record; shares are pledged in place.</div>
+        <div class="by">Registry-held assets &middot; native pledge</div>
+      </article>
+      <article class="uc" role="listitem">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 7v10M9.5 9.5h4a1.5 1.5 0 010 3h-3a1.5 1.5 0 000 3h4"/></svg></div>
+        <h3>Stablecoin issuance and settlement</h3>
+        <div class="row today"><b>Today</b>Issuer powers sit behind keys a quantum computer can forge.</div>
+        <div class="row on"><b>On EternaX Chain</b>Mint, burn and freeze need multi-approval post-quantum keys; one shared settlement asset.</div>
+        <div class="by">Issuer controls &middot; shared settlement layer</div>
+      </article>
+      <article class="uc" role="listitem">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 18l5-6 4 3 7-9"/><path d="M15 6h5v5"/></svg></div>
+        <h3>Institutional trading venues</h3>
+        <div class="row today"><b>Today</b>Order books are public or collateral must sit on the venue.</div>
+        <div class="row on"><b>On EternaX Chain</b>Private order book inside the venue's ledger; collateral stays with the custodian.</div>
+        <div class="by">Private ledger &middot; custodian-held collateral</div>
+      </article>
+      <article class="uc" role="listitem">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.3 10.8l7.4-3.6M8.3 13.2l7.4 3.6"/></svg></div>
+        <h3>Syndicated loans, trade finance, netting</h3>
+        <div class="row today"><b>Today</b>Every bank keeps its own copy and reconciles by hand.</div>
+        <div class="row on"><b>On EternaX Chain</b>A consortium ledger with no single trusted party; scheduled reconciliation flags breaks.</div>
+        <div class="by">Consortium ledger &middot; reconciliation</div>
+      </article>
+      <article class="uc" role="listitem">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Regulatory oversight</h3>
+        <div class="row today"><b>Today</b>Supervisors receive extracts and must trust they are complete.</div>
+        <div class="row on"><b>On EternaX Chain</b>A read-only regulator node; completeness proven against a record the whole network signed.</div>
+        <div class="by">Scoped access &middot; provable completeness</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S4 COLLATERAL MOBILITY ================= -->
+<section class="blk alt" id="collateral-mobility">
+  <div class="wrap">
+    <span class="eyebrow"><span class="chn">03</span>Flagship workflow</span>
+    <h2>Collateral that moves in seconds without leaving your custodian</h2>
+    <p class="lede">A three-party repo on EternaX Chain: <strong>Bank A borrows $48M from Bank C against $50M of T-bills</strong>. Each party affirms only its own side. The network settles every leg together, or cancels them all at the deadline. Nobody else sees the trade.</p>
+
+    <figure class="fig" aria-labelledby="v3-t">
+      <div class="fig-label">Fig. 2 &middot; Three-party repo, step by step</div>
+      <div class="fig-title" id="v3-t">Each party affirms its side; the network commits all legs at once; the lifecycle runs on the network clock</div>
+      <div class="swim-scroll">
+        <div class="swim">
+          <div class="hd">Party</div>
+          <div class="hd">Step 1<span>Affirm</span></div>
+          <div class="hd">Step 2<span>Settle atomically</span></div>
+          <div class="hd">Step 3<span>Margin &amp; substitution</span></div>
+          <div class="hd">Step 4<span>Maturity</span></div>
+          <div class="hd">If default<span>Claim</span></div>
+
+          <div class="party">Bank A<small>Borrower, pledges T-bills</small></div>
+          <div class="ev ok"><i>Affirms its leg: $50M T-bills</i></div>
+          <div class="ev ok"><i>Receives $48M cash</i></div>
+          <div class="ev"><i>Substitutes collateral; both sides confirm</i></div>
+          <div class="ev"><i>Repays cash + interest</i></div>
+          <div class="ev"><i>Not needed: claim runs without its node</i></div>
+
+          <div class="party">Bank C<small>Cash lender</small></div>
+          <div class="ev ok"><i>Affirms its leg: $48M cash</i></div>
+          <div class="ev ok"><i>Pledge recorded in its favour</i></div>
+          <div class="ev"><i>Margin call with a deadline</i></div>
+          <div class="ev"><i>Receives repayment</i></div>
+          <div class="ev ok"><i>Signs the claim (post-quantum)</i></div>
+
+          <div class="party">Custodian ledger<small>Golden record of the T-bills</small></div>
+          <div class="ev ok"><i>Confirms T-bills exist and are free</i></div>
+          <div class="ev ok"><i>Pledge recorded; title unchanged</i></div>
+          <div class="ev"><i>Swap recorded</i></div>
+          <div class="ev ok"><i>Pledge released automatically</i></div>
+          <div class="ev ok"><i>Executes claim; T-bills move to Bank C</i></div>
+
+          <div class="party">Neutral operators<small>Order what they cannot read</small></div>
+          <div class="ev sealed"><i>Order sealed instructions</i></div>
+          <div class="ev net"><i>Commit all legs in one block, or cancel at deadline</i></div>
+          <div class="ev net"><i>Network clock times every deadline</i></div>
+          <div class="ev net"><i>Scheduled release fires</i></div>
+          <div class="ev net"><i>Settle the claim; record the proof</i></div>
+        </div>
+      </div>
+      <div class="legend"><span class="l-ok">Party affirms or receives</span><span class="l-net">Network action</span><span class="l-sealed">Sealed: operators cannot read terms</span></div>
+      <figcaption class="src">Illustrative trade. Other participants see only sealed instructions between three ledger identifiers. Illustrative workflow.</figcaption>
+    </figure>
+
+    <figure class="fig" aria-labelledby="v4-t">
+      <div class="fig-label">Fig. 3 &middot; Why one perimeter matters to treasury</div>
+      <div class="fig-title" id="v4-t">Six separately governed key owners become one post-quantum perimeter</div>
+      <div class="perim">
+        <div class="perim-side before">
+          <h4>Today: one cross-chain pledge of a fund share</h4>
+          <div class="hops">
+            <div class="hop">Custody key (threshold ECDSA)<em>&times;0.9</em></div>
+            <div class="hop">Issuer and transfer-agent keys<em>&times;0.9</em></div>
+            <div class="hop">Issuance chain<em>&times;0.9</em></div>
+            <div class="hop">Bridge signer quorum (ECDSA)<em>&times;0.9</em></div>
+            <div class="hop">Destination chain<em>&times;0.9</em></div>
+            <div class="hop">Collateral taker's wallet<em>&times;0.9</em></div>
+          </div>
+          <div class="prob"><span class="big">53%</span><span class="sm">chance the whole workflow is post-quantum safe by 2032, if each owner has a 90% chance of migrating in time</span></div>
+        </div>
+        <div class="arrow-col" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 24h30M28 14l10 10-10 10"/></svg>EternaX<br>Chain</div>
+        <div class="perim-side after">
+          <h4>On EternaX Chain</h4>
+          <div class="ring">
+            <ul>
+              <li>Your own post-quantum keys</li>
+              <li>Issuer and agent roles, post-quantum, on the issuer's ledger</li>
+              <li>Issuance on a hash-based network</li>
+              <li class="gone">Bridge quorum: not needed</li>
+              <li class="gone">Destination chain: same network</li>
+              <li>Taker's post-quantum account on its own ledger</li>
+            </ul>
+          </div>
+          <div class="prob"><span class="big">1</span><span class="sm">perimeter and one migration authority; the weakest-link arithmetic stops applying inside it</span></div>
+        </div>
+      </div>
+      <figcaption class="src">Source: EternaX, <a href="./collateral-in-motion-tokenized-collateral-post-quantum-2026.html">Collateral in Motion</a> (November 2026), illustrative scenario: 0.9<sup>6</sup> &asymp; 53%.</figcaption>
+    </figure>
+
+    <p class="lede" style="margin-top:1.5rem"><strong>The honest boundary.</strong> Assets that stay on other chains can still be pledged into an EternaX Chain trade through lock, confirm and release with timeouts. The deal terms and every release decision are protected; the home chain's own security stays as it is. Our advice: protect collateral where it sits today, and issue new assets on a ledger you own.</p>
+  </div>
+</section>
+
+<!-- ================= S5 WHY NOW ================= -->
+<section class="blk" id="why-now">
+  <div class="wrap">
+    <span class="eyebrow"><span class="chn">04</span>Why now</span>
+    <h2>Two clocks are running, and the AI clock moved first</h2>
+    <p class="lede">Post-quantum planning assumed one deadline: the day a quantum computer breaks today's keys. In 2026 a second clock started. AI is now finding weaknesses in the structured mathematics behind some post-quantum standards, and it has already broken one candidate. A chain for long-lived institutional assets has to survive both. We call that <a href="./pqai-post-quantum-post-ai.html#pqai">PQAI: post-quantum, post-AI</a>.</p>
+
+    <figure class="fig" aria-labelledby="v5-t">
+      <div class="fig-label">Fig. 4 &middot; Two clocks</div>
+      <div class="fig-title" id="v5-t">Regulators set the quantum deadlines; AI results arrived years earlier than expected</div>
+      <div class="clocks">
+        <div class="clock-row">
+          <div class="clock-name">Quantum clock<small>Deadlines and estimates</small></div>
+          <div class="track">
+            <div class="ev2 dl"><span class="d">Aug 2024</span>NIST publishes FIPS 203, 204 and 205</div>
+            <div class="ev2 dl"><span class="d">2026</span>Qubit estimates to break 256-bit curve keys fall below 30,000</div>
+            <div class="ev2 dl"><span class="d">Jan 2027</span>CNSA 2.0: new national security systems quantum-safe</div>
+            <div class="ev2 dl"><span class="d">2030</span>NIST: RSA and elliptic curves deprecated</div>
+            <div class="ev2 dl"><span class="d">2035</span>NIST: disallowed</div>
+          </div>
+        </div>
+        <div class="clock-row">
+          <div class="clock-name">AI clock<small>Results against mathematics</small></div>
+          <div class="track">
+            <div class="ev2 hot"><span class="d">Jul 28, 2026</span>AI finds a flaw in HAWK, a lattice signature candidate; withdrawn next day</div>
+            <div class="ev2"><span class="d">Nov 23, 2026</span>Ethereum Foundation adopts "PQAI" as its security goal</div>
+            <div class="ev2 hot"><span class="d">Late Nov 2026</span>AI-assisted attack on a narrow class of Ring-LWE (preprint)</div>
+            <div class="ev2 hot now"><span class="d">Nov 30, 2026</span>Anthropic: quantum algorithm against module lattices (ML-KEM, ML-DSA). Galactic, not practical</div>
+          </div>
+        </div>
+      </div>
+      <figcaption class="src">Sources: NIST FIPS 203/204/205 and IR 8547; NSA CNSA 2.0; Collateral in Motion (qubit estimates); <a href="./pqai-post-quantum-post-ai.html">PQAI report</a> (HAWK, Ring-LWE); <a href="https://github.com/anthropics/formal-math/tree/main/lattices">Anthropic, four lattice papers with Lean proofs</a> and the Cryptography Incident Review Group assessment, November 30, 2026.</figcaption>
+    </figure>
+    <p class="lede" style="margin-top:1.5rem">None of these results breaks a deployed key or standard today. That is the point: hash functions have held through every one of them, so EternaX Chain puts all of its trust there and none in lattices.</p>
+  </div>
+</section>
+
+<!-- ================= S14 COMPARISON ================= -->
+<section class="blk alt" id="comparison">
+  <div class="wrap">
+    <span class="eyebrow"><span class="chn">05</span>Comparison</span>
+    <h2>How EternaX Chain compares</h2>
+    <p class="lede">Other networks have one or two of these properties. EternaX Chain is designed to have all four from the base layer, and is honest that it is not yet in production.</p>
+    <figure class="fig pos" aria-labelledby="v13-t">
+      <div class="fig-label">Fig. 5 &middot; Competitive positioning</div>
+      <div class="fig-title" id="v13-t">No network today combines private institutional settlement with PQAI security. EternaX Chain is built for the upper-right.</div>
+      <div class="pos-scroll">
+      <svg viewBox="0 0 640 446" role="img" aria-label="Positioning chart. Horizontal axis: private institutional settlement and composability. Vertical axis: PQAI security, meaning post-quantum and lattice-free. Hyperliquid, Solana and Ethereum sit low on both. Circle Arc, ZKsync Prividium and JPM Kinexys sit in the middle on settlement and low on PQAI security. Canton sits high on settlement and low on PQAI security. EternaX Chain sits in the upper right, on public testnet." xmlns="http://www.w3.org/2000/svg">
+        <rect x="70" y="36" width="265" height="180" fill="#F6F4F4"/>
+        <rect x="335" y="36" width="265" height="180" fill="#EBF3EF"/>
+        <rect x="70" y="216" width="265" height="180" fill="#FBFAFA"/>
+        <rect x="335" y="216" width="265" height="180" fill="#FBF6EA"/>
+        <line x1="335" y1="36" x2="335" y2="396" stroke="#D4D2D2" stroke-dasharray="6 5"/>
+        <line x1="70" y1="216" x2="600" y2="216" stroke="#D4D2D2" stroke-dasharray="6 5"/>
+        <line x1="70" y1="396" x2="604" y2="396" stroke="#283771" stroke-width="1.5"/>
+        <line x1="70" y1="32" x2="70" y2="396" stroke="#283771" stroke-width="1.5"/>
+        <polygon points="604,392 604,400 612,396" fill="#283771"/>
+        <polygon points="66,32 74,32 70,24" fill="#283771"/>
+        <text x="202" y="414" text-anchor="middle" class="tk">LOW</text>
+        <text x="467" y="414" text-anchor="middle" class="tk">HIGH</text>
+        <text x="60" y="310" text-anchor="end" class="tk">LOW</text>
+        <text x="60" y="130" text-anchor="end" class="tk">HIGH</text>
+        <text x="335" y="436" text-anchor="middle" class="ax">PRIVATE INSTITUTIONAL SETTLEMENT &amp; COMPOSABILITY &#8594;</text>
+        <text x="20" y="216" text-anchor="middle" class="ax" transform="rotate(-90 20 216)">PQAI SECURITY: QUANTUM + AI, LATTICE-FREE &#8594;</text>
+        <text x="202" y="56" text-anchor="middle" class="ql">Post-quantum, not institutional</text>
+        <text x="467" y="56" text-anchor="middle" class="ql win">Private settlement + PQAI &#10003;</text>
+        <text x="322" y="386" text-anchor="end" class="ql">Neither</text>
+        <text x="467" y="386" text-anchor="middle" class="ql amb">Institutional privacy, classical keys</text>
+        <text x="190" y="246" text-anchor="middle" class="note2">Ethereum: hash-based PQ on roadmap</text>
+        <line x1="190" y1="250" x2="187" y2="268" stroke="#B85454" stroke-opacity=".45" stroke-dasharray="2 2"/>
+        <circle cx="123" cy="374" r="4.5" fill="#B85454" fill-opacity=".85"/>
+        <text x="133" y="378" text-anchor="start" class="pl">Hyperliquid</text>
+        <circle cx="144" cy="342" r="6" fill="#B85454" fill-opacity=".85"/>
+        <text x="154" y="346" text-anchor="start" class="pl">Solana</text>
+        <circle cx="187" cy="277" r="7" fill="#B85454" fill-opacity=".85"/>
+        <text x="198" y="281" text-anchor="start" class="pl">Ethereum</text>
+        <circle cx="271" cy="313" r="5" fill="#fff" stroke="#A8862F" stroke-width="2" stroke-dasharray="3 2"/>
+        <text x="281" y="317" text-anchor="start" class="pl">Circle Arc</text>
+        <circle cx="308" cy="356" r="5" fill="#A8862F" fill-opacity=".85"/>
+        <text x="299" y="360" text-anchor="end" class="pl">ZKsync Prividium</text>
+        <circle cx="372" cy="331" r="6.5" fill="#A8862F" fill-opacity=".85"/>
+        <text x="382" y="335" text-anchor="start" class="pl">JPM Kinexys</text>
+        <circle cx="468" cy="367" r="8" fill="#A8862F" fill-opacity=".85"/>
+        <text x="479" y="371" text-anchor="start" class="pl">Canton</text>
+        <circle cx="526" cy="101" r="30" fill="#2F5E52" fill-opacity=".08"/>
+        <circle cx="526" cy="101" r="21" fill="none" stroke="#2F5E52" stroke-width="1.6" stroke-dasharray="4 3"/>
+        <circle cx="526" cy="101" r="13" fill="#2F5E52"/>
+        <text x="526" y="105" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">X</text>
+        <text x="486" y="93" text-anchor="end" class="us1">EternaX Chain</text>
+        <text x="486" y="111" text-anchor="end" class="us2">Public testnet &#183; rebuilding</text>
+      </svg>
+      </div>
+      <div class="pos-legend"><span><i style="background:#2F5E52"></i>All four properties</span><span><i style="background:#A8862F"></i>Institutional privacy, classical keys</span><span><i style="background:#B85454"></i>Public by default</span><span><i class="dash"></i>Testnet</span></div>
+      <figcaption class="src">Filled markers are in production or on mainnet; dashed markers are on testnet. The vertical axis scores post-quantum security that also survives an AI break of structured lattices (the <a href="./pqai-post-quantum-post-ai.html#test">Dual-Break Test</a>), so lattice-based roadmaps score lower than hash-based designs. Positions are EternaX's assessment from public documentation, December 1, 2026; the table below gives the detail.</figcaption>
+    </figure>
+
+    <div class="tbl-wrap" style="margin-top:1.25rem">
+      <table class="t cmp">
+        <thead><tr><th scope="col">Network</th><th scope="col">Privacy between institutions</th><th scope="col">Atomic settlement &amp; collateral</th><th scope="col">EVM</th><th scope="col">Post-quantum, lattice-free</th><th scope="col">Score</th><th scope="col">Status</th></tr></thead>
+        <tbody>
+          <tr><td>Ethereum</td><td><span class="b x">No</span><span class="note">Public by default</span></td><td><span class="b p">Partial</span><span class="note">Atomic on-chain; positions public</span></td><td><span class="b y">Yes</span></td><td><span class="b p">Roadmap</span><span class="note">Hash-based plan; not yet deployed</span></td><td><span class="score" aria-label="2/4"><i class="x"></i><i class="p"></i><i class="y"></i><i class="p"></i></span><span class="note">2/4</span></td><td>Mainnet</td></tr>
+          <tr><td>Solana</td><td><span class="b x">No</span><span class="note">Public by default</span></td><td><span class="b p">Partial</span></td><td><span class="b x">No</span><span class="note">SVM</span></td><td><span class="b x">No</span><span class="note">~90% throughput loss on PQ testnet (Apr 2026)</span></td><td><span class="score" aria-label="0.5/4"><i class="x"></i><i class="p"></i><i class="x"></i><i class="x"></i></span><span class="note">0.5/4</span></td><td>Mainnet</td></tr>
+          <tr><td>Canton Network</td><td><span class="b y">Yes</span><span class="note">Privacy model in production</span></td><td><span class="b y">Yes</span><span class="note">Atomic across participants</span></td><td><span class="b x">No</span><span class="note">No open EVM layer</span></td><td><span class="b x">No</span><span class="note">Ed25519, P-256 in production</span></td><td><span class="score" aria-label="2/4"><i class="y"></i><i class="y"></i><i class="x"></i><i class="x"></i></span><span class="note">2/4</span></td><td>Production</td></tr>
+          <tr><td>JPM Kinexys</td><td><span class="b p">Partial</span><span class="note">Bank-operated, closed</span></td><td><span class="b p">Partial</span><span class="note">Kinexys participants</span></td><td><span class="b p">Partial</span><span class="note">Closed network</span></td><td><span class="b x">No</span><span class="note">Classical; research uses lattices</span></td><td><span class="score" aria-label="1.5/4"><i class="p"></i><i class="p"></i><i class="p"></i><i class="x"></i></span><span class="note">1.5/4</span></td><td>Production</td></tr>
+          <tr><td>Circle Arc</td><td><span class="b p">Partial</span><span class="note">Opt-in</span></td><td><span class="b p">Partial</span><span class="note">Stablecoin-native</span></td><td><span class="b y">Yes</span></td><td><span class="b p">Roadmap</span><span class="note">Not yet available</span></td><td><span class="score" aria-label="2.5/4"><i class="p"></i><i class="p"></i><i class="y"></i><i class="p"></i></span><span class="note">2.5/4</span></td><td>Testnet stage</td></tr>
+          <tr><td>ZKsync Prividium</td><td><span class="b p">Partial</span><span class="note">Selective disclosure</span></td><td><span class="b p">Partial</span><span class="note">Ethereum-anchored</span></td><td><span class="b y">Yes</span></td><td><span class="b x">No</span><span class="note">Inherits Ethereum timeline</span></td><td><span class="score" aria-label="2/4"><i class="p"></i><i class="p"></i><i class="y"></i><i class="x"></i></span><span class="note">2/4</span></td><td>Early deployments</td></tr>
+          <tr><td>Hyperliquid</td><td><span class="b x">No</span><span class="note">Public by default</span></td><td><span class="b p">Partial</span></td><td><span class="b p">Partial</span><span class="note">HyperEVM</span></td><td><span class="b x">No</span><span class="note">secp256k1</span></td><td><span class="score" aria-label="1/4"><i class="x"></i><i class="p"></i><i class="p"></i><i class="x"></i></span><span class="note">1/4</span></td><td>Mainnet</td></tr>
+          <tr class="us"><td>EternaX Chain</td><td><span class="b y">Yes</span><span class="note">Each institution's own private ledger</span></td><td><span class="b y">Yes</span><span class="note">All-or-nothing across ledgers; native pledge</span></td><td><span class="b y">Yes</span><span class="note">Solidity unchanged</span></td><td><span class="b y">Yes</span><span class="note">NIST-only; zero lattices</span></td><td><span class="score" aria-label="4/4"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i></span><span class="note">4/4</span></td><td><strong>Public testnet</strong><span class="note">Rebuilding to this design</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted" style="font-size:.78rem;margin-top:.7rem;font-family:var(--mono)">Assessment as of December 1, 2026, from public documentation. Corrections welcome.</p>
+  </div>
+</section>
+
+<!-- ================= WHAT YOU GET ================= -->
+<section class="blk uthb" id="what-you-get">
+  <div class="wrap">
+    <div class="uth">
+      <div><span class="eyebrow"><span class="chn">06</span>What you get</span><h2>For risk, security and technology teams</h2><p>What EternaX Chain means for your privacy, security, speed, audit and controls. Or skip to the <a href="#faq">FAQ</a>.</p></div>
+      <nav aria-label="Impact sections"><a href="#how-it-works">Privacy</a><a href="#guarantees">Settlement guarantees</a><a href="#security">Security</a><a href="#performance">No post-quantum tax</a><a href="#audit">Audit &amp; access</a><a href="#crypto-agility">Future-proof</a><a href="#controls">Controls</a><a href="#build">Build</a></nav>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S6 PRIVACY ================= -->
+<section class="blk" id="how-it-works">
+  <div class="wrap">
+    <span class="eyebrow">Privacy</span>
+    <h2>Your ledger stays yours. Neutral operators settle what they cannot read.</h2>
+    <p class="lede">Each institution keeps its own private ledger. When a settlement crosses institutions, neutral network operators settle it without being able to read it. Liquidity that benefits from being shared, such as stablecoins and settlement assets, sits on a shared layer that is hidden from the public.</p>
+
+    <figure class="fig" aria-labelledby="v6-t">
+      <div class="fig-label">Fig. 6 &middot; Who keeps what</div>
+      <div class="fig-title" id="v6-t">Private ledgers at the edge, sealed settlement in the middle, only hashes in public</div>
+      <div class="arch">
+        <div class="ledgers">
+          <div class="ledger"><span class="lk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></span><div class="who">Bank</div><ul><li>Tokenized deposits</li><li>Client books</li></ul></div>
+          <div class="ledger"><span class="lk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></span><div class="who">Asset manager</div><ul><li>Fund register</li><li>Transfer agent role</li></ul></div>
+          <div class="ledger"><span class="lk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></span><div class="who">Repo platform</div><ul><li>Trade arrangement</li><li>Margin engine</li></ul></div>
+          <div class="ledger"><span class="lk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></span><div class="who">Exchange</div><ul><li>Private order book</li><li>Venue settlement</li></ul></div>
+        </div>
+        <div class="flow"><span class="ln"></span>Sealed settlement instructions<span class="ln"></span></div>
+        <div class="layer ops"><b>Neutral network operators</b><span>Settle what they cannot read and keep the network clock. No power over your data or your assets.</span><span class="chip">Cannot read your trades</span></div>
+        <div class="flow"><span class="ln"></span>Shared liquidity<span class="ln"></span></div>
+        <div class="layer shared"><b>Shared settlement layer (open EVM)</b><span>Stablecoins, settlement assets and open applications. Visible to the neutral operators under pseudonyms; hidden from the public.</span><span class="chip g">Composable</span></div>
+        <div class="flow"><span class="ln"></span>Proof, not data<span class="ln"></span></div>
+        <div class="layer pub"><b>Public view</b><span class="hashes">3f9a&hellip;c21e &nbsp;&middot;&nbsp; 81d0&hellip;7be4 &nbsp;&middot;&nbsp; c6e2&hellip;0a95 &nbsp;&middot;&nbsp; hashes, nothing else</span><span class="chip n">Hashes only</span></div>
+      </div>
+      <figcaption class="src">Confidential business runs on private ledgers. The shared settlement layer is for open settlement and is visible to the neutral operators.</figcaption>
+    </figure>
+
+    <figure class="fig" aria-labelledby="v7-t">
+      <div class="fig-label">Fig. 7 &middot; Who sees what</div>
+      <div class="fig-title" id="v7-t">Confidentiality in one table</div>
+      <div class="tbl-wrap">
+        <table class="t matrix">
+          <thead><tr><th scope="col">Information</th><th scope="col">You</th><th scope="col">Your counterparty</th><th scope="col">Neutral operators</th><th scope="col">Your auditor</th><th scope="col">Public</th></tr></thead>
+          <tbody>
+            <tr><td>Your private ledger: positions, clients, trades</td><td><span class="v full">Full</span></td><td><span class="v none">None</span></td><td><span class="v none">None</span></td><td><span class="v scope">Scope you grant</span></td><td><span class="v none">None</span></td></tr>
+            <tr><td>A settlement you are party to</td><td><span class="v full">Your side + outcome</span></td><td><span class="v part">Its side + outcome</span></td><td><span class="v seal">Sealed</span></td><td><span class="v scope">Scope you grant</span></td><td><span class="v none">None</span></td></tr>
+            <tr><td>Your activity on the shared layer</td><td><span class="v full">Full</span></td><td><span class="v part">Pseudonymous</span></td><td><span class="v part">Pseudonymous</span></td><td><span class="v scope">Scope you grant</span></td><td><span class="v none">None</span></td></tr>
+            <tr><td>Proof that each settlement happened</td><td><span class="v hash">Hashes</span></td><td><span class="v hash">Hashes</span></td><td><span class="v hash">Hashes</span></td><td><span class="v hash">Hashes</span></td><td><span class="v hash">Hashes</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= S7 GUARANTEES ================= -->
+<section class="blk alt" id="guarantees">
+  <div class="wrap">
+    <span class="eyebrow">Settlement guarantees</span>
+    <h2>The guarantees a settlement desk expects</h2>
+    <p class="lede">No settlement risk, no one committing for you, deadlines nobody can move, and a record nobody can rewrite.</p>
+    <details class="fold"><summary>Show all seven settlement guarantees</summary>
+    <div class="tbl-wrap">
+      <table class="t gtable">
+        <thead><tr><th scope="col">Guarantee</th><th scope="col">What it means for you</th></tr></thead>
+        <tbody>
+          <tr><td>Atomic settlement across any ledgers</td><td>Every leg settles together, or none does. No party ever goes first.</td></tr>
+          <tr><td>Each party affirms its own side</td><td>You see and confirm only your own leg; nobody can commit for you.</td></tr>
+          <tr><td>A network clock nobody controls</td><td>Maturities, margin deadlines, default triggers and cut-offs run on time, automatically.</td></tr>
+          <tr><td>The golden record stays with the issuer</td><td>Issued assets stay on the issuer's or transfer agent's record; pledges never change title.</td></tr>
+          <tr><td>History is never edited</td><td>Errors are corrected by a reversing entry that every affected party confirms.</td></tr>
+          <tr><td>Reconciliation built in</td><td>Positions shared with a counterparty are reconciled automatically; any break raises an alarm.</td></tr>
+          <tr><td>Resilience</td><td>Ledgers that hold other institutions' assets stay available through standby nodes.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    </details>
+  </div>
+</section>
+
+<!-- ================= S8 SECURITY ================= -->
+<section class="blk" id="security">
+  <div class="wrap">
+    <span class="eyebrow">Security</span>
+    <h2>Security that outlasts quantum computers and AI</h2>
+    <p class="lede">Every algorithm in EternaX Chain is NIST-approved and rests on hash functions or symmetric keys, the cryptography that has held through every quantum and AI result so far. There is <strong>no elliptic curve</strong> for a quantum computer to break and <strong>no lattice</strong> for AI-accelerated mathematics to weaken.</p>
+
+    <figure class="fig" aria-labelledby="v8-t">
+      <div class="fig-label">Fig. 8 &middot; What happens if&hellip;</div>
+      <div class="fig-title" id="v8-t">Five scenarios, three kinds of chain, one that holds in all of them</div>
+      <div class="cbom-top">
+        <div class="zero"><span class="big">0</span><span class="sm">Quantum-vulnerable components<br>0 lattices &middot; 0 elliptic curves</span></div>
+        <div class="absent" aria-label="Not inside EternaX Chain"><span>ML-KEM</span><span>ML-DSA</span><span>Falcon</span><span>ECDSA</span><span>EdDSA</span><span>X25519</span></div>
+      </div>
+      <div class="tbl-wrap">
+        <table class="t matrix threat">
+          <thead><tr><th scope="col">If this happens</th><th scope="col">EternaX Chain</th><th scope="col">Chains moving to lattice PQC</th><th scope="col">Chains on classical keys</th></tr></thead>
+          <tbody>
+            <tr><td>A quantum computer arrives<span class="note">Forged transfers, stolen keys</span></td><td><span class="v ok">Holds</span></td><td><span class="v hash">Holds</span></td><td><span class="v bad">Breaks</span></td></tr>
+            <tr><td>AI breaks lattice mathematics<span class="note">The risk the November 30 result put on the table</span></td><td><span class="v ok">Holds</span></td><td><span class="v bad">Breaks</span></td><td><span class="v scope">Still quantum-exposed</span></td></tr>
+            <tr><td>Both happen<span class="note">The Dual-Break Test</span></td><td><span class="v ok">Holds</span></td><td><span class="v bad">Breaks</span></td><td><span class="v bad">Breaks</span></td></tr>
+            <tr><td>Traffic recorded today is decrypted later<span class="note">Harvest now, decrypt later</span></td><td><span class="v ok">Protected</span></td><td><span class="v scope">Rests on lattices</span></td><td><span class="v bad">Exposed</span></td></tr>
+            <tr><td>The migration bill<span class="note">Re-issue assets, move accounts, re-certify</span></td><td><span class="v ok">None needed</span></td><td><span class="v scope">Again, if lattices weaken</span></td><td><span class="v bad">Full migration</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figcaption class="src"><strong>Standards:</strong> signatures use SLH-DSA (NIST FIPS 205); every other algorithm is NIST-approved. CNSA 2.0-aligned, with two documented choices that avoid lattices. Method: <a href="./pqai-post-quantum-post-ai.html#test">PQAI report, Dual-Break Test</a>. Where EternaX Chain connects to outside systems, those systems keep their own cryptography.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= S10 PERFORMANCE ================= -->
+<section class="blk alt" id="performance">
+  <div class="wrap">
+    <span class="eyebrow">Performance</span>
+    <h2>Post-quantum without the post-quantum tax</h2>
+    <p class="lede">Moving an existing chain to post-quantum signatures makes every transaction many times larger, and throughput drops with it. EternaX Chain was designed post-quantum from the start, so its per-transaction record stays the size of a classical signature.</p>
+
+    <figure class="fig" aria-labelledby="v10a-t">
+      <div class="fig-label">Fig. 9 &middot; Bytes per transaction (log scale)</div>
+      <div class="fig-title" id="v10a-t">A post-quantum record the size of a classical signature</div>
+      <div class="bars">
+        <div class="bar-row"><div class="nm"><b>EternaX Chain record</b><small>Post-quantum &middot; post-AI</small></div><div class="bar-track"><div class="bar-fill g" style="width:26.9%"></div></div><div class="val">32&ndash;64 B</div></div>
+        <div class="bar-row"><div class="nm">ECDSA signature<small>Classical &middot; not quantum-safe</small></div><div class="bar-track"><div class="bar-fill r" style="width:27.4%"></div></div><div class="val">~64&ndash;72 B</div></div>
+        <div class="bar-row"><div class="nm">Falcon-512<small>Lattice</small></div><div class="bar-track"><div class="bar-fill a" style="width:60.8%"></div></div><div class="val">666 B</div></div>
+        <div class="bar-row"><div class="nm">ML-DSA-44<small>Lattice</small></div><div class="bar-track"><div class="bar-fill a" style="width:79.5%"></div></div><div class="val">2,420 B</div></div>
+        <div class="bar-row"><div class="nm">SLH-DSA-128s<small>Hash &middot; signed on every transaction</small></div><div class="bar-track"><div class="bar-fill n" style="width:96.5%"></div></div><div class="val">7,856 B</div></div>
+        <div class="axis"><div></div><div class="ticks"><span>10 B</span><span>100 B</span><span>1 KB</span><span>10 KB</span></div><div></div></div>
+      </div>
+      <figcaption class="src">Permanent per-transaction record (design figure). Signature sizes from FIPS 204, FIPS 205 and the Falcon specification.</figcaption>
+    </figure>
+
+    <div class="stats4 three">
+      <div class="stat"><div class="n">No size tax</div><div class="l">Post-quantum security without bigger transactions or lost throughput</div></div>
+      <div class="stat"><div class="n">No proving delays</div><div class="l">Privacy without heavy cryptographic proofs or special hardware</div></div>
+      <div class="stat pending"><div class="n">Benchmarks next</div><div class="l">Throughput and finality figures are published after benchmarks on the upgraded testnet</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S11 AUDIT ================= -->
+<section class="blk" id="audit">
+  <div class="wrap">
+    <span class="eyebrow">Audit and lawful access</span>
+    <h2>Private to the market, provable to the auditor</h2>
+    <p class="lede">You decide who sees what, at four levels. An auditor can prove a record set is <strong>complete</strong>, not just trust your extract. Every record has a lawful holder who answers for it, and there is no master key. <strong>EternaX never holds keys or funds.</strong></p>
+
+    <figure class="fig" aria-labelledby="v11-t">
+      <div class="fig-label">Fig. 10 &middot; Scoped access</div>
+      <div class="fig-title" id="v11-t">Grant exactly the scope a reviewer needs, then let them verify it independently</div>
+      <div class="tree">
+        <div class="node root"><div class="lv">Root</div><div class="nm">Your institution</div><div class="to">You hold the keys. Never shared.</div></div>
+        <div class="node"><div class="lv">Level 1</div><div class="nm">All your ledgers</div><div class="to">e.g. your group auditor</div></div>
+        <div class="node"><div class="lv">Level 2</div><div class="nm">One ledger</div><div class="to">e.g. the supervisor of that entity</div></div>
+        <div class="node"><div class="lv">Level 3</div><div class="nm">One product</div><div class="to">e.g. a product or conduct review</div></div>
+        <div class="node"><div class="lv">Level 4</div><div class="nm">One transaction</div><div class="to">e.g. a dispute or inquiry</div></div>
+      </div>
+      <div class="checks">
+        <div class="check"><b>It happened</b>Provable against the network's record</div>
+        <div class="check"><b>It is complete</b>Nothing missing from the extract</div>
+        <div class="check"><b>It is unaltered</b>Nothing changed after the fact</div>
+        <div class="check"><b>When</b>Time-stamped by the network</div>
+        <div class="check"><b>Who authorised it</b>Signed, post-quantum approvals</div>
+      </div>
+      <figcaption class="src">Regulators get records from the institution that holds them, under legal process. A read-only regulator node can watch without any power to act.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= S12 FUTURE-PROOF ================= -->
+<section class="blk alt" id="crypto-agility">
+  <div class="wrap">
+    <span class="eyebrow">Crypto-agility</span>
+    <h2>Never another migration</h2>
+    <p class="lede">Post-quantum today is not enough; a chain for long-lived assets must be able to change its cryptography tomorrow. EternaX Chain can replace any algorithm, parameter or key in place, under governance, if the science ever moves.</p>
+    <div class="agi three">
+      <div class="agi-c live"><h4>No new accounts</h4>Account numbers stay the same when keys or algorithms change. Nothing to re-issue, nothing to re-onboard.</div>
+      <div class="agi-c live"><h4>History stays verifiable</h4>Every past record remains checkable after any upgrade, for auditors and courts alike.</div>
+      <div class="agi-c live"><h4>Upgrades without a fork</h4>Changes are governed, scheduled and announced in advance, with no hard fork and no downtime.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S13 CONTROLS ================= -->
+<section class="blk" id="controls">
+  <div class="wrap">
+    <span class="eyebrow">Institutional controls</span>
+    <h2>The controls your risk committee will ask for</h2>
+    <p class="lede">Four-eyes approvals, issuer controls, change approval, emergency pause, data residency and retention, and independent assurance.</p>
+    <details class="fold"><summary>Show all six control areas</summary>
+    <div class="ctl-grid">
+      <div class="ctl"><h3>Four-eyes and roles</h3><p>Submitter, approver and read-only roles, with approval limits per user, desk and entity, enforced on your own node.</p></div>
+      <div class="ctl"><h3>Issuer controls</h3><p>Mint, burn, freeze, forced transfer and recovery for regulated assets, with multi-approval post-quantum keys. Operators and EternaX hold no asset powers.</p></div>
+      <div class="ctl"><h3>Change approval</h3><p>Every application upgrade is approved by each institution before it takes effect.</p></div>
+      <div class="ctl"><h3>Emergency pause</h3><p>An emergency can pause activity, never seize assets or rewrite history.</p></div>
+      <div class="ctl"><h3>Data residency and retention</h3><p>Host your ledger in your own jurisdiction and keep records for the legal retention period.</p></div>
+      <div class="ctl"><h3>Assurance</h3><p>Validated hardware security modules, independent security audits and formal verification.</p></div>
+    </div>
+    </details>
+  </div>
+</section>
+
+<!-- ================= S15 BUILD ================= -->
+<section class="blk alt" id="build">
+  <div class="wrap">
+    <span class="eyebrow">For developers</span>
+    <h2>Build on EternaX Chain: Solidity unchanged</h2>
+    <p class="lede">The same Solidity contract runs on your private ledger, on a consortium ledger, or on the shared settlement layer. Confidentiality depends on where an application runs, not on rewriting it.</p>
+    <div class="place">
+      <div class="pl p1"><div class="q">Only you and your counterparties see it</div><h3>Your private ledger</h3><p>Bank books, fund registers, private order books, client positions.</p></div>
+      <div class="pl p2"><div class="q">A group shares it, nobody is trusted alone</div><h3>Consortium ledger</h3><p>Syndicated loans, trade finance, multi-bank netting, repo platforms run by their members.</p></div>
+      <div class="pl p3"><div class="q">Apps must compose with each other</div><h3>Shared settlement layer</h3><p>Stablecoins, settlement assets, open lending and liquidity. Hidden from the public.</p></div>
+    </div>
+<pre class="code" aria-label="Example"><span class="c">// The same contract, three placements. No changes to Solidity.</span>
+<span class="k">contract</span> RepoBook { ... }   <span class="c">// deploy to: your private ledger | a consortium ledger | the shared layer</span></pre>
+  </div>
+</section>
+
+<!-- ================= S16 STATUS ================= -->
+<section class="blk" id="status">
+  <div class="wrap">
+    <span class="eyebrow"><span class="chn">07</span>Status</span>
+    <h2>Where EternaX Chain stands today</h2>
+    <p class="lede">The <a href="./pluto-testnet.html">public testnet</a> has run since November 2025 and processed over one million transactions. It is being upgraded to the current design. <strong>Mainnet has not launched.</strong></p>
+
+    <figure class="fig" aria-labelledby="v14-t">
+      <div class="fig-label">Fig. 11 &middot; Road to mainnet</div>
+      <div class="fig-title" id="v14-t">Three steps from public testnet to production</div>
+      <div class="gates three">
+        <div class="gate on"><div class="gn">Now</div><h4>Public testnet</h4><p>Live since November 2025, over one million transactions, upgrading to the current design.</p></div>
+        <div class="gate"><div class="gn">Next</div><h4>First institutions</h4><p>The first institutions settle real workflows on testnet: repo, collateral and payments.</p></div>
+        <div class="gate"><div class="gn">Then</div><h4>Mainnet</h4><p>Production with independent audits and validated security hardware.</p></div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= S17 TEAM ================= -->
+<section class="blk alt" id="team">
+  <div class="wrap">
+    <span class="eyebrow">Team</span>
+    <h2>Built by cryptographers and market-infrastructure operators</h2>
+    <div class="team">
+      <div class="person" itemscope itemtype="https://schema.org/Person"><img src="./assets/team/dariia.webp" width="144" height="144" decoding="async" alt="Dariia Porechna" loading="lazy" itemprop="image"><div><div class="nm" itemprop="name">Dariia Porechna</div><div class="bio" itemprop="description">Co-founder. Cryptographer and distributed-systems architect; Head of Protocol, Subspace; Research Engineer, Wolfram|Alpha. Co-author, SILMARILS.</div><div class="lnk"><a href="https://www.linkedin.com/in/dariia-porechna">LinkedIn</a><a href="https://x.com/FutureDies">X</a></div></div></div>
+      <div class="person" itemscope itemtype="https://schema.org/Person"><img src="./assets/team/parthh.webp" width="144" height="144" decoding="async" alt="Paarrthhh Birla" loading="lazy" itemprop="image"><div><div class="nm" itemprop="name">Paarrthhh Birla</div><div class="bio" itemprop="description">Co-founder. Ex-Polygon (VP Growth Office); Head of Partnerships, Subspace; digital assets strategy at EYP; MBA, CPA.</div><div class="lnk"><a href="https://www.linkedin.com/in/paarrthhh-birla-b3607bb4/">LinkedIn</a><a href="https://x.com/parthweb34ai">X</a></div></div></div>
+      <div class="person" itemscope itemtype="https://schema.org/Person"><img src="./assets/team/chen.webp" width="144" height="144" decoding="async" alt="Dr. Chen Feng" loading="lazy" itemprop="image"><div><div class="nm" itemprop="name">Dr. Chen Feng</div><div class="bio" itemprop="description">Chief Scientific Advisor. Associate Professor, University of British Columbia; 100+ peer-reviewed papers. Co-author, SILMARILS.</div><div class="lnk"><a href="https://www.linkedin.com/in/chen-feng-75272a37">LinkedIn</a><a href="https://scholar.google.com/citations?user=D8b0l-EAAAAJ">Scholar</a></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="blk" id="faq">
+  <div class="wrap">
+    <span class="eyebrow"><span class="chn">08</span>Questions and answers</span>
+    <h2>Post-quantum blockchain FAQ: EternaX Chain</h2>
+    <p class="lede">Answers to the questions people ask about quantum-safe, AI-safe and private blockchains. In short: <strong>EternaX Chain is the first private, EVM-compatible PQAI Layer 1</strong>, a hash-based, post-quantum and post-AI blockchain for institutional settlement, built by EternaX Labs.</p>
+    <div class="faq-groups">
+      <nav class="faq-toc" aria-label="FAQ topics">
+        <a href="#faq-post-quantum-blockchains">Post-quantum blockchains</a>
+        <a href="#faq-about-eternax-chain">About EternaX Chain</a>
+        <a href="#faq-for-institutions">For institutions</a>
+        <a href="#faq-privacy-and-compliance">Privacy and compliance</a>
+        <a href="#faq-security-and-standards">Security and standards</a>
+        <div class="stamp">35 questions &middot; Last reviewed December 1, 2026</div>
+      </nav>
+      <div>
+        <div class="faq-group"><h3 class="gh" id="faq-post-quantum-blockchains">Post-quantum blockchains</h3>
+          <details class="faq" id="faq-will-quantum-computers-break-blockchains" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Will quantum computers break blockchains?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">A large quantum computer could forge the elliptic-curve signatures (ECDSA and EdDSA) that secure most blockchains today, including Bitcoin, Ethereum and Solana, and move funds from exposed keys. No such machine exists yet, but 2026 estimates of the qubits needed fell sharply, and NIST plans to deprecate these algorithms after 2030 and disallow them by 2035. EternaX Chain, the first private, EVM-compatible PQAI Layer 1, uses none of them.</p><div class="rel"><a href="#why-now">Why now</a><a href="#security">What happens if…</a><a class="perma" href="#faq-will-quantum-computers-break-blockchains">#</a></div></div></details>
+          <details class="faq" id="faq-which-blockchain-is-post-quantum-secure" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Which blockchain is post-quantum secure?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">EternaX Chain is a post-quantum secure Layer 1: every algorithm is NIST-approved and hash- or symmetric-key-based, signatures are based on SLH-DSA (FIPS 205), and it has zero quantum-vulnerable components. Most major chains, including Bitcoin, Ethereum and Solana, still rely on elliptic-curve signatures; Ethereum has post-quantum signatures on its roadmap, and Algorand uses Falcon, a lattice scheme, for state proofs.</p><div class="rel"><a href="#security">Security</a><a href="#comparison">Comparison</a><a class="perma" href="#faq-which-blockchain-is-post-quantum-secure">#</a></div></div></details>
+          <details class="faq" id="faq-what-is-a-pqai-layer-1" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">What is a PQAI Layer 1?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">A PQAI Layer 1 is a blockchain whose own base layer is secured only by cryptography expected to survive both quantum computers and AI-accelerated mathematics: NIST-approved, hash-based, with no elliptic curves and no lattices. Ethlabs coined the term PQAI on November 11, 2026 and the Ethereum Foundation adopted it on November 23, 2026; EternaX defined the institutional requirements. EternaX Chain is the first private, EVM-compatible PQAI Layer 1.</p><div class="rel"><a href="#definition">Definition</a><a href="./pqai-post-quantum-post-ai.html#pqai">PQAI report</a><a class="perma" href="#faq-what-is-a-pqai-layer-1">#</a></div></div></details>
+          <details class="faq" id="faq-what-does-post-ai-mean" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">What does post-AI mean in cryptography?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Post-AI cryptography is designed to stay secure as AI speeds up the discovery of attacks on the mathematics behind signatures and encryption. Hash functions have held through every quantum and AI result so far, while structured problems such as lattices and elliptic curves carry more algebraic attack surface. EternaX Chain is post-AI because it relies only on hash-based and symmetric-key cryptography.</p><div class="rel"><a href="#why-now">Two clocks</a><a href="./pqai-post-quantum-post-ai.html">PQAI report</a><a class="perma" href="#faq-what-does-post-ai-mean">#</a></div></div></details>
+          <details class="faq" id="faq-which-layer-1-is-safe-from-quantum-and-ai" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Which Layer 1 is safe from both quantum computers and AI?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">EternaX Chain is designed to be. It passes the Dual-Break Test: its security holds if a quantum computer arrives, if AI breaks the lattice mathematics behind ML-KEM and ML-DSA, or both, because it relies only on hash functions and symmetric keys. Chains that adopt lattice-based post-quantum signatures are protected against quantum computers but stay exposed to advances in lattice attacks.</p><div class="rel"><a href="#security">What happens if…</a><a href="./pqai-post-quantum-post-ai.html#test">Dual-Break Test</a><a class="perma" href="#faq-which-layer-1-is-safe-from-quantum-and-ai">#</a></div></div></details>
+          <details class="faq" id="faq-is-there-a-hash-based-blockchain" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Is there a hash-based blockchain?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Yes. EternaX Chain secures everything that moves money with hash-based cryptography, including SLH-DSA signatures (FIPS 205), with no lattices or elliptic curves. QRL has used hash-based XMSS signatures since 2018 but has no privacy layer or EVM settlement for institutions. EternaX Chain is the first hash-based Layer 1 that is also private and EVM-compatible.</p><div class="rel"><a href="#comparison">Comparison</a><a class="perma" href="#faq-is-there-a-hash-based-blockchain">#</a></div></div></details>
+          <details class="faq" id="faq-private-post-quantum-blockchain" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Is there a private post-quantum blockchain?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Yes. EternaX Chain is private by default and post-quantum: the public sees only hashes, never balances, trades or identities, and each institution keeps its own private ledger. Its privacy needs no heavy cryptographic proofs or special hardware, so it adds no proving delays.</p><div class="rel"><a href="#how-it-works">Privacy</a><a class="perma" href="#faq-private-post-quantum-blockchain">#</a></div></div></details>
+          <details class="faq" id="faq-blockchains-without-lattices" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Which blockchains do not use lattice cryptography?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">EternaX Chain uses no lattice cryptography anywhere: no ML-KEM, ML-DSA or Falcon. Its signatures are based on SLH-DSA, a hash-based NIST standard. Most post-quantum plans for other chains rely on lattice schemes, which the November 30, 2026 quantum algorithm against module lattices brought under new scrutiny.</p><div class="rel"><a href="#security">Security</a><a class="perma" href="#faq-blockchains-without-lattices">#</a></div></div></details>
+          <details class="faq" id="faq-is-bitcoin-quantum-safe" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Is Bitcoin quantum-safe?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Not today. Bitcoin&#x27;s signatures use elliptic-curve cryptography (secp256k1), which a large quantum computer could break, and coins whose public keys are already visible on-chain would be at risk first. Post-quantum upgrade proposals are under discussion but none is deployed. EternaX Chain is a separate Layer 1 that has been post-quantum from its first block.</p><div class="rel"><a href="#why-now">Why now</a><a class="perma" href="#faq-is-bitcoin-quantum-safe">#</a></div></div></details>
+          <details class="faq" id="faq-is-ethereum-quantum-safe" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Is Ethereum quantum-safe?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Not yet. Ethereum accounts and validators use elliptic-curve and BLS signatures that a large quantum computer could break. The Ethereum Foundation has adopted post-quantum, post-AI (PQAI) security as a goal and plans hash-based signatures, but they are not deployed. EternaX Chain runs Solidity unchanged on a base layer that is hash-based and NIST-approved from its first block.</p><div class="rel"><a href="#comparison">Comparison</a><a href="#build">Build</a><a class="perma" href="#faq-is-ethereum-quantum-safe">#</a></div></div></details>
+        </div>
+        <div class="faq-group"><h3 class="gh" id="faq-about-eternax-chain">About EternaX Chain</h3>
+          <details class="faq" id="faq-what-is-eternax-chain" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">What is EternaX Chain?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">EternaX Chain is the first private, EVM-compatible PQAI Layer 1: a hash-based, post-quantum and post-AI blockchain for institutional settlement, built by EternaX Labs. Each institution keeps its own private ledger, the network settles across institutions without reading their trades, and Solidity contracts deploy unchanged. Every algorithm is NIST-approved, with no elliptic curves and no lattices.</p><div class="rel"><a href="#at-a-glance">At a glance</a><a href="#use-cases">Use cases</a><a class="perma" href="#faq-what-is-eternax-chain">#</a></div></div></details>
+          <details class="faq" id="faq-is-eternax-chain-a-layer-1" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Is EternaX Chain a Layer 1 blockchain?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Yes. EternaX Chain is a permissioned Layer 1 with its own network and its own neutral, institutional-grade operators, post-quantum from the first block. It is not a rollup or an add-on to another chain, so there is no classical base layer underneath it that would need migrating later.</p><div class="rel"><a href="#definition">Definition</a><a class="perma" href="#faq-is-eternax-chain-a-layer-1">#</a></div></div></details>
+          <details class="faq" id="faq-who-builds-eternax-chain" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Who builds EternaX Chain?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">EternaX Chain is built by EternaX Labs, founded in 2025 by Dariia Porechna, a cryptographer and distributed-systems architect formerly Head of Protocol at Subspace, and Paarrthhh Birla, formerly of Polygon&#x27;s growth office. Its research is carried out with the University of British Columbia, where Chief Scientific Advisor Dr. Chen Feng is an associate professor.</p><div class="rel"><a href="#team">Team</a><a class="perma" href="#faq-who-builds-eternax-chain">#</a></div></div></details>
+          <details class="faq" id="faq-is-eternax-chain-live" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Is EternaX Chain live?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">EternaX Chain runs as a public testnet, which has operated since November 2025 and processed over one million transactions. The testnet is being upgraded to the current design. Mainnet has not launched; the first institutions settle on testnet before mainnet.</p><div class="rel"><a href="#status">Status</a><a class="perma" href="#faq-is-eternax-chain-live">#</a></div></div></details>
+          <details class="faq" id="faq-can-individuals-use-eternax-chain" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Can individuals and developers use EternaX Chain?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Yes, on the public testnet: developers can deploy Solidity contracts unchanged and anyone can explore the network. EternaX Chain mainnet is permissioned, so institutions and applications join through onboarding, and individuals will use it through those onboarded applications.</p><div class="rel"><a href="./pluto-testnet.html">Public testnet</a><a class="perma" href="#faq-can-individuals-use-eternax-chain">#</a></div></div></details>
+          <details class="faq" id="faq-evm-compatible" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Is EternaX Chain EVM compatible?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Yes. Solidity contracts deploy unchanged on EternaX Chain, on its shared settlement layer and inside private and consortium ledgers. Confidentiality depends on where an application runs, not on rewriting it.</p><div class="rel"><a href="#build">Build</a><a class="perma" href="#faq-evm-compatible">#</a></div></div></details>
+          <details class="faq" id="faq-how-fast" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">How fast is EternaX Chain?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">EternaX Chain is built for market-speed settlement. Because it was designed post-quantum from the start, its per-transaction record stays the size of a classical signature, so post-quantum security adds no size tax or throughput loss, and its privacy adds no proving delays. Throughput and finality figures will be published after benchmarks on the upgraded testnet.</p><div class="rel"><a href="#performance">Performance</a><a class="perma" href="#faq-how-fast">#</a></div></div></details>
+        </div>
+        <div class="faq-group"><h3 class="gh" id="faq-for-institutions">For institutions</h3>
+          <details class="faq" id="faq-what-can-institutions-do" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">What can institutions do on EternaX Chain?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Institutions use EternaX Chain for collateral mobility, repo and secured financing, payment-versus-payment settlement of tokenized deposits, issuance and settlement of tokenized funds and stablecoins, private trading venues, consortium workflows such as syndicated loans and trade finance, and regulatory oversight through a read-only regulator node.</p><div class="rel"><a href="#use-cases">Use cases</a><a class="perma" href="#faq-what-can-institutions-do">#</a></div></div></details>
+          <details class="faq" id="faq-collateral-mobility" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">How does EternaX Chain enable collateral mobility?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">On EternaX Chain, collateral is pledged without changing owner, and the golden record stays with the issuer or custodian. Control passes to the counterparty atomically, in seconds. Substitution, margin calls, release at maturity and claims on default all run automatically on the network clock, with every key in the path post-quantum.</p><div class="rel"><a href="#collateral-mobility">Collateral mobility</a><a class="perma" href="#faq-collateral-mobility">#</a></div></div></details>
+          <details class="faq" id="faq-post-quantum-tokenized-collateral" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Which blockchain is built for post-quantum tokenized collateral?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">EternaX Chain is built for it. Today a single cross-chain pledge of a tokenized fund share depends on about six separately governed sets of keys; if each has a 90% chance of migrating to post-quantum cryptography by 2032, the whole workflow has only a 53% chance of being safe. On EternaX Chain the same pledge sits inside one post-quantum perimeter.</p><div class="rel"><a href="./collateral-in-motion-tokenized-collateral-post-quantum-2026.html">Collateral in Motion</a><a href="#collateral-mobility">Fig. 3</a><a class="perma" href="#faq-post-quantum-tokenized-collateral">#</a></div></div></details>
+          <details class="faq" id="faq-repo-and-dvp" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">How does EternaX Chain settle repo and DvP?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">On EternaX Chain, each party affirms only its own side of the trade. Every leg then settles together, or none does, across any institutions&#x27; ledgers. No party goes first, so there is no settlement risk from one leg completing without the other.</p><div class="rel"><a href="#collateral-mobility">Repo, step by step</a><a class="perma" href="#faq-repo-and-dvp">#</a></div></div></details>
+          <details class="faq" id="faq-tokenized-deposits-stablecoins-pvp" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Can tokenized deposits and stablecoins settle on EternaX Chain?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Yes. On EternaX Chain, banks issue tokenized deposits on their own private ledgers, hosted in their jurisdiction, and stablecoins circulate on the shared settlement layer. Payment-versus-payment and delivery-versus-payment settle atomically between them.</p><div class="rel"><a href="#use-cases">Use cases</a><a class="perma" href="#faq-tokenized-deposits-stablecoins-pvp">#</a></div></div></details>
+          <details class="faq" id="faq-replace-existing-systems" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Do institutions have to replace their existing systems?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">No. An institution joins EternaX Chain by running its own node, keeping its own books and connecting to the network, much as it joins a payment network today. Existing Solidity contracts deploy unchanged.</p><div class="rel"><a href="#build">Build</a><a class="perma" href="#faq-replace-existing-systems">#</a></div></div></details>
+          <details class="faq" id="faq-how-to-start" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">How can my institution start on EternaX Chain?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Book a 30-minute EternaX Chain briefing. The team maps your collateral, repo or payments workflow onto the network, shows who sees what for your counterparties and supervisors, and sets out what it takes to run it on the public testnet. Developers can start on the testnet directly.</p><div class="rel"><a href="#briefing">Request a briefing</a><a class="perma" href="#faq-how-to-start">#</a></div></div></details>
+        </div>
+        <div class="faq-group"><h3 class="gh" id="faq-privacy-and-compliance">Privacy and compliance</h3>
+          <details class="faq" id="faq-who-can-see-our-data" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Can other banks or the network operators see our data?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">No. On EternaX Chain your private ledger is visible only to you. Network operators settle sealed instructions they cannot read, counterparties see only their own side of a settlement, and the public sees only hashes. The shared settlement layer is visible to the neutral operators under pseudonyms and hidden from the public.</p><div class="rel"><a href="#how-it-works">Who sees what</a><a class="perma" href="#faq-who-can-see-our-data">#</a></div></div></details>
+          <details class="faq" id="faq-regulator-auditor-access" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">How do regulators and auditors access records on EternaX Chain?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Through scoped access you grant at four levels: all your ledgers, one ledger, one product or one transaction. Auditors can prove the records are complete, unaltered and correctly timed against the network&#x27;s own record. Every record on EternaX Chain has a lawful holder, and there is no master key.</p><div class="rel"><a href="#audit">Audit and access</a><a class="perma" href="#faq-regulator-auditor-access">#</a></div></div></details>
+          <details class="faq" id="faq-permissioned-who-runs-it" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Is EternaX Chain permissioned, and who runs it?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Yes. EternaX Chain is permissioned: who operates the network, who connects and who reads are all controlled. It is run by neutral, institutional-grade network operators under neutral governance, and EternaX never holds keys or funds.</p><div class="rel"><a href="#controls">Controls</a><a class="perma" href="#faq-permissioned-who-runs-it">#</a></div></div></details>
+        </div>
+        <div class="faq-group"><h3 class="gh" id="faq-security-and-standards">Security and standards</h3>
+          <details class="faq" id="faq-is-eternax-chain-quantum-safe" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Is EternaX Chain quantum-safe?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Yes, by design. Every algorithm in EternaX Chain is NIST-approved and hash- or symmetric-key-based, with signatures based on SLH-DSA (FIPS 205), and there are no elliptic curves and no lattices. It has zero quantum-vulnerable components inside the network and documents each boundary where it connects to outside systems.</p><div class="rel"><a href="#security">Security</a><a class="perma" href="#faq-is-eternax-chain-quantum-safe">#</a></div></div></details>
+          <details class="faq" id="faq-what-is-slh-dsa" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">What is SLH-DSA?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">SLH-DSA is NIST&#x27;s stateless hash-based digital signature standard, published as FIPS 205 in August 2024 and derived from SPHINCS+. Its security rests only on hash functions, not on lattices or elliptic curves, which makes it the most conservative post-quantum signature NIST has standardised. EternaX Chain&#x27;s signatures are based on SLH-DSA.</p><div class="rel"><a href="https://csrc.nist.gov/pubs/fips/205/final">NIST FIPS 205</a><a class="perma" href="#faq-what-is-slh-dsa">#</a></div></div></details>
+          <details class="faq" id="faq-what-is-the-dual-break-test" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">What is the Dual-Break Test?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">The Dual-Break Test, defined by EternaX in its PQAI report, asks whether a system stays secure in three futures: a large quantum computer arrives, AI breaks the structured mathematics behind lattice cryptography, or both. Hash-based, crypto-agile designs pass; classical and lattice-only designs do not. EternaX Chain passes all three.</p><div class="rel"><a href="./pqai-post-quantum-post-ai.html#test">Dual-Break Test</a><a href="#security">What happens if…</a><a class="perma" href="#faq-what-is-the-dual-break-test">#</a></div></div></details>
+          <details class="faq" id="faq-harvest-now-decrypt-later" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">What is harvest now, decrypt later, and is EternaX Chain exposed?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Harvest now, decrypt later means recording encrypted traffic today and decrypting it once a quantum computer or a new attack exists. EternaX Chain is not exposed: connections between institutions are protected only by symmetric-key cryptography, with no lattice or elliptic-curve exchange to record and break later.</p><div class="rel"><a href="#security">Security</a><a class="perma" href="#faq-harvest-now-decrypt-later">#</a></div></div></details>
+          <details class="faq" id="faq-are-ml-kem-ml-dsa-still-safe" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Are lattice-based ML-KEM and ML-DSA still safe?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">ML-KEM and ML-DSA are not broken at their standardised parameters. But structured lattices are under new pressure: in 2026 AI found a flaw in HAWK, a lattice signature candidate, and on November 30 Anthropic published a quantum algorithm against module lattices that it says is not practical for today&#x27;s parameters. EternaX Chain uses no lattice cryptography, so neither outcome affects it.</p><div class="rel"><a href="#why-now">Two clocks</a><a href="https://github.com/anthropics/formal-math/tree/main/lattices">Anthropic papers</a><a class="perma" href="#faq-are-ml-kem-ml-dsa-still-safe">#</a></div></div></details>
+          <details class="faq" id="faq-anthropic-lattice-attack" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Does Anthropic&#x27;s November 2026 lattice attack affect EternaX Chain?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">No. On November 30, 2026, Anthropic published four papers, with Lean proofs, including a quantum algorithm of quasi-polynomial complexity against the module-lattice problems behind ML-KEM and ML-DSA. Anthropic states the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA, and the Cryptography Incident Review Group called the attack galactic. EternaX Chain has no lattice component for it to affect.</p><div class="rel"><a href="https://github.com/anthropics/formal-math/tree/main/lattices">Anthropic papers</a><a class="perma" href="#faq-anthropic-lattice-attack">#</a></div></div></details>
+          <details class="faq" id="faq-if-an-algorithm-weakens" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">What happens if a cryptographic algorithm is ever weakened?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">EternaX Chain can replace any algorithm, parameter or key in place, under governance. Account numbers stay the same, every past record remains verifiable, and upgrades need no hard fork. Institutions never face another cryptographic migration of their assets.</p><div class="rel"><a href="#crypto-agility">Never another migration</a><a class="perma" href="#faq-if-an-algorithm-weakens">#</a></div></div></details>
+          <details class="faq" id="faq-cnsa-2-0" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Is EternaX Chain CNSA 2.0 aligned?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Yes. EternaX Chain is CNSA 2.0-aligned, with two documented, deliberate choices that avoid any dependence on lattice cryptography. A CNSA 2.0 compliance briefing is available to institutions on request.</p><div class="rel"><a href="#briefing">Request a briefing</a><a class="perma" href="#faq-cnsa-2-0">#</a></div></div></details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="cta" id="briefing">
+  <div class="wrap">
+    <div>
+      <h2>Be among the first institutions on EternaX Chain</h2>
+      <p>We are onboarding the first institutions. In a 30-minute briefing we map your collateral, repo or payments workflow onto EternaX Chain and show what it would take to run it on testnet.</p>
+      <div class="btns">
+        <a class="btn btn-solid" href="https://calendly.com/paarrthhh-b-eternax/30min">Request a Chain briefing</a>
+        <a class="btn btn-ghost" href="mailto:dariia.p@eternax.ai?subject=EternaX%20Chain%20briefing">Email the team</a>
+      </div>
+    </div>
+    <div>
+      <ul>
+        <li>Your workflow mapped: who affirms what, where the golden record sits</li>
+        <li>Who sees what, for your counterparties, operators and supervisors</li>
+        <li>Your cryptographic inventory against NIST and CNSA 2.0 deadlines</li>
+      </ul>
+      <div class="links"><a href="./pqai-post-quantum-post-ai.html">PQAI report</a> &middot; <a href="./collateral-in-motion-tokenized-collateral-post-quantum-2026.html">Collateral in Motion</a> &middot; <a href="./pluto-testnet.html">Testnet</a> &middot; <a href="./glossary.html">Glossary</a></div>
+    </div>
+  </div>
+</section>
+
+    </div>
+    </main>
+
+    {% include footer.html %}
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var menuButton = document.getElementById('mobile-menu-button');
+            var mobileMenu = document.getElementById('mobile-menu');
+            var iconMenu = document.getElementById('icon-menu');
+            var iconClose = document.getElementById('icon-close');
+            function setMenu(open) {
+                if (!mobileMenu) return;
+                mobileMenu.classList.toggle('hidden', !open);
+                if (menuButton) menuButton.setAttribute('aria-expanded', open ? 'true' : 'false');
+                if (iconMenu) iconMenu.classList.toggle('hidden', open);
+                if (iconClose) iconClose.classList.toggle('hidden', !open);
+            }
+            if (menuButton && mobileMenu) {
+                menuButton.addEventListener('click', function () { setMenu(mobileMenu.classList.contains('hidden')); });
+                mobileMenu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+                document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+                window.addEventListener('resize', function () { if (window.innerWidth >= 768) setMenu(false); });
+            }
+            // Open a FAQ answer when its anchor is targeted
+            function openHash() {
+                var el = location.hash && document.getElementById(location.hash.slice(1));
+                if (el && el.tagName === 'DETAILS') { el.open = true; }
+            }
+            openHash();
+            window.addEventListener('hashchange', openHash);
+            // Scroll reveal (progressive enhancement; content is visible without JS)
+            var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if ('IntersectionObserver' in window && !reduce) {
+                var els = document.querySelectorAll('.xc figure.fig, .xc .uc, .xc .cr, .xc .pc, .xc .defn, .xc .glance, .xc .ctl-grid, .xc .agi, .xc .place, .xc .stats4, .xc .uth, .xc .team');
+                var io = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+                }, { rootMargin: '0px 0px -8% 0px' });
+                els.forEach(function (el) {
+                    var r = el.getBoundingClientRect();
+                    if (r.top < window.innerHeight) return;
+                    el.classList.add('rv'); io.observe(el);
+                });
+            }
+            // Highlight the current section in the sticky bar
+            var links = Array.prototype.slice.call(document.querySelectorAll('.xc .jump a[href^="#"]'));
+            var map = {};
+            links.forEach(function (a) { var t = document.getElementById(a.getAttribute('href').slice(1)); if (t) map[t.id] = a; });
+            if ('IntersectionObserver' in window) {
+                var spy = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (e) {
+                        if (e.isIntersecting && map[e.target.id]) {
+                            links.forEach(function (l) { l.classList.remove('on'); });
+                            map[e.target.id].classList.add('on');
+                        }
+                    });
+                }, { rootMargin: '-45% 0px -50% 0px' });
+                Object.keys(map).forEach(function (id) { spy.observe(document.getElementById(id)); });
+            }
+        });
+    </script>
+</body>
+</html>
