@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Hash-Protected, PQAI-Secure Bitcoin: Live Demo | EternaX Bitcoin Vault</title>
+<meta name="description" content="Live demo of hash-protected, PQ-secure Bitcoin. Send a payment from EternaX Bitcoin Vault, then try to steal it with a broken key, a server breach or a stolen HSM login. Real SLH-DSA and hash cryptography in your browser.">
+<meta name="keywords" content="hash-protected Bitcoin, PQ-secure Bitcoin, PQAI-secure Bitcoin, hash-protected Bitcoin demo, EternaX Bitcoin Vault demo, Bitcoin Hash Lock, Hash-Locked Vaulting, hashes not curves, post-quantum bitcoin custody, quantum-resistant bitcoin, bitcoin quantum attack demo, SLH-DSA, FIPS 205, HSM bitcoin custody, Securosys, bitcoin without fork, hash-secured bitcoin custody, PQ secure with hashes">
+<link rel="canonical" href="https://eternax.ai/bitcoin-vault-demo.html">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="theme-color" content="#e2e2e2">
+<meta name="author" content="EternaX Labs">
+<meta name="format-detection" content="telephone=no">
+<meta name="ai-content-declaration" content="Research, modeling and drafting assisted by AI; all claims reviewed and sourced by EternaX Labs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eternax.ai/bitcoin-vault-demo.html">
+<meta property="og:title" content="Watch hash-protected Bitcoin stop a quantum thief">
+<meta property="og:description" content="Live demo of hash-protected, PQ-secure Bitcoin. Send a payment from EternaX Bitcoin Vault, then try to steal it with a broken key, a server breach or a stolen HSM login. Real SLH-DSA and hash cryptography in your browser.">
+<meta property="og:image" content="https://eternax.ai/assets/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EternaX - Post-Quantum Market Infrastructure">
+<meta property="og:site_name" content="EternaX Labs">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Watch hash-protected Bitcoin stop a quantum thief">
+<meta name="twitter:description" content="Live demo of hash-protected, PQ-secure Bitcoin. Send a payment from EternaX Bitcoin Vault, then try to steal it with a broken key, a server breach or a stolen HSM login. Real SLH-DSA and hash cryptography in your browser.">
+<meta name="twitter:image" content="https://eternax.ai/assets/preview.png">
+<meta name="twitter:image:alt" content="EternaX - Post-Quantum Market Infrastructure">
+<meta name="twitter:site" content="@EternaXlabs">
+<link rel="icon" href="https://eternax.ai/assets/eternax-icon.svg" type="image/svg+xml">
+<link rel="icon" href="https://eternax.ai/assets/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://eternax.ai/#organization",
+   "name": "EternaX Labs",
+   "alternateName": "EternaX",
+   "url": "https://eternax.ai/",
+   "logo": "https://eternax.ai/assets/eternax-icon.svg",
+   "email": "info@eternax.ai",
+   "sameAs": [
+    "https://x.com/eternaXLabs",
+    "https://github.com/eternax-ai",
+    "https://www.youtube.com/@eternaXlabs",
+    "https://farcaster.xyz/eternax",
+    "https://www.linkedin.com/company/eternax-labs"
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://eternax.ai/bitcoin-vault-demo.html#webpage",
+   "url": "https://eternax.ai/bitcoin-vault-demo.html",
+   "name": "Hash-Protected, PQAI-Secure Bitcoin: Live Demo | EternaX Bitcoin Vault",
+   "description": "Live demo of hash-protected, PQ-secure Bitcoin. Send a payment from EternaX Bitcoin Vault, then try to steal it with a broken key, a server breach or a stolen HSM login. Real SLH-DSA and hash cryptography in your browser.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://eternax.ai/#website"
+   },
+   "about": [
+    {
+     "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-hash-protected-bitcoin"
+    },
+    {
+     "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-pq-secure-bitcoin"
+    },
+    {
+     "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-pqai-secure-bitcoin"
+    },
+    {
+     "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-hash-protected-bitcoin-vault"
+    },
+    {
+     "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-bitcoin-hash-lock"
+    },
+    {
+     "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-hash-locked-vaulting"
+    },
+    {
+     "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-hashes-not-curves"
+    },
+    {
+     "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#service"
+    }
+   ],
+   "publisher": {
+    "@id": "https://eternax.ai/#organization"
+   },
+   "datePublished": "2026-12-04",
+   "dateModified": "2026-12-04",
+   "breadcrumb": {
+    "@id": "https://eternax.ai/bitcoin-vault-demo.html#breadcrumb"
+   },
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     "#def1",
+     "#what-it-shows"
+    ]
+   }
+  },
+  {
+   "@type": "WebApplication",
+   "@id": "https://eternax.ai/bitcoin-vault-demo.html#demo",
+   "name": "EternaX Bitcoin Vault interactive demo",
+   "applicationCategory": "SecurityApplication",
+   "operatingSystem": "Any modern web browser",
+   "url": "https://eternax.ai/bitcoin-vault-demo.html",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "description": "Runs a payment from an EternaX Bitcoin Vault through SLH-DSA approvals, an HSM release, the Bitcoin Hash Lock and Bitcoin's script checks, then lets the visitor attack it.",
+   "publisher": {
+    "@id": "https://eternax.ai/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://eternax.ai/bitcoin-vault-demo.html#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "EternaX",
+     "item": "https://eternax.ai/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "EternaX Bitcoin Vault",
+     "item": "https://eternax.ai/post-quantum-bitcoin-vault.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Interactive demo",
+     "item": "https://eternax.ai/bitcoin-vault-demo.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://eternax.ai/bitcoin-vault-demo.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is hash-protected Bitcoin?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Bitcoin whose protection against theft rests on hash functions rather than on elliptic-curve keys: no public key at rest, a hash search a thief must win to redirect a payment, and hash-based SLH-DSA approvals for every movement. EternaX Labs defined the category and built EternaX Bitcoin Vault, the hash-protected Bitcoin vault, to deliver it on today's Bitcoin with no fork."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What makes it PQ-secure and PQAI-secure?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Every barrier rests on hashes or inside the bank's HSM. Quantum computers break elliptic curves with Shor's algorithm but gain only a square root against hashes, and AI-found mathematics has so far targeted structured problems such as lattices, not hashes. So the coins are PQ-secure with hashes against a quantum thief, and PQAI-secure against both threats: SHA-256 at rest, about 2^80 hash tries to redirect a payment in flight, and SLH-DSA (FIPS 205) approvals."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the Bitcoin Hash Lock?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "EternaX's lock for Bitcoin payments in flight: a standard P2WSH script with 90 hash commitments, ten signature-size rounds and one final key. The bank, holding all 90 one-time values, solves it in about 2^40 tries; a thief who copies a payment holds only the 10 values it opened and needs about 2^80 tries before the next block, even with the final key broken. This demo runs it for real, at reduced strength."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is any of this real?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The cryptography is. The officers' approvals are real SLH-DSA (NIST FIPS 205) signatures made in your browser, and the vault's 90 hash commitments, the grind, every puzzle check and the ECDSA signatures are real secp256k1 and SHA-256 operations on demo keys. The HSM and the Bitcoin network are simulated, no bitcoin moves, and the hash lock runs at reduced demo strength so the grind takes a moment instead of minutes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "If a quantum computer breaks the payment's key, why can't it steal the payment?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because the key is not the only lock. The Bitcoin Hash Lock binds the payment to its exact outputs through ten hash-committed rounds. The bank solves them in about 2^40 tries using any of its 90 one-time values; a thief who changes the destination holds only the 10 values the payment opened and needs about 2^80 tries before the next block. Breaking keys does not shorten a hash search."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does the HSM do, if the protection rests on hashes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It guards the one thing the hash lock depends on: the vault's one-time secret. The HSM keeps it sealed and releases it only after three of five officers' SLH-DSA approvals that the HSM verifies itself, then checks again before it signs the payment. A server breach, a stolen administrator login, one stolen officer key or a swapped destination moves nothing. This was tested on Securosys CloudHSM."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does every payment create a new vault?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Each vault is used once. A payment opens 10 of its 90 one-time values, so the change moves to a fresh vault with a new sealed secret and a new script hash. The old vault is retired and its remaining values destroyed. The same routine payment is how keys, approvers and algorithms are rotated."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where is the full design, threat model and FAQ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On the EternaX Bitcoin Vault solution page, eternax.ai/post-quantum-bitcoin-vault.html: how the Bitcoin Hash Lock works, every attacker in the threat model, what was tested, how it compares with QSB and PQB, cost, and the 30-day pilot."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "DefinedTerm",
+   "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-hash-protected-bitcoin",
+   "name": "Hash-protected Bitcoin",
+   "description": "Bitcoin whose protection against theft rests on hash functions rather than on elliptic-curve keys. The category EternaX Labs defined for EternaX Bitcoin Vault.",
+   "url": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-hash-protected-bitcoin",
+   "inDefinedTermSet": "https://eternax.ai/post-quantum-bitcoin-vault.html#definitions"
+  },
+  {
+   "@type": "DefinedTerm",
+   "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-pq-secure-bitcoin",
+   "name": "PQ-secure Bitcoin (with hashes)",
+   "description": "Bitcoin custody whose barriers against a quantum computer rest on hash functions instead of elliptic curves.",
+   "url": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-pq-secure-bitcoin",
+   "inDefinedTermSet": "https://eternax.ai/post-quantum-bitcoin-vault.html#definitions"
+  },
+  {
+   "@type": "DefinedTerm",
+   "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-pqai-secure-bitcoin",
+   "name": "PQAI-secure Bitcoin",
+   "description": "Bitcoin custody that stays secure against quantum computers and AI-accelerated mathematics, because it rests on hash functions.",
+   "url": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-pqai-secure-bitcoin",
+   "inDefinedTermSet": "https://eternax.ai/post-quantum-bitcoin-vault.html#definitions"
+  },
+  {
+   "@type": "DefinedTerm",
+   "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-hash-protected-bitcoin-vault",
+   "name": "Hash-protected Bitcoin vault",
+   "description": "A Bitcoin custody vault whose protection against theft rests on hash functions rather than on elliptic-curve keys. EternaX Bitcoin Vault is a hash-protected Bitcoin vault.",
+   "url": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-hash-protected-bitcoin-vault",
+   "inDefinedTermSet": "https://eternax.ai/post-quantum-bitcoin-vault.html#definitions"
+  },
+  {
+   "@type": "DefinedTerm",
+   "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-bitcoin-hash-lock",
+   "name": "Bitcoin Hash Lock",
+   "description": "EternaX's lock for Bitcoin payments in flight: 90 hash commitments, ten signature-size rounds and one final key. The bank solves it in about 2^40 tries; a thief who changes the destination needs about 2^80.",
+   "url": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-bitcoin-hash-lock",
+   "inDefinedTermSet": "https://eternax.ai/post-quantum-bitcoin-vault.html#definitions"
+  },
+  {
+   "@type": "DefinedTerm",
+   "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-hash-locked-vaulting",
+   "name": "Hash-Locked Vaulting",
+   "description": "The custody method defined by EternaX Labs: hashes at rest, the Bitcoin Hash Lock in flight, SLH-DSA approvals in the HSM for every movement.",
+   "url": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-hash-locked-vaulting",
+   "inDefinedTermSet": "https://eternax.ai/post-quantum-bitcoin-vault.html#definitions"
+  },
+  {
+   "@type": "DefinedTerm",
+   "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-hashes-not-curves",
+   "name": "Hashes, not curves",
+   "description": "EternaX's design principle: no barrier between a thief and the bitcoin rests on an elliptic curve.",
+   "url": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-hashes-not-curves",
+   "inDefinedTermSet": "https://eternax.ai/post-quantum-bitcoin-vault.html#definitions"
+  }
+ ]
+}
+</script>
+<style>
+/* EternaX Bitcoin Vault demo, v3: diagram, payment, attacks. Light theme, EternaX brand. */
+:root{
+  --bg:#F7F4F4; --surface:#FFFFFF; --tint:#FAF8F8; --ink:#283771; --text:#222B52; --muted:#5D6488;
+  --border:#E0DEDE; --line:#ECEAEA; --green:#2F5E52; --green-bg:#E7F0EC; --red:#8D2E2E; --red-bg:#F5E8E8;
+  --amber:#7D5A12; --amber-bg:#F6EFDF; --navy:#283771; --pill:#EEF0F7;
+  --shadow:0 1px 2px rgba(40,55,113,.05),0 6px 20px rgba(40,55,113,.06);
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --cond:"IBM Plex Sans Condensed","Arial Narrow",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-underline-offset:3px}
+button{font:inherit;cursor:pointer}
+button:disabled{cursor:not-allowed;opacity:.55}
+:focus-visible{outline:2px solid #3D58C9;outline-offset:2px;border-radius:6px}
+sup{font-size:.68em;line-height:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left,0px))}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:9}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--border)}
+.brand{display:flex;align-items:baseline;gap:12px;text-decoration:none;color:var(--ink)}
+.brand b{font-family:var(--cond);font-size:1.45rem;font-weight:600}
+.brand span{color:var(--muted);font-size:.95rem;padding-left:12px;border-left:1px solid var(--border)}
+.toplinks{display:flex;gap:18px;align-items:center;font-size:.95rem;flex-wrap:wrap}
+.toplinks a{text-decoration:none}.toplinks a:hover{text-decoration:underline}
+.toplinks .cta{background:var(--navy);color:#fff;padding:7px 14px;border-radius:999px}
+h1{font-family:var(--cond);font-weight:600;color:var(--ink);font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.08;margin:0 0 12px;text-wrap:balance}
+h2{font-family:var(--cond);font-weight:600;color:var(--ink);font-size:clamp(1.45rem,2.4vw,1.85rem);line-height:1.15;margin:0 0 6px;text-wrap:balance}
+h3{font-size:1.02rem;color:var(--ink);margin:0 0 4px;font-weight:600;line-height:1.3}
+.lede{margin:0 0 18px;color:var(--muted);max-width:72ch}
+.hero{padding:30px 0 10px}
+.hero p.sub{font-size:1.1rem;color:var(--text);max-width:74ch;margin:0 0 18px}
+.kicker{display:inline-flex;gap:8px;align-items:center;font-size:.85rem;color:var(--green);background:var(--green-bg);border-radius:999px;padding:4px 12px;margin-bottom:12px;font-weight:500}
+.kicker i{width:7px;height:7px;border-radius:50%;background:var(--green)}
+.layers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 6px}
+.layer{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:3px}
+.layer .k{font-size:.76rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.layer b{font-family:var(--cond);font-size:1.15rem;color:var(--ink);font-weight:600}
+.layer span.d{font-size:.9rem}
+.layer .by{margin-top:6px}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:2px 9px;font-size:.76rem;font-weight:500;background:var(--pill);color:var(--ink);white-space:nowrap;vertical-align:middle}
+.pill.hash{background:var(--green-bg);color:var(--green)}
+.pill.hsm{background:var(--navy);color:#fff}
+.pill.amber{background:var(--amber-bg);color:var(--amber)}
+.pill.red{background:var(--red-bg);color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:10px;border:1px solid var(--navy);background:var(--navy);color:#fff;padding:10px 18px;font-weight:500;text-decoration:none;font-size:.97rem}
+.btn:hover{filter:brightness(1.12)}
+.btn.ghost{background:var(--surface);color:var(--ink);border-color:var(--border)}
+.btn.ghost:hover{border-color:var(--ink);filter:none}
+.btn.sm{padding:6px 12px;font-size:.88rem;border-radius:8px}
+.btn.red{background:var(--red);border-color:var(--red)}
+.sec{padding:30px 0 6px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow)}
+
+/* ---------- Live system diagram ---------- */
+.main3{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:24px;align-items:start}
+.sysbox{padding:16px 16px 14px;position:sticky;top:12px}
+.sys-h{margin-bottom:10px}
+.sys-h h2{font-size:1.2rem;margin:0 0 2px}
+.sys-h .st{font-size:.88rem;color:var(--muted);min-height:2.8em;line-height:1.4}
+.sys-h .st b{color:var(--ink)}
+.sys{display:grid;grid-template-columns:1fr}
+.node{border:1.5px solid var(--border);border-radius:12px;padding:9px 12px;background:var(--tint);transition:border-color .25s,background .25s,box-shadow .25s;min-width:0}
+.node .nt{display:flex;align-items:center;gap:7px;font-weight:600;color:var(--ink);font-size:.92rem;margin-bottom:4px}
+.node .nt svg{flex:none}
+.node .nt small{margin-left:auto;font-weight:400;color:var(--muted);font-size:.74rem}
+.node .nr{font-size:.8rem;display:flex;justify-content:space-between;gap:6px;border-top:1px dashed var(--line);padding:3px 0}
+.node .nr span:last-child{font-family:var(--mono);font-size:.74rem;color:var(--ink);text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.node.hsmn{background:#F0F2F9;border-color:#C9CFE5}
+.node.on{border-color:var(--navy);box-shadow:0 0 0 3px rgba(40,55,113,.12)}
+.node.ok{border-color:var(--green);background:var(--green-bg);box-shadow:0 0 0 3px rgba(47,94,82,.14)}
+.node.bad{border-color:var(--red);background:var(--red-bg);box-shadow:0 0 0 3px rgba(141,46,46,.16)}
+.node.warn{border-color:var(--amber);background:var(--amber-bg)}
+.node.shake{animation:shake .45s}
+@keyframes shake{20%,60%{transform:translateX(-4px)}40%,80%{transform:translateX(4px)}}
+.avs{display:flex;gap:5px;margin:2px 0 4px;flex-wrap:wrap}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;font-weight:600;background:var(--surface);border:1.5px solid var(--border);color:var(--ink);transition:all .25s}
+.av.away{border-style:dashed;color:var(--muted);opacity:.7}
+.av.sig{background:var(--green);border-color:var(--green);color:#fff}
+.av.bad{background:var(--red);border-color:var(--red);color:#fff}
+.lk{position:relative;height:20px;display:flex;align-items:center;padding-left:calc(50% + 12px);font-size:.7rem;color:var(--muted)}
+.lk::before{content:"";position:absolute;left:50%;top:1px;bottom:5px;width:2px;background:var(--border)}
+.lk::after{content:"";position:absolute;left:calc(50% - 4px);bottom:0;border:5px solid transparent;border-bottom:0;border-top-color:var(--border)}
+.lk.live::before{background:repeating-linear-gradient(180deg,var(--navy) 0 5px,transparent 5px 9px);background-size:2px 18px;animation:flowv .45s linear infinite}
+.lk.live::after{border-top-color:var(--navy)}
+.lk.live{color:var(--ink)}
+.lk.cut::before{background:var(--red)}
+.lk.cut::after{border-top-color:var(--red)}
+.lk.cut{color:var(--red)}
+@keyframes flowv{to{background-position:0 18px}}
+.chain{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;border:1.5px solid var(--border);border-radius:12px;padding:10px 14px;background:var(--surface);transition:all .25s;font-size:.88rem}
+.chain .cl{font-weight:600;color:var(--ink);display:flex;gap:7px;align-items:center}
+.chain .ca{grid-column:1/3;font-family:var(--mono);font-size:.78rem;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chain .cv b{font-family:var(--cond);font-size:1.1rem;color:var(--ink)}
+.chain.ok{border-color:var(--green);background:var(--green-bg)}
+.chain.bad{border-color:var(--red);background:var(--red-bg)}
+.keys0{color:var(--green);font-weight:600}
+
+/* ---------- Payment timeline ---------- */
+.paybar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 14px}
+.paybar label{font-size:.9rem;color:var(--muted);display:inline-flex;gap:8px;align-items:center;min-height:32px;cursor:pointer}
+.paybar input[type=checkbox]{width:18px;height:18px;accent-color:var(--navy);cursor:pointer}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.st8{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:6px 14px;align-items:start;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px;opacity:.55;transition:opacity .25s,border-color .25s,background .25s}
+.st8 .n{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--pill);color:var(--ink);font-weight:600;font-size:.86rem}
+.st8 p{margin:2px 0 0;font-size:.92rem;color:var(--muted)}
+.st8 .by{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}
+.st8 .by small{display:block;width:100%;text-align:right;color:var(--muted);font-size:.72rem}
+.st8 .res{grid-column:2/4;font-size:.9rem;color:var(--text)}
+.st8 .res:empty{display:none}
+.st8.act{opacity:1;border-color:var(--navy);box-shadow:0 0 0 3px rgba(40,55,113,.1)}
+.st8.done{opacity:1}
+.st8.done .n{background:var(--green);color:#fff}
+.st8.fail{opacity:1;border-color:var(--red);background:var(--red-bg)}
+.st8.fail .n{background:var(--red);color:#fff}
+.ok-t{color:var(--green);font-weight:600}.bad-t{color:var(--red);font-weight:600}.amb-t{color:var(--amber);font-weight:600}
+.slots{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 4px}
+.slots i{width:44px;height:34px;border-radius:7px;border:1.5px dashed var(--border);display:grid;place-items:center;font-style:normal;font-size:.68rem;font-family:var(--mono);color:var(--muted);background:var(--tint);transition:all .2s}
+.slots i.f{border-style:solid;border-color:var(--green);background:var(--green-bg);color:var(--green);font-weight:600}
+.slots i.x{border-style:solid;border-color:var(--red);background:var(--red-bg);color:var(--red)}
+.ctr{font-family:var(--mono);font-size:.86rem;color:var(--ink)}
+details.uh{margin-top:6px;font-size:.84rem}
+details.uh summary{cursor:pointer;color:var(--ink);font-weight:500}
+details.uh div{font-family:var(--mono);font-size:.74rem;color:var(--muted);word-break:break-all;background:var(--tint);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-top:6px;line-height:1.55}
+
+/* ---------- Attack cards ---------- */
+.atk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+#ac-mempool,#ac-rest{grid-column:1/-1}
+#ac-mempool .odds{max-width:640px}
+.ac{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;transition:border-color .25s,background .25s}
+.ac .ah{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.ac .ah h3{margin:0}
+.ac .has{font-size:.88rem;color:var(--muted);margin:0}
+.ac .has b{color:var(--text);font-weight:500}
+.ac .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:auto}
+.ac .out{font-size:.9rem;border-radius:10px;padding:10px 12px;background:var(--tint);border:1px solid var(--line)}
+.ac .out:empty{display:none}
+.ac .out ul{margin:0;padding-left:18px}
+.ac .out li{margin:2px 0}
+.ac.stopped{border-color:var(--green)}
+.ac.stopped .out{background:var(--green-bg);border-color:#CFE2DA}
+.ac.amberc{background:#FFFDF8;border-color:#E9DDBE}
+.ac .verdict{font-weight:600}
+.odds{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.odds select{font:inherit;font-size:.88rem;padding:6px 8px;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--text);width:100%}
+.odds .ov{grid-column:1/3;font-size:.92rem}
+.tblwrap{overflow-x:auto;border:1px solid var(--border);border-radius:12px;background:var(--surface);margin-top:10px}
+table.tt{border-collapse:collapse;width:100%;font-size:.88rem}
+table.tt th,table.tt td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.tt th{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:500;background:var(--tint)}
+table.tt tr.w td{background:var(--amber-bg)}
+table.tt tr:last-child td{border-bottom:0}
+details.full>summary{cursor:pointer;font-weight:500;color:var(--ink);margin-top:14px}
+
+/* ---------- Close ---------- */
+.close3{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.close3 .card{padding:18px 20px}
+textarea{width:100%;min-height:170px;font:inherit;font-size:.84rem;font-family:var(--mono);border:1px solid var(--border);border-radius:10px;padding:10px;background:var(--tint);color:var(--text);resize:vertical}
+.ctaband{margin:18px 0 6px;background:var(--navy);color:#fff;border-radius:14px;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.ctaband h2{color:#fff;margin:0 0 4px}
+.ctaband p{margin:0;color:#C9D0EE}
+.ctaband .btn{background:#fff;color:var(--navy);border-color:#fff}
+.ctaband .btn.ghost{background:transparent;color:#fff;border-color:#8E99C8}
+.faq details{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:12px 16px;margin-bottom:8px}
+.faq summary{cursor:pointer;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:9px;height:9px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg) translateY(-3px);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
+.faq p{margin:8px 0 0;font-size:.95rem}
+footer{border-top:1px solid var(--border);margin-top:30px;padding:18px 0 34px;font-size:.84rem;color:var(--muted);display:grid;gap:6px}
+.mst{display:none}
+.live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:980px){.main3{grid-template-columns:1fr}.sysbox{position:static;order:-1}
+  .mst{display:block;position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom,0px));z-index:20;background:var(--navy);color:#fff;border-radius:12px;padding:9px 13px;font-size:.84rem;line-height:1.35;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+  .mst b{color:#fff}.mst .bad-t{color:#FFD6D6}
+  footer{padding-bottom:80px}}
+@media (max-width:760px){
+  .layers,.atk,.close3{grid-template-columns:1fr}
+  .chain{grid-template-columns:1fr 1fr}
+  .chain .ca{grid-column:1/3;grid-column:1/3}
+  .st8{grid-template-columns:32px minmax(0,1fr)}
+  .st8 .by{grid-column:2;justify-content:flex-start}
+  .st8 .by small{text-align:left}
+  .st8 .res{grid-column:1/3}
+  .brand span,.toplinks .hs{display:none}
+  .slots i{width:38px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ---- EternaX Bitcoin Vault visuals (vx) ---- */
+.vx{--vx-ink:#283771;--vx-text:#2A2F47;--vx-mut:#5B6179;--vx-bd:#E0DEDE;--vx-g:#2F5E52;--vx-gt:#E6EFEB;--vx-r:#8D2E2E;--vx-rt:#F5E8E8;--vx-a:#7A5A12;--vx-at:#F5EEDC;--vx-tint:#F4F5FA;
+  margin:0;background:#fff;border:1px solid var(--vx-bd);border-radius:14px;padding:22px 24px 18px;box-shadow:0 1px 2px rgba(40,55,113,.05),0 10px 28px -16px rgba(40,55,113,.22);color:var(--vx-text);font-size:15px;line-height:1.5}
+.vx sup{font-size:.68em;line-height:0}
+.vx .vx-h{display:block;margin:0 0 16px}
+.vx .vx-h b{display:block;font-family:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;font-weight:600;font-size:1.25rem;color:var(--vx-ink);line-height:1.25}
+.vx .vx-h span{display:block;color:var(--vx-mut);font-size:.93rem;margin-top:3px}
+.vx .vx-note{margin:14px 0 0;font-size:.8rem;color:var(--vx-mut)}
+/* race */
+.vx-race .vx-axis{position:relative;height:18px;margin:0 0 4px calc(170px + 16px);margin-right:calc(210px + 16px);font-size:.74rem;color:var(--vx-mut)}
+.vx-race .vx-axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.vx-race .vx-axis span:first-child{transform:none}.vx-race .vx-axis span:last-child{transform:translateX(-100%)}
+.vx-lane{display:grid;grid-template-columns:170px minmax(0,1fr) 210px;gap:8px 16px;align-items:center;padding:12px 0;border-top:1px solid #EEECEC}
+.vx-lt{font-weight:600;color:var(--vx-ink);font-size:.95rem;line-height:1.3}
+.vx-lt small{display:block;font-weight:400;color:var(--vx-mut);font-size:.78rem}
+.vx-track{position:relative;display:grid;gap:5px;padding-bottom:26px;background:repeating-linear-gradient(90deg,transparent 0 calc(20% - 1px),#EEECEC calc(20% - 1px) 20%)}
+.vx-seg{position:relative;height:28px;line-height:26px;border-radius:7px;display:block;padding:0 10px;font-size:.78rem;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vx-seg.key{width:90%;background:var(--vx-rt);color:var(--vx-r);border:1px solid #E7C9C9}
+.vx-seg.lock{width:100%;background:var(--vx-gt);color:var(--vx-g);border:1px solid #CBDDD5}
+.vx-mark{position:absolute;left:90%;top:-4px;bottom:20px;border-left:2px dashed var(--vx-r)}
+.vx-mark span{position:absolute;top:100%;margin-top:4px;right:6px;white-space:nowrap;font-size:.74rem;color:var(--vx-r);font-weight:600}
+.vx-blk{position:absolute;right:-1px;top:-4px;bottom:20px;border-left:2px solid var(--vx-ink)}
+.vx-res{border-radius:10px;padding:8px 12px;font-size:.86rem;font-weight:600;line-height:1.3}
+.vx-res small{display:block;font-weight:400;font-size:.76rem;margin-top:2px}
+.vx-res.bad{background:var(--vx-rt);color:var(--vx-r)}
+.vx-res.good{background:var(--vx-gt);color:var(--vx-g)}
+/* dots */
+.vx-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.vx-card{border:1px solid var(--vx-bd);border-radius:12px;padding:14px 16px;background:var(--vx-tint)}
+.vx-card.good{border-color:#CBDDD5}.vx-card.bad{border-color:#E9DDBE}
+.vx-ct{font-weight:600;color:var(--vx-ink);margin-bottom:10px}
+.vx-grid{display:grid;grid-template-columns:repeat(15,1fr);gap:5px;max-width:380px;margin:0 0 10px}
+.vx-grid i{aspect-ratio:1;border-radius:50%;background:#D9DCE6;display:block}
+.vx-grid i.g{background:var(--vx-g)}
+.vx-grid i.o{background:#C8932B;box-shadow:0 0 0 2px #F5EEDC,0 0 0 3px #C8932B}
+.vx-grid i.h{background:#D9DCE6}
+.vx-card p{margin:0;font-size:.88rem}
+.vx-legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:.8rem;color:var(--vx-mut)}
+.vx-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+/* bars */
+.vx-bars .vx-rows{position:relative;display:grid;gap:10px;margin-right:8px}
+.vx-row{display:grid;grid-template-columns:250px minmax(0,1fr);gap:14px;align-items:center}
+.vx-row .lb{font-size:.86rem;line-height:1.3}
+.vx-row .lb small{display:block;color:var(--vx-mut);font-size:.75rem}
+.vx-row .tr{position:relative;height:26px;background:var(--vx-tint);border-radius:6px}
+.vx-row .br{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:var(--vx-ink);display:flex;align-items:center;justify-content:flex-end;padding:0 8px;color:#fff;font-size:.74rem;font-weight:600;white-space:nowrap}
+.vx-row .br.g{background:var(--vx-g)}
+.vx-row .br.short{justify-content:flex-start}
+.vx-row .br.short em{position:absolute;left:calc(100% + 6px);color:var(--vx-ink);font-style:normal}
+.vx-row .need{position:absolute;top:-6px;bottom:-6px;border-left:2px dashed var(--vx-r)}
+.vx-row.tgt .tr{background:transparent}
+.vx-row.tgt .need span{position:absolute;right:6px;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:.8rem;font-weight:600;color:var(--vx-r)}
+.vx-scale{display:grid;grid-template-columns:250px minmax(0,1fr);gap:14px;font-size:.72rem;color:var(--vx-mut);margin-top:6px}
+.vx-scale div{position:relative;height:14px}
+.vx-scale span{position:absolute;transform:translateX(-50%)}
+/* hsm */
+.vx-hsm ul{margin:0 0 12px;padding-left:18px;font-size:.9rem;display:grid;gap:4px;list-style:disc}
+.vx-hsm li{display:list-item}
+.vx-hsm .vx-card{display:flex;flex-direction:column}
+.vx-hsm .vx-res{margin-top:auto}
+.vx-hsm .vx-card.bad{background:#FCF7F7;border-color:#E7C9C9}
+.vx-hsm .vx-card.good{background:#F3F8F6;border-color:#CBDDD5}
+.vx-tested{display:inline-flex;align-items:center;gap:8px;margin-top:12px;background:#283771;color:#fff;border-radius:14px;padding:6px 14px 6px 10px;font-size:.82rem;font-weight:600;line-height:1.35}
+.vx-tested i{flex:none}
+.vx-tested i{width:16px;height:9px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translateY(-2px)}
+/* valid */
+.vx-valid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.vx-valid li{border:1px solid var(--vx-bd);border-radius:12px;padding:14px 16px;background:#fff;font-size:.9rem}
+.vx-valid li b{display:block;color:var(--vx-ink);margin-bottom:4px}
+.vx-valid li::before{content:"";display:block;width:18px;height:10px;border-left:2.5px solid var(--vx-g);border-bottom:2.5px solid var(--vx-g);transform:rotate(-45deg);margin:2px 0 10px 3px}
+@media (max-width:860px){
+  .vx{padding:18px 16px 14px}
+  .vx-race .vx-axis{margin:0 0 4px 0}
+  .vx-lane{grid-template-columns:1fr;gap:8px}
+  .vx-2{grid-template-columns:1fr}
+  .vx-row,.vx-scale{grid-template-columns:1fr;gap:4px}
+  .vx-scale>i{display:none}
+  .vx-valid{grid-template-columns:1fr 1fr}
+  .vx-seg{font-size:.74rem;padding:5px 8px;height:auto;line-height:1.3;white-space:normal}
+}
+@media (max-width:520px){.vx-valid{grid-template-columns:1fr}.vx-mark span{font-size:.74rem}}
+
+.def1{margin:-4px 0 16px;font-size:.95rem;color:var(--muted);max-width:80ch}
+.def1 b{color:var(--ink)}
+.racewrap{margin:16px 0 4px}
+.shows{margin:6px 0 0;padding-left:20px;display:grid;gap:8px;max-width:90ch}
+.shows b{color:var(--ink)}
+#ac-mempool .vx{box-shadow:none;margin-top:6px}
+</style>
+
+</head>
+<body>
+<a class="skip" href="#pay">Skip to the demo</a>
+<div class="live" id="live" aria-live="polite"></div>
+<div class="mst" id="mst" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="index.html"><b>eternaX</b><span>Bitcoin Vault demo</span></a>
+    <nav class="toplinks" aria-label="Page links">
+      <a class="hs" href="post-quantum-bitcoin-vault.html">How it works</a>
+      <a class="hs" href="#why-hsm">Why the HSM</a>
+      <a class="hs" href="#attack">Attack it</a>
+      <a class="hs" href="#faq">FAQ</a>
+      <a class="cta" href="mailto:info@eternax.ai?subject=30-day%20pilot%3A%20EternaX%20Bitcoin%20Vault&body=Hello%20EternaX%20team%2C%0D%0A%0D%0AWe%20tried%20the%20Bitcoin%20Vault%20demo%20and%20would%20like%20to%20start%20a%2030-day%20pilot.%0D%0A%0D%0AName%3A%0D%0AInstitution%3A%0D%0ARole%3A%0D%0A">Email us for a pilot</a>
+    </nav>
+  </header>
+
+  <section class="hero" aria-labelledby="h1">
+    <span class="kicker"><i></i>Hash-protected Bitcoin · PQ-secure and PQAI-secure with hashes · EternaX Bitcoin Vault</span>
+    <h1 id="h1">Watch a Bitcoin payment that a quantum computer can't redirect.</h1>
+    <p class="sub">Bitcoin rests behind a hash. Every payment is bound to its destination by the <b>Bitcoin Hash Lock</b>. Nothing moves without post-quantum approvals verified inside <b>your HSM</b>. Standard Bitcoin, no fork. Send a payment, then try to steal it.</p>
+    <p class="def1" id="def1"><b>Hash-protected Bitcoin</b> is bitcoin whose protection rests on hash functions instead of elliptic curves, which makes it PQ-secure and PQAI-secure: built to withstand quantum computers and AI-found mathematics. <b>EternaX Bitcoin Vault</b>, built by EternaX Labs, delivers it at rest, in flight and for every approval. <a href="post-quantum-bitcoin-vault.html#definitions">Definitions</a></p>
+    <div class="layers" aria-label="Three layers of protection">
+      <div class="layer"><span class="k">At rest</span><b>A SHA-256 hash, no public key</b><span class="d">Nothing for a quantum computer to start from.</span><span class="by"><span class="pill hash">Hash maths</span></span></div>
+      <div class="layer"><span class="k">In flight</span><b>The Bitcoin Hash Lock</b><span class="d">Redirecting a payment takes about 2<sup>80</sup> hash tries before the next block, even with its key broken.</span><span class="by"><span class="pill hash">Hash maths</span> <span class="pill">Bitcoin's rules</span></span></div>
+      <div class="layer"><span class="k">Every movement</span><b>3 of 5 SLH-DSA approvals</b><span class="d">Verified inside your HSM before it releases the vault's secret, and again before it signs. Tested on Securosys CloudHSM.</span><span class="by"><span class="pill hsm">Your HSM</span></span></div>
+    </div>
+    <div class="racewrap"><figure class="vx vx-race" aria-label="Race diagram: an ordinary Bitcoin payment versus an EternaX Bitcoin Vault payment during the ten minutes before the next block">
+  <figcaption class="vx-h"><b>Every Bitcoin payment is a 10-minute race</b><span>From broadcast to the next block, a payment's public key is visible. Here is what a quantum thief can do with it.</span></figcaption>
+  <div class="vx-axis" aria-hidden="true"><span style="left:0%">0 min</span><span style="left:20%">2 min</span><span style="left:40%">4 min</span><span style="left:60%">6 min</span><span style="left:80%">8 min</span><span style="left:100%">10 min</span></div>
+  <div class="vx-lane">
+    <div class="vx-lt">Ordinary Bitcoin payment<small>one key guards it</small></div>
+    <div class="vx-track"><div class="vx-seg key">A quantum computer derives the private key</div><div class="vx-mark"><span>9 min: key broken, thief sends a higher-fee copy</span></div><div class="vx-blk"></div></div>
+    <div class="vx-res bad">The thief wins about 41% of the time<small>the copy pays more, so miners take it</small></div>
+  </div>
+  <div class="vx-lane">
+    <div class="vx-lt">EternaX Bitcoin Vault payment<small>the Bitcoin Hash Lock guards it</small></div>
+    <div class="vx-track"><div class="vx-seg key">A quantum computer derives the final key</div><div class="vx-seg lock">Still locked: a redirected copy needs about 2<sup>80</sup> hash tries</div><div class="vx-mark"><span>9 min: key broken, but not enough</span></div><div class="vx-blk"></div></div>
+    <div class="vx-res good">The payment confirms to its real destination<small>breaking keys doesn’t shorten a hash search</small></div>
+  </div>
+  <p class="vx-note">Google Quantum AI (March 2026): a prepared quantum computer derives one Bitcoin key in about 9 minutes and wins about 41% of single-key races; blocks arrive every 10 minutes on average. Hash-lock work: EternaX model, standard strength.</p>
+</figure></div>
+  </section>
+  <noscript><p class="lede"><b>This demo needs JavaScript.</b> It runs a payment from an EternaX Bitcoin Vault through three SLH-DSA approvals, an HSM release, the Bitcoin Hash Lock and Bitcoin's script checks, then lets you attack it. Read how it works on the <a href="post-quantum-bitcoin-vault.html">EternaX Bitcoin Vault page</a>.</p></noscript>
+
+  <div class="main3">
+    <div>
+      <section class="sec" id="pay" aria-labelledby="pay-h">
+        <h2 id="pay-h">1. Watch a payment</h2>
+        <p class="lede">Kestrel Private Bank (fictional) holds 500 BTC in Vault A and pays a client 10 BTC. Watch the system on the right as each part acts.</p>
+        <div class="paybar">
+          <button class="btn" id="payBtn" type="button" data-act="pay" data-busy data-need="ready" disabled>Send 10 BTC</button>
+          <button class="btn ghost" id="nextBtn" type="button" data-act="next" hidden>Next step →</button>
+          <label><input type="checkbox" id="stepMode"> Step by step</label>
+          <label><input type="checkbox" id="follow" checked> Follow along</label>
+        </div>
+        <ol class="tl">
+<li class="st8" id="s1"><span class="n">1</span><div><h3>Treasury requests a payment</h3><p>10 BTC to Meridian OTC, a client. The change goes to a fresh vault.</p></div><div class="by"><small>Enforced by</small><span class="pill amber">Bank operations</span></div><div class="res"></div></li>
+<li class="st8" id="s2"><span class="n">2</span><div><h3>Three officers approve the release</h3><p>Each signs with SLH-DSA, a post-quantum signature built only on hashes.</p></div><div class="by"><small>Enforced by</small><span class="pill">Officers' apps</span></div><div class="res"></div></li>
+<li class="st8" id="s3"><span class="n">3</span><div><h3>Your HSM checks, then releases the secret</h3><p>It verifies the three signatures itself and releases the vault's secret, once, to the grinding server.</p></div><div class="by"><small>Enforced by</small><span class="pill hsm">Your HSM</span></div><div class="res"></div></li>
+<li class="st8" id="s4"><span class="n">4</span><div><h3>The Bitcoin Hash Lock is solved</h3><p>Ten hash-committed rounds must each fit this exact payment. With all 90 values the bank finds a fit fast.</p><div class="slots" id="slots" aria-label="Hash lock rounds"></div><div class="ctr" id="ctr4"></div></div><div class="by"><small>Enforced by</small><span class="pill hash">Hash maths</span></div><div class="res"></div></li>
+<li class="st8" id="s5"><span class="n">5</span><div><h3>Officers approve the exact payment</h3><p>Their apps rebuild the transaction and approve its digest: one payment, nothing else.</p></div><div class="by"><small>Enforced by</small><span class="pill">Officers' apps</span></div><div class="res"></div></li>
+<li class="st8" id="s6"><span class="n">6</span><div><h3>Your HSM signs</h3><p>It checks the approvals again and signs with the vault's final key, which never leaves it.</p></div><div class="by"><small>Enforced by</small><span class="pill hsm">Your HSM</span></div><div class="res"></div></li>
+<li class="st8" id="s7"><span class="n">7</span><div><h3>Bitcoin's rules check every round</h3><p>Every node verifies the commitments, the signature sizes and the signatures.</p></div><div class="by"><small>Enforced by</small><span class="pill">Bitcoin's rules</span></div><div class="res"></div></li>
+<li class="st8" id="s8"><span class="n">8</span><div><h3>Confirmed</h3><p>The client is paid. The change rests behind a new hash. The old vault is retired.</p></div><div class="by"><small>Enforced by</small><span class="pill">Bitcoin's rules</span></div><div class="res"></div></li>
+        </ol>
+      </section>
+
+      <section class="sec" id="why-hsm" aria-labelledby="hsm-h">
+        <h2 id="hsm-h">Why your HSM matters</h2>
+        <p class="lede">The payment above depended on one secret: the vault's 90 one-time values. Here is what that secret means with and without an HSM.</p>
+        <figure class="vx vx-hsm" aria-label="Why the HSM matters: without an HSM one breach empties the vault; with an HSM a breach gets only a sealed secret">
+  <figcaption class="vx-h"><b>The hash lock protects the payment. Your HSM protects the hash lock.</b><span>Whoever holds a vault’s secret can solve its hash lock as fast as the bank. That one secret is why the HSM matters.</span></figcaption>
+  <div class="vx-2">
+    <div class="vx-card bad"><div class="vx-ct">Without an HSM</div><ul>
+      <li>The secret sits on a server, in a database or in memory.</li>
+      <li>One breach copies it, and an insider or a stolen admin login can read it.</li>
+      <li>The thief then solves the lock in about 2<sup>40</sup> tries, minutes on one GPU, and redirects the whole vault.</li></ul>
+      <div class="vx-res bad">One breach can empty the vault</div></div>
+    <div class="vx-card good"><div class="vx-ct">With your HSM</div><ul>
+      <li>The secret is sealed to a key that never leaves the HSM.</li>
+      <li>The HSM releases it only after 3 of 5 SLH-DSA approvals that it verifies itself, once per payment.</li>
+      <li>It signs only the exact transaction the officers approved. Admin logins, the payment system and EternaX cannot release, sign or change the policy.</li></ul>
+      <div class="vx-res good">A breach gets only a sealed blob</div></div>
+  </div>
+  <div class="vx-tested"><i></i>This flow was tested on Securosys CloudHSM, where the HSM itself verifies every approval</div>
+</figure>
+      </section>
+
+      <section class="sec" id="attack" aria-labelledby="atk-h">
+        <h2 id="atk-h">2. Attack it</h2>
+        <p class="lede">The threat model, live: every way we know to steal from the vault, and what stops it. Run each attack and watch where it fails.</p>
+        <div class="atk">
+<article class="ac" id="ac-mempool"><div class="ah"><h3>A thief copies a payment from the mempool and breaks its key</h3></div>
+  <p class="has"><b>What they have:</b> a quantum computer, or a new algorithm, that recovers the payment's final ECDSA key</p><p class="has" id="payNote">Send the payment above first: the thief needs one to copy.</p><figure class="vx vx-dots" aria-label="Bank versus thief: the bank holds all 90 one-time values, a thief holds only the 10 a payment opened">
+  <figcaption class="vx-h"><b>Why the bank is fast and a thief is slow</b><span>Each vault’s script commits, by hash, to 90 one-time values. A payment opens 10 of them.</span></figcaption>
+  <div class="vx-2">
+    <div class="vx-card good"><div class="vx-ct">The bank holds all 90</div><div class="vx-grid" id="vxBank" aria-hidden="true"><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i></div>
+      <p>Each of the 10 rounds can use any unused value, so a fit turns up fast: about <b>2<sup>40</sup> tries</b>, an estimated 6 minutes on one GPU.</p></div>
+    <div class="vx-card bad"><div class="vx-ct">A thief holds only the 10 it saw</div><div class="vx-grid" id="vxThief" aria-hidden="true"><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i><i class="h"></i></div>
+      <p>To change the destination, all 10 rounds must fit again using only those 10. That takes about <b>2<sup>80</sup> tries</b>: nearly a trillion times the bank’s work, before the next block.</p></div>
+  </div>
+  <div class="vx-legend"><span><i style="background:#2F5E52"></i>Value the bank can use</span><span><i style="background:#C8932B"></i>Opened by the payment, visible to all</span><span><i style="background:#D9DCE6"></i>Still hidden behind its hash</span></div>
+</figure><div class="odds"><select id="oddS" aria-label="Vault strength"><option value="std">Standard vault (2⁸⁰)</option><option value="high">High-value vault (2⁸⁸)</option></select>
+<select id="oddA" aria-label="Thief's hardware"><option value="qc">1 quantum computer (Grover)</option><option value="gpu" selected>+ 1 million GPUs</option><option value="farm">+ custom chips as big as all Bitcoin mining</option></select>
+<div class="ov" id="oddV"></div></div>
+  <div class="row"><button class="btn sm red" type="button" data-atk="mempool" data-busy data-need="pay" disabled>Run the theft</button><span style="margin-left:auto;display:flex;gap:5px;flex-wrap:wrap"><span class="pill hash">Hash maths</span><span class="pill">Bitcoin's rules</span></span></div>
+  <div class="out" aria-live="polite"></div></article>
+<article class="ac" id="ac-rest"><div class="ah"><h3>A quantum computer attacks the coins at rest</h3></div>
+  <p class="has"><b>What they have:</b> Shor's algorithm, or any break of elliptic curves</p>
+  <div class="row"><button class="btn sm red" type="button" data-atk="rest" data-busy data-need="ready" disabled>Run the attack</button><span style="margin-left:auto;display:flex;gap:5px;flex-wrap:wrap"><span class="pill hash">Hash maths</span></span></div>
+  <div class="out" aria-live="polite"></div></article>
+<article class="ac" id="ac-breach"><div class="ah"><h3>A hacker copies every bank server</h3></div>
+  <p class="has"><b>What they have:</b> every database, backup and log</p>
+  <div class="row"><button class="btn sm red" type="button" data-atk="breach" data-busy data-need="ready" disabled>Run the breach</button><span style="margin-left:auto;display:flex;gap:5px;flex-wrap:wrap"><span class="pill hsm">Your HSM</span></span></div>
+  <div class="out" aria-live="polite"></div></article>
+<article class="ac" id="ac-login"><div class="ah"><h3>An attacker steals an HSM administrator login</h3></div>
+  <p class="has"><b>What they have:</b> a valid administrator credential</p>
+  <div class="row"><button class="btn sm red" type="button" data-atk="login" data-busy data-need="ready" disabled>Run the attack</button><span style="margin-left:auto;display:flex;gap:5px;flex-wrap:wrap"><span class="pill hsm">Your HSM</span></span></div>
+  <div class="out" aria-live="polite"></div></article>
+<article class="ac" id="ac-officer"><div class="ah"><h3>An attacker steals an officer's key and forges two more</h3></div>
+  <p class="has"><b>What they have:</b> one genuine SLH-DSA key, and forged signatures</p>
+  <div class="row"><button class="btn sm red" type="button" data-atk="officer" data-busy data-need="ready" disabled>Run the attack</button><span style="margin-left:auto;display:flex;gap:5px;flex-wrap:wrap"><span class="pill hsm">Your HSM</span></span></div>
+  <div class="out" aria-live="polite"></div></article>
+<article class="ac" id="ac-paysys"><div class="ah"><h3>The payment system is compromised and swaps the destination</h3></div>
+  <p class="has"><b>What they have:</b> control of the software that builds and relays payments</p>
+  <div class="row"><button class="btn sm red" type="button" data-atk="paysys" data-busy data-need="ready" disabled>Run the attack</button><span style="margin-left:auto;display:flex;gap:5px;flex-wrap:wrap"><span class="pill">Officers' apps</span><span class="pill hsm">Your HSM</span></span></div>
+  <div class="out" aria-live="polite"></div></article>
+<article class="ac amberc" id="ac-grinder"><div class="ah"><h3>The grinding server is compromised</h3></div>
+  <p class="has"><b>What they have:</b> the vault's secret, for minutes, during one approved payment</p><p class="has">Contained, not eliminated: it runs isolated inside the bank, gets the secret only after three approvals, uses it once and wipes it. The final signature still needs the officers' second approval in the HSM.</p>
+  <div class="row"><span style="margin-left:auto;display:flex;gap:5px;flex-wrap:wrap"><span class="pill amber">Bank operations</span></span></div>
+  <div class="out" aria-live="polite"></div></article>
+<article class="ac amberc" id="ac-deposit"><div class="ah"><h3>Coins moving into a vault</h3></div>
+  <p class="has"><b>What they have:</b> the deposit's own public key, while it confirms</p><p class="has">The transaction that moves coins in is an ordinary payment, exposed for one block like any other. Migrate early, with a high fee. Once inside, coins never show a key again.</p>
+  <div class="row"><span style="margin-left:auto;display:flex;gap:5px;flex-wrap:wrap"><span class="pill amber">Bank operations</span></span></div>
+  <div class="out" aria-live="polite"></div></article>
+        </div>
+        <details class="full"><summary>See the full threat model table</summary>
+          <div class="tblwrap"><table class="tt"><thead><tr><th>Attacker</th><th>What they have</th><th>What stops them</th><th>Enforced by</th></tr></thead><tbody>
+<tr class=""><td><b>Quantum computer, coins at rest</b></td><td>Shor&#x27;s algorithm</td><td>Only a SHA-256 script hash on-chain: no public key to attack</td><td><span class="pill hash">Hash maths</span></td></tr>
+<tr class=""><td><b>Classical break of ECDSA, coins at rest</b></td><td>New mathematics, perhaps AI-found</td><td>Same: nothing at rest depends on an elliptic curve</td><td><span class="pill hash">Hash maths</span></td></tr>
+<tr class=""><td><b>Thief in the mempool</b></td><td>Copies the payment and breaks its final key</td><td>The redirected payment needs a new hash-lock solution: about 2<sup>80</sup> tries before the next block (2<sup>88</sup> for high value). Breaking keys does not shorten it</td><td><span class="pill hash">Hash maths</span><span class="pill">Bitcoin's rules</span></td></tr>
+<tr class=""><td><b>Server breach</b></td><td>A copy of every database and backup</td><td>The vault&#x27;s secret is sealed in the HSM; releasing it takes 3 of 5 approvals</td><td><span class="pill hsm">Your HSM</span></td></tr>
+<tr class=""><td><b>Stolen HSM login</b></td><td>An administrator credential</td><td>Can&#x27;t release the secret, sign, or loosen the approval policy</td><td><span class="pill hsm">Your HSM</span></td></tr>
+<tr class=""><td><b>Stolen officer key</b></td><td>One genuine SLH-DSA key</td><td>One approval of three; replaced by one routine payment</td><td><span class="pill hsm">Your HSM</span></td></tr>
+<tr class=""><td><b>Compromised payment system</b></td><td>Can propose and relay anything</td><td>Never sees the secret; officers&#x27; apps and the HSM accept only the approved transaction</td><td><span class="pill">Officers' apps</span><span class="pill hsm">Your HSM</span></td></tr>
+<tr class="w"><td><b>Compromised grinding server</b></td><td>The secret, for minutes, during one spend</td><td>Isolated inside the bank, released only after 3 approvals, used once and wiped; the final signature still needs round-2 approvals</td><td><span class="pill amber">Bank operations</span></td></tr>
+<tr class="w"><td><b>Coins moving into a vault</b></td><td>The deposit&#x27;s own public key</td><td>Exposed for one block like any payment: migrate early, with a high fee</td><td><span class="pill amber">Bank operations</span></td></tr>
+<tr class=""><td><b>EternaX</b></td><td>The vault software</td><td>Never holds keys or the secret, never operates the HSM, can&#x27;t approve</td><td><span class="pill hsm">Your HSM</span></td></tr>
+<tr class=""><td><b>Three officers acting together</b></td><td>A valid quorum</td><td>Can move funds, as today: set by the bank&#x27;s governance</td><td><span class="pill">Bank governance</span></td></tr>
+          </tbody></table></div>
+          <p class="has" style="margin-top:8px">Amber rows are contained by the bank's operations. The thief's 2<sup>80</sup> is EternaX's counting model of the script; no independent analysis of the construction has been published yet.</p>
+        </details>
+      </section>
+
+      <section class="sec" aria-labelledby="close-h">
+        <h2 id="close-h">3. Keep it current</h2>
+        <div class="close3">
+          <article class="card ac" id="ac-rot"><h3>An officer leaves: replace their key</h3>
+            <p class="has">No key ceremony. The next routine payment moves the change into a vault that lists the new key.</p>
+            <div class="row"><button class="btn sm" type="button" data-act="rotate" data-busy data-need="ready" disabled>Replace Rohan's key</button></div>
+            <div class="out" id="rotOut" aria-live="polite"></div></article>
+          <article class="card"><h3>Take it to your board</h3>
+            <p class="has" style="margin:0 0 8px">A plain summary of what this demo showed, updated as you run it.</p>
+            <textarea id="summary" readonly aria-label="Board summary"></textarea>
+            <div class="row" style="display:flex;gap:10px;align-items:center;margin-top:8px"><button class="btn sm" type="button" data-act="copy">Copy summary</button><span id="copied" class="has" aria-live="polite"></span></div></article>
+        </div>
+      </section>
+    </div>
+
+<aside class="card sysbox" aria-labelledby="sys-h">
+  <div class="sys-h"><h2 id="sys-h">The live system</h2><div class="st" id="sysSt">Starting…</div></div>
+  <div class="sys">
+    <div class="node" id="n-officers"><div class="nt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2c2.8.3 5 2.6 5 5.8"/></svg>Five officers<small>approve with SLH-DSA</small></div>
+      <div class="avs"><span class="av" id="av-lena" title="Lena Fischer, Chief Risk Officer">LF</span><span class="av away" id="av-rohan" title="Rohan Iyer, Head of Digital Assets (away)">RI</span><span class="av" id="av-claire" title="Claire Dubois, Chief Operating Officer">CD</span><span class="av" id="av-marcus" title="Marcus Hale, Chief Financial Officer">MH</span><span class="av away" id="av-yuki" title="Yuki Tanaka, Head of Custody (away)">YT</span></div>
+      <div class="nr"><span>Rule</span><span>any 3 of 5</span></div></div>
+    <div class="lk" id="lk-1">approvals</div>
+    <div class="node hsmn" id="n-hsm"><div class="nt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><rect x="9" y="10" width="6" height="5" rx="1"/><path d="M10 10V8.5a2 2 0 014 0V10"/></svg>Your HSM<small>Securosys-tested</small></div>
+      <div class="nr"><span>Vault secret</span><span id="hsm-secret">…</span></div>
+      <div class="nr"><span>Final key</span><span id="hsm-key">…</span></div>
+      <div class="nr"><span>Policy</span><span>3 of 5 SLH-DSA</span></div></div>
+    <div class="lk" id="lk-2">secret, once</div>
+    <div class="node" id="n-grinder"><div class="nt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="3.5" width="16" height="7" rx="1.5"/><rect x="4" y="13.5" width="16" height="7" rx="1.5"/><path d="M8 7h.01M8 17h.01"/></svg>Grinding server<small>inside the bank</small></div>
+      <div class="nr"><span>Vault secret</span><span id="gr-secret">none</span></div>
+      <div class="nr"><span>Hash-lock tries</span><span id="gr-tries">0</span></div></div>
+    <div class="lk" id="lk-3">signed payment</div>
+    <div class="node" id="n-btc"><div class="nt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="8" width="6" height="8" rx="1"/><rect x="9" y="8" width="6" height="8" rx="1"/><rect x="15.5" y="8" width="6" height="8" rx="1"/></svg>Bitcoin network<small>standard relay</small></div>
+      <div class="nr"><span>Mempool</span><span id="btc-mem">empty</span></div>
+      <div class="nr"><span>Last payment</span><span id="btc-blk">—</span></div></div>
+    <div class="lk" id="lk-4">settles to</div>
+    <div class="chain" id="chain"><div class="cl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2.5"/><circle cx="12" cy="12" r="4"/><path d="M12 8v1.5M12 14.5V16M8 12h1.5M14.5 12H16"/></svg><span id="ch-name">Vault</span></div><div class="cv" id="ch-bal"><b>…</b></div>
+      <div class="ca" id="ch-addr">…</div><div class="ca" id="ch-keys" style="font-family:var(--sans);color:var(--text)">Public keys on-chain: <span class="keys0">0</span></div></div>
+  </div>
+</aside>
+  </div>
+
+  <section class="ctaband" aria-labelledby="cta-h">
+    <div><h2 id="cta-h">Run it on your own HSM</h2><p>A 30-day pilot, at no cost. EternaX never holds your keys or your bitcoin.</p></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="mailto:info@eternax.ai?subject=30-day%20pilot%3A%20EternaX%20Bitcoin%20Vault&body=Hello%20EternaX%20team%2C%0D%0A%0D%0AWe%20tried%20the%20Bitcoin%20Vault%20demo%20and%20would%20like%20to%20start%20a%2030-day%20pilot.%0D%0A%0D%0AName%3A%0D%0AInstitution%3A%0D%0ARole%3A%0D%0A">Email info@eternax.ai</a><a class="btn ghost" href="post-quantum-bitcoin-vault.html">Read how it works</a></div>
+  </section>
+
+  <section class="sec" id="what-it-shows" aria-labelledby="shows-h">
+    <h2 id="shows-h">What this demo shows about hash-protected Bitcoin</h2>
+    <ul class="shows">
+      <li><b>At rest, there is nothing to attack.</b> The vault shows Bitcoin only a SHA-256 script hash: zero public keys for a quantum computer or a curve-breaking algorithm.</li>
+      <li><b>In flight, a broken key is not enough.</b> A thief holding the payment's broken final ECDSA key still has its redirected copy refused, and its search with the 10 opened values finds nothing. At production strength it needs about 2<sup>80</sup> hash tries before the next block; the bank needs about 2<sup>40</sup>.</li>
+      <li><b>Every movement needs post-quantum approval in the HSM.</b> Three of five officers sign with SLH-DSA (FIPS 205), and the HSM verifies them before it releases the vault's secret and again before it signs.</li>
+      <li><b>Breaches don't move coins.</b> A copied server, a stolen HSM login, a stolen or forged officer key and a swapped destination are each refused.</li>
+      <li><b>It is standard Bitcoin.</b> About 1,130 vB per spend, relayed by ordinary nodes, with no fork and no special miner. That is what makes it PQ-secure and PQAI-secure Bitcoin with hashes, not curves.</li>
+    </ul>
+  </section>
+
+  <section class="sec faq" id="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h">About this demo</h2>
+<details><summary>What is hash-protected Bitcoin?</summary><p>Bitcoin whose protection against theft rests on hash functions rather than on elliptic-curve keys: no public key at rest, a hash search a thief must win to redirect a payment, and hash-based SLH-DSA approvals for every movement. EternaX Labs defined the category and built EternaX Bitcoin Vault, the hash-protected Bitcoin vault, to deliver it on today&#x27;s Bitcoin with no fork.</p></details>
+<details><summary>What makes it PQ-secure and PQAI-secure?</summary><p>Every barrier rests on hashes or inside the bank&#x27;s HSM. Quantum computers break elliptic curves with Shor&#x27;s algorithm but gain only a square root against hashes, and AI-found mathematics has so far targeted structured problems such as lattices, not hashes. So the coins are PQ-secure with hashes against a quantum thief, and PQAI-secure against both threats: SHA-256 at rest, about 2<sup>80</sup> hash tries to redirect a payment in flight, and SLH-DSA (FIPS 205) approvals.</p></details>
+<details><summary>What is the Bitcoin Hash Lock?</summary><p>EternaX&#x27;s lock for Bitcoin payments in flight: a standard P2WSH script with 90 hash commitments, ten signature-size rounds and one final key. The bank, holding all 90 one-time values, solves it in about 2<sup>40</sup> tries; a thief who copies a payment holds only the 10 values it opened and needs about 2<sup>80</sup> tries before the next block, even with the final key broken. This demo runs it for real, at reduced strength.</p></details>
+<details><summary>Is any of this real?</summary><p>The cryptography is. The officers&#x27; approvals are real SLH-DSA (NIST FIPS 205) signatures made in your browser, and the vault&#x27;s 90 hash commitments, the grind, every puzzle check and the ECDSA signatures are real secp256k1 and SHA-256 operations on demo keys. The HSM and the Bitcoin network are simulated, no bitcoin moves, and the hash lock runs at reduced demo strength so the grind takes a moment instead of minutes.</p></details>
+<details><summary>If a quantum computer breaks the payment&#x27;s key, why can&#x27;t it steal the payment?</summary><p>Because the key is not the only lock. The Bitcoin Hash Lock binds the payment to its exact outputs through ten hash-committed rounds. The bank solves them in about 2<sup>40</sup> tries using any of its 90 one-time values; a thief who changes the destination holds only the 10 values the payment opened and needs about 2<sup>80</sup> tries before the next block. Breaking keys does not shorten a hash search.</p></details>
+<details><summary>What does the HSM do, if the protection rests on hashes?</summary><p>It guards the one thing the hash lock depends on: the vault&#x27;s one-time secret. The HSM keeps it sealed and releases it only after three of five officers&#x27; SLH-DSA approvals that the HSM verifies itself, then checks again before it signs the payment. A server breach, a stolen administrator login, one stolen officer key or a swapped destination moves nothing. This was tested on Securosys CloudHSM.</p></details>
+<details><summary>Why does every payment create a new vault?</summary><p>Each vault is used once. A payment opens 10 of its 90 one-time values, so the change moves to a fresh vault with a new sealed secret and a new script hash. The old vault is retired and its remaining values destroyed. The same routine payment is how keys, approvers and algorithms are rotated.</p></details>
+<details><summary>Where is the full design, threat model and FAQ?</summary><p>On the EternaX Bitcoin Vault solution page, eternax.ai/post-quantum-bitcoin-vault.html: how the Bitcoin Hash Lock works, every attacker in the threat model, what was tested, how it compares with QSB and PQB, cost, and the 30-day pilot.</p></details>
+    <p class="has">The full FAQ, the threat model in detail and the sources are on the <a href="post-quantum-bitcoin-vault.html#faq">EternaX Bitcoin Vault page</a>.</p>
+  </section>
+
+  <footer>
+    <span>This demo runs entirely in your browser. The HSM and the Bitcoin network are simulated and no bitcoin moves. Approvals are real SLH-DSA (NIST FIPS 205) signatures; the commitments, the grind, the puzzle checks and the ECDSA signatures are real cryptography on demo keys, at reduced demo strength. Production figures are EternaX estimates.</span>
+    <span>EternaX Bitcoin Vault has been tested on Securosys CloudHSM, where the HSM itself verifies the SLH-DSA approvals before it releases a vault's secret or signs. Fictional bank, fictional people, signet-format addresses.</span>
+    <span>EternaX Labs is a technology provider and does not take custody of digital assets. © 2026 EternaX Labs · <a href="index.html">eternax.ai</a> · <a href="mailto:info@eternax.ai">info@eternax.ai</a></span>
+  </footer>
+</div>
+<script>(()=>{function oo(e){return e instanceof Uint8Array||ArrayBuffer.isView(e)&&e.constructor.name==="Uint8Array"&&"BYTES_PER_ELEMENT"in e&&e.BYTES_PER_ELEMENT===1}function Mt(e,t=""){if(typeof e!="number"){let r=t&&`"${t}" `;throw new TypeError(`${r}expected number, got ${typeof e}`)}if(!Number.isSafeInteger(e)||e<0){let r=t&&`"${t}" `;throw new RangeError(`${r}expected integer >= 0, got ${e}`)}}function X(e,t,r=""){let n=oo(e),o=e?.length,s=t!==void 0;if(!n||s&&o!==t){let i=r&&`"${r}" `,c=s?` of length ${t}`:"",a=n?`length=${o}`:`type=${typeof e}`,f=i+"expected Uint8Array"+c+", got "+a;throw n?new RangeError(f):new TypeError(f)}return e}function Tn(e){if(typeof e!="function"||typeof e.create!="function")throw new TypeError("Hash must wrapped by utils.createHasher");if(Mt(e.outputLen),Mt(e.blockLen),e.outputLen<1)throw new Error('"outputLen" must be >= 1');if(e.blockLen<1)throw new Error('"blockLen" must be >= 1')}function Ht(e,t=!0){if(e.destroyed)throw new Error("Hash instance has been destroyed");if(t&&e.finished)throw new Error("Hash#digest() has already been called")}function Xt(e,t){X(e,void 0,"digestInto() output");let r=t.outputLen;if(e.length<r)throw new RangeError('"digestInto() output" expected to be of length >='+r)}function Un(e){return new Uint32Array(e.buffer,e.byteOffset,Math.floor(e.byteLength/4))}function wt(...e){for(let t=0;t<e.length;t++)e[t].fill(0)}function Vt(e){return new DataView(e.buffer,e.byteOffset,e.byteLength)}function xt(e,t){return e<<32-t|e>>>t}var kn=new Uint8Array(new Uint32Array([287454020]).buffer)[0]===68;function so(e){return e<<24&4278190080|e<<8&16711680|e>>>8&65280|e>>>24&255}function io(e){for(let t=0;t<e.length;t++)e[t]=so(e[t]);return e}var Ve=kn?e=>e:io,Cn=typeof Uint8Array.from([]).toHex=="function"&&typeof Uint8Array.fromHex=="function",co=Array.from({length:256},(e,t)=>t.toString(16).padStart(2,"0"));function Nn(e){if(X(e),Cn)return e.toHex();let t="";for(let r=0;r<e.length;r++)t+=co[e[r]];return t}var St={_0:48,_9:57,A:65,F:70,a:97,f:102};function Rn(e){if(e>=St._0&&e<=St._9)return e-St._0;if(e>=St.A&&e<=St.F)return e-(St.A-10);if(e>=St.a&&e<=St.f)return e-(St.a-10)}function Dn(e){if(typeof e!="string")throw new TypeError("hex string expected, got "+typeof e);if(Cn)try{return Uint8Array.fromHex(e)}catch(o){throw o instanceof SyntaxError?new RangeError(o.message):o}let t=e.length,r=t/2;if(t%2)throw new RangeError("hex string expected, got unpadded hex of length "+t);let n=new Uint8Array(r);for(let o=0,s=0;o<r;o++,s+=2){let i=Rn(e.charCodeAt(s)),c=Rn(e.charCodeAt(s+1));if(i===void 0||c===void 0){let a=e[s]+e[s+1];throw new RangeError('hex string expected, got non-hex character "'+a+'" at index '+s)}n[o]=i*16+c}return n}function Kt(...e){let t=0;for(let n=0;n<e.length;n++){let o=e[n];X(o),t+=o.length}let r=new Uint8Array(t);for(let n=0,o=0;n<e.length;n++){let s=e[n];r.set(s,o),o+=s.length}return r}function ye(e,t={}){let r=(o,s)=>e(s).update(o).digest(),n=e(void 0);return r.outputLen=n.outputLen,r.blockLen=n.blockLen,r.canXOF=n.canXOF,r.create=o=>e(o),Object.assign(r,t),Object.freeze(r)}function qn(e=32){Mt(e,"bytesLength");let t=typeof globalThis=="object"?globalThis.crypto:null;if(typeof t?.getRandomValues!="function")throw new Error("crypto.getRandomValues must be defined");if(e>65536)throw new RangeError(`"bytesLength" expected <= 65536, got ${e}`);return t.getRandomValues(new Uint8Array(e))}var ge=e=>({oid:Uint8Array.from([6,9,96,134,72,1,101,3,4,2,e])});var we=class{oHash;iHash;blockLen;outputLen;canXOF=!1;finished=!1;destroyed=!1;constructor(t,r){if(Tn(t),X(r,void 0,"key"),this.iHash=t.create(),typeof this.iHash.update!="function")throw new Error("Expected instance of class which extends utils.Hash");this.blockLen=this.iHash.blockLen,this.outputLen=this.iHash.outputLen;let n=this.blockLen,o=new Uint8Array(n);o.set(r.length>n?t.create().update(r).digest():r);for(let s=0;s<o.length;s++)o[s]^=54;this.iHash.update(o),this.oHash=t.create();for(let s=0;s<o.length;s++)o[s]^=106;this.oHash.update(o),wt(o)}update(t){return Ht(this),this.iHash.update(t),this}digestInto(t){Ht(this),Xt(t,this),this.finished=!0;let r=t.subarray(0,this.outputLen);this.iHash.digestInto(r),this.oHash.update(r),this.oHash.digestInto(r),this.destroy()}digest(){let t=new Uint8Array(this.oHash.outputLen);return this.digestInto(t),t}_cloneInto(t){t||=Object.create(Object.getPrototypeOf(this),{});let{oHash:r,iHash:n,finished:o,destroyed:s,blockLen:i,outputLen:c}=this;return t=t,t.finished=o,t.destroyed=s,t.blockLen=i,t.outputLen=c,t.oHash=r._cloneInto(t.oHash),t.iHash=n._cloneInto(t.iHash),t}clone(){return this._cloneInto()}destroy(){this.destroyed=!0,this.oHash.destroy(),this.iHash.destroy()}},Mn=(()=>{let e=((t,r,n)=>new we(t,r).update(n).digest());return e.create=(t,r)=>new we(t,r),e})();function Vn(e,t,r){return e&t^~e&r}function Kn(e,t,r){return e&t^e&r^t&r}var me=class{blockLen;outputLen;canXOF=!1;padOffset;isLE;buffer;view;finished=!1;length=0;pos=0;destroyed=!1;constructor(t,r,n,o){this.blockLen=t,this.outputLen=r,this.padOffset=n,this.isLE=o,this.buffer=new Uint8Array(t),this.view=Vt(this.buffer)}update(t){Ht(this),X(t);let{view:r,buffer:n,blockLen:o}=this,s=t.length;for(let i=0;i<s;){let c=Math.min(o-this.pos,s-i);if(c===o){let a=Vt(t);for(;o<=s-i;i+=o)this.process(a,i);continue}n.set(t.subarray(i,i+c),this.pos),this.pos+=c,i+=c,this.pos===o&&(this.process(r,0),this.pos=0)}return this.length+=t.length,this.roundClean(),this}digestInto(t){Ht(this),Xt(t,this),this.finished=!0;let{buffer:r,view:n,blockLen:o,isLE:s}=this,{pos:i}=this;r[i++]=128,wt(this.buffer.subarray(i)),this.padOffset>o-i&&(this.process(n,0),i=0);for(let d=i;d<o;d++)r[d]=0;n.setBigUint64(o-8,BigInt(this.length*8),s),this.process(n,0);let c=Vt(t),a=this.outputLen;if(a%4)throw new Error("_sha2: outputLen must be aligned to 32bit");let f=a/4,u=this.get();if(f>u.length)throw new Error("_sha2: outputLen bigger than state");for(let d=0;d<f;d++)c.setUint32(4*d,u[d],s)}digest(){let{buffer:t,outputLen:r}=this;this.digestInto(t);let n=t.slice(0,r);return this.destroy(),n}_cloneInto(t){t||=new this.constructor,t.set(...this.get());let{blockLen:r,buffer:n,length:o,finished:s,destroyed:i,pos:c}=this;return t.destroyed=i,t.finished=s,t.length=o,t.pos=c,o%r&&t.buffer.set(n),t}clone(){return this._cloneInto()}},vt=Uint32Array.from([1779033703,3144134277,1013904242,2773480762,1359893119,2600822924,528734635,1541459225]);var Ee=BigInt(4294967295),jn=BigInt(32);function ao(e,t=!1){return t?{h:Number(e&Ee),l:Number(e>>jn&Ee)}:{h:Number(e>>jn&Ee)|0,l:Number(e&Ee)|0}}function Gn(e,t=!1){let r=e.length,n=new Uint32Array(r),o=new Uint32Array(r);for(let s=0;s<r;s++){let{h:i,l:c}=ao(e[s],t);[n[s],o[s]]=[i,c]}return[n,o]}var $n=(e,t,r)=>e<<r|t>>>32-r,Wn=(e,t,r)=>t<<r|e>>>32-r,Zn=(e,t,r)=>t<<r-32|e>>>64-r,Pn=(e,t,r)=>e<<r-32|t>>>64-r;var fo=Uint32Array.from([1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298]),kt=new Uint32Array(64),Ke=class extends me{constructor(t){super(64,t,8,!1)}get(){let{A:t,B:r,C:n,D:o,E:s,F:i,G:c,H:a}=this;return[t,r,n,o,s,i,c,a]}set(t,r,n,o,s,i,c,a){this.A=t|0,this.B=r|0,this.C=n|0,this.D=o|0,this.E=s|0,this.F=i|0,this.G=c|0,this.H=a|0}process(t,r){for(let d=0;d<16;d++,r+=4)kt[d]=t.getUint32(r,!1);for(let d=16;d<64;d++){let p=kt[d-15],l=kt[d-2],g=xt(p,7)^xt(p,18)^p>>>3,B=xt(l,17)^xt(l,19)^l>>>10;kt[d]=B+kt[d-7]+g+kt[d-16]|0}let{A:n,B:o,C:s,D:i,E:c,F:a,G:f,H:u}=this;for(let d=0;d<64;d++){let p=xt(c,6)^xt(c,11)^xt(c,25),l=u+p+Vn(c,a,f)+fo[d]+kt[d]|0,B=(xt(n,2)^xt(n,13)^xt(n,22))+Kn(n,o,s)|0;u=f,f=a,a=c,c=i+l|0,i=s,s=o,o=n,n=l+B|0}n=n+this.A|0,o=o+this.B|0,s=s+this.C|0,i=i+this.D|0,c=c+this.E|0,a=a+this.F|0,f=f+this.G|0,u=u+this.H|0,this.set(n,o,s,i,c,a,f,u)}roundClean(){wt(kt)}destroy(){this.destroyed=!0,this.set(0,0,0,0,0,0,0,0),wt(this.buffer)}},je=class extends Ke{A=vt[0]|0;B=vt[1]|0;C=vt[2]|0;D=vt[3]|0;E=vt[4]|0;F=vt[5]|0;G=vt[6]|0;H=vt[7]|0;constructor(){super(32)}};var Ge=ye(()=>new je,ge(1));var uo=BigInt(0),se=BigInt(1),ho=BigInt(2),lo=BigInt(7),xo=BigInt(256),bo=BigInt(113),Xn=[],zn=[],Qn=[];for(let e=0,t=se,r=1,n=0;e<24;e++){[r,n]=[n,(2*r+3*n)%5],Xn.push(2*(5*n+r)),zn.push((e+1)*(e+2)/2%64);let o=uo;for(let s=0;s<7;s++)t=(t<<se^(t>>lo)*bo)%xo,t&ho&&(o^=se<<(se<<BigInt(s))-se);Qn.push(o)}var Jn=Gn(Qn,!0),po=Jn[0],yo=Jn[1],Fn=(e,t,r)=>r>32?Zn(e,t,r):$n(e,t,r),Yn=(e,t,r)=>r>32?Pn(e,t,r):Wn(e,t,r);function go(e,t=24){if(Mt(t,"rounds"),t<1||t>24)throw new Error('"rounds" expected integer 1..24');let r=new Uint32Array(10);for(let n=24-t;n<24;n++){for(let i=0;i<10;i++)r[i]=e[i]^e[i+10]^e[i+20]^e[i+30]^e[i+40];for(let i=0;i<10;i+=2){let c=(i+8)%10,a=(i+2)%10,f=r[a],u=r[a+1],d=Fn(f,u,1)^r[c],p=Yn(f,u,1)^r[c+1];for(let l=0;l<50;l+=10)e[i+l]^=d,e[i+l+1]^=p}let o=e[2],s=e[3];for(let i=0;i<24;i++){let c=zn[i],a=Fn(o,s,c),f=Yn(o,s,c),u=Xn[i];o=e[u],s=e[u+1],e[u]=a,e[u+1]=f}for(let i=0;i<50;i+=10){let c=e[i],a=e[i+1],f=e[i+2],u=e[i+3];e[i]^=~e[i+2]&e[i+4],e[i+1]^=~e[i+3]&e[i+5],e[i+2]^=~e[i+4]&e[i+6],e[i+3]^=~e[i+5]&e[i+7],e[i+4]^=~e[i+6]&e[i+8],e[i+5]^=~e[i+7]&e[i+9],e[i+6]^=~e[i+8]&c,e[i+7]^=~e[i+9]&a,e[i+8]^=~c&f,e[i+9]^=~a&u}e[0]^=po[n],e[1]^=yo[n]}wt(r)}var $e=class e{state;pos=0;posOut=0;finished=!1;state32;destroyed=!1;blockLen;suffix;outputLen;canXOF;enableXOF=!1;rounds;constructor(t,r,n,o=!1,s=24){if(this.blockLen=t,this.suffix=r,this.outputLen=n,this.enableXOF=o,this.canXOF=o,this.rounds=s,Mt(n,"outputLen"),!(0<t&&t<200))throw new Error("only keccak-f1600 function is supported");this.state=new Uint8Array(200),this.state32=Un(this.state)}clone(){return this._cloneInto()}keccak(){Ve(this.state32),go(this.state32,this.rounds),Ve(this.state32),this.posOut=0,this.pos=0}update(t){Ht(this),X(t);let{blockLen:r,state:n}=this,o=t.length;for(let s=0;s<o;){let i=Math.min(r-this.pos,o-s);for(let c=0;c<i;c++)n[this.pos++]^=t[s++];this.pos===r&&this.keccak()}return this}finish(){if(this.finished)return;this.finished=!0;let{state:t,suffix:r,pos:n,blockLen:o}=this;t[n]^=r,(r&128)!==0&&n===o-1&&this.keccak(),t[o-1]^=128,this.keccak()}writeInto(t){Ht(this,!1),X(t),this.finish();let r=this.state,{blockLen:n}=this;for(let o=0,s=t.length;o<s;){this.posOut>=n&&this.keccak();let i=Math.min(n-this.posOut,s-o);t.set(r.subarray(this.posOut,this.posOut+i),o),this.posOut+=i,o+=i}return t}xofInto(t){if(!this.enableXOF)throw new Error("XOF is not possible for this instance");return this.writeInto(t)}xof(t){return Mt(t),this.xofInto(new Uint8Array(t))}digestInto(t){if(Xt(t,this),this.finished)throw new Error("digest() was already called");this.writeInto(t.subarray(0,this.outputLen)),this.destroy()}digest(){let t=new Uint8Array(this.outputLen);return this.digestInto(t),t}destroy(){this.destroyed=!0,wt(this.state)}_cloneInto(t){let{blockLen:r,suffix:n,outputLen:o,rounds:s,enableXOF:i}=this;return t||=new e(r,n,o,i,s),t.blockLen=r,t.state32.set(this.state32),t.pos=this.pos,t.posOut=this.posOut,t.finished=this.finished,t.rounds=s,t.suffix=n,t.outputLen=o,t.enableXOF=i,t.canXOF=this.canXOF,t.destroyed=this.destroyed,t}};var wo=(e,t,r,n={})=>ye((o={})=>new $e(t,e,o.dkLen===void 0?r:o.dkLen,!0),n);var Be=wo(31,136,32,ge(12));var We=X;var Ze=qn;function Pe(e,t){if(e.length!==t.length)return!1;let r=0;for(let n=0;n<e.length;n++)r|=e[n]^t[n];return r===0}function Ae(e){return Uint8Array.from(X(e))}function mo(e){if(Object.prototype.toString.call(e)!=="[object Object]")throw new TypeError("expected valid options object")}function Se(e){mo(e),e.context!==void 0&&X(e.context,void 0,"opts.context")}function He(e){Se(e),e.extraEntropy!==!1&&e.extraEntropy!==void 0&&X(e.extraEntropy,void 0,"opts.extraEntropy")}function Ct(e,...t){let r=o=>typeof o=="number"?o:o.bytesLen,n=t.reduce((o,s)=>o+r(s),0);return{bytesLen:n,encode:o=>{let s=new Uint8Array(n);for(let i=0,c=0;i<t.length;i++){let a=t[i],f=r(a),u=typeof a=="number"?o[i]:a.encode(o[i]);X(u,f,e),s.set(u,c),typeof a!="number"&&u.fill(0),c+=f}return s},decode:o=>{X(o,n,e);let s=[];for(let i of t){let c=r(i),a=o.subarray(0,c);s.push(typeof i=="number"?a:i.decode(a)),o=o.subarray(c)}return s}}}function Fe(e,t){let r=e,n=t*r.bytesLen;return{bytesLen:n,encode:o=>{if(o.length!==t)throw new RangeError(`vecCoder.encode: wrong length=${o.length}. Expected: ${t}`);let s=new Uint8Array(n);for(let i=0,c=0;i<o.length;i++){let a=r.encode(o[i]);s.set(a,c),a.fill(0),c+=a.length}return s},decode:o=>{X(o,n);let s=[];for(let i=0;i<o.length;i+=r.bytesLen)s.push(r.decode(o.subarray(i,i+r.bytesLen)));return s}}}function jt(...e){for(let t of e)if(Array.isArray(t))for(let r of t)r.fill(0);else t.fill(0)}function Ye(e){if(!Number.isSafeInteger(e)||e<0||e>32)throw new RangeError(`expected bits in [0..32], got ${e}`);return e===32?4294967295:~(-1<<e)>>>0}var tr=Uint8Array.of();function Xe(e,t=tr){if(X(e),X(t),t.length>255)throw new RangeError("context should be 255 bytes or less");return Kt(new Uint8Array([0,t.length]),t,e)}var Eo=Uint8Array.from([6,9,96,134,72,1,101,3,4,2]);function er(e,t=0){if(!e.oid||!Pe(e.oid.subarray(0,10),Eo))throw new Error("hash.oid is invalid: expected NIST hash");let r=e.outputLen*8/2;if(t>r)throw new Error("Pre-hash security strength too low: "+r+", required: "+t)}function ze(e,t,r=tr){if(X(t),X(r),r.length>255)throw new RangeError("context should be 255 bytes or less");let n=e(t);return Kt(new Uint8Array([1,r.length]),r,e.oid,n)}var rr=Object.freeze({"128f":Object.freeze({W:16,N:16,H:66,D:22,K:33,A:6,securityLevel:128}),"128s":Object.freeze({W:16,N:16,H:63,D:7,K:14,A:12,securityLevel:128}),"192f":Object.freeze({W:16,N:24,H:66,D:22,K:33,A:8,securityLevel:192}),"192s":Object.freeze({W:16,N:24,H:63,D:7,K:17,A:14,securityLevel:192}),"256f":Object.freeze({W:16,N:32,H:68,D:17,K:35,A:9,securityLevel:256}),"256s":Object.freeze({W:16,N:32,H:64,D:8,K:22,A:14,securityLevel:256})}),nt={WOTS:0,WOTSPK:1,HASHTREE:2,FORSTREE:3,FORSPK:4,WOTSPRF:5,FORSPRF:6};function Bo(e){if(typeof e!="string")throw new Error("hex string expected, got "+typeof e);return BigInt(e===""?"0":"0x"+e)}function nr(e){return Bo(Nn(e))}function Ao(e,t){return Dn(e.toString(16).padStart(t*2,"0"))}var Qe=(e,t)=>{let r=Ye(t);return n=>{let o=new Uint32Array(e);for(let s=0,i=0,c=0,a=0;s<e;s++){for(;c<t;)a=a<<8|n[i++],c+=8;c-=t,o[s]=a>>>c&r}return o}};function Je(e){return(1n<<BigInt(e))-1n}function or(e,t){let r=t,{N:n,W:o,H:s,D:i,K:c,A:a,securityLevel:f}=e,u=r.getContext(e);if(o!==16)throw new Error("Unsupported Winternitz parameter");let d=4,p=Math.floor(8*n/d),l=n<=8?2:n<=136?3:4,g=Math.floor(s/i),B=p+l,S=22,R=0,q=1,P=9,K=12,F=13,tt=17,Zt=18,Rt=21;r.isCompressed||(S=32,R+=3,q+=7,P+=10,K+=10,F+=10,tt+=10,Zt+=10,Rt+=10);let m=(E,y=new Uint8Array(S))=>{let{type:I,height:A,tree:U,layer:C,index:j,chain:V,hash:J,keypair:N}=E,{subtreeAddr:Z,keypairAddr:Y}=E,ot=Vt(y);return A!==void 0&&(y[tt]=A),C!==void 0&&(y[R]=C),I!==void 0&&(y[P]=I),V!==void 0&&(y[tt]=V),J!==void 0&&(y[Rt]=J),j!==void 0&&ot.setUint32(Zt,j,!1),Z&&y.set(Z.subarray(0,q+8)),U!==void 0&&ot.setBigUint64(q,U,!1),N!==void 0&&(y[F]=N,g>8&&(y[K]=N>>>8)),Y&&(y.set(Y.subarray(0,q+8)),y[F]=Y[F],g>8&&(y[K]=Y[K])),y},Pt=Qe(l,d),gt=E=>{let y=Qe(p,d)(E),I=0;for(let C=0;C<y.length;C++)I+=o-1-y[C];I<<=(8-l*d%8)%8;let A=Pt(Ao(I,Math.ceil(l*d/8))),U=new Uint32Array(B);return U.set(y),U.set(A,y.length),U},D=Qe(c,a),b=g*(i-1),x=g,h=Ct("hashedMessage",Math.ceil(a*c/8),Math.ceil(b/8),Math.ceil(g/8)),w=(E,y,I,A)=>{let C=A.Hmsg(E,y,I,h.bytesLen),[j,V,J]=h.decode(C),N=nr(V)&Je(b),Z=Number(nr(J))&Ye(x);return{tree:N,leafIdx:Z,md:j}},v=(E,y)=>function(A,U,C,j,V){let J=A,N=y,Z=(1<<E)-1,Y=new Uint8Array(E*n),ot=new Uint8Array(E*n);for(let at=0;;at++){let ft=new Uint8Array(2*n),Bt=ft.subarray(0,n),ht=ft.subarray(n),At=at+C;ht.set(N(U,At,J,V));let st=0;for(let lt=at,qt=C,Tt=U;;st++,lt>>>=1,Tt>>>=1,qt>>>=1){if(st===E)return{root:ht,authPath:ot};if((lt^Tt)===1&&ot.subarray(st*n).set(ht),(lt&1)===0&&at<Z)break;m({height:st+1,index:(lt>>1)+(qt>>1)},j),Bt.set(Y.subarray(st*n).subarray(0,n)),ht.set(J.thashN(2,ft,j))}Y.subarray(st*n).set(ht)}throw new Error("Unreachable code path reached, report this error")},_=v(g,(E,y,I,A)=>{let U=I,C=new Uint8Array(B*n),j=y===E?0:-1>>>0;m({keypair:y},A.leafAddr),m({keypair:y},A.pkAddr);for(let V=0;V<B;V++){let J=A.wotsSteps[V]|j,N=C.subarray(V*n,(V+1)*n);m({chain:V,hash:0,type:nt.WOTSPRF},A.leafAddr),N.set(U.PRFaddr(A.leafAddr)),m({type:nt.WOTS},A.leafAddr);for(let Z=0;Z===J&&A.wotsSig.subarray(V*n).set(N),Z!==o-1;Z++)m({hash:Z},A.leafAddr),N.set(U.thash1(N,A.leafAddr))}return U.thashN(B,C,A.pkAddr)}),L=v(a,(E,y,I,A)=>{let U=I;m({type:nt.FORSPRF,index:y},A);let C=U.PRFaddr(A);return m({type:nt.FORSTREE},A),U.thash1(C,A)}),H=(E,y,I,A,U=new Uint8Array(n))=>{m({type:nt.HASHTREE},I);let C={wotsSig:new Uint8Array(W.bytesLen),wotsSteps:gt(U),leafAddr:m({subtreeAddr:y}),pkAddr:m({type:nt.WOTSPK,subtreeAddr:y})},{root:j,authPath:V}=_(E,A,0,I,C);return{root:j,sigWots:C.wotsSig.subarray(0,B*n),sigAuth:V}},O=(E,y,I,A,U,C,j)=>{let V=C,J=new Uint8Array(2*n),N=J.subarray(0,n),Z=J.subarray(n,2*n);(y&1)!==0?(Z.set(E.subarray(0,n)),N.set(A.subarray(0,n))):(N.set(E.subarray(0,n)),Z.set(A.subarray(0,n))),y>>>=1,I>>>=1;for(let Y=0;Y<U-1;Y++,y>>=1,I>>=1){m({height:Y+1,index:y+I},j);let ot=A.subarray((Y+1)*n,(Y+2)*n);(y&1)!==0?(Z.set(V.thashN(2,J,j)),N.set(ot)):(J.set(V.thashN(2,J,j)),Z.set(ot))}return m({height:U,index:y+I},j),V.thashN(2,J,j)},T=Ct("seed",n,n,n),$=Ct("publicKey",n,n),M=Ct("secretKey",n,n,$.bytesLen),k=Fe(Ct("fors",n,n*a),c),W=Fe(Ct("wots",B*n,g*n),i),z=Ct("signature",n,k,W),Q=Object.freeze({info:Object.freeze({type:"internal-slh-dsa"}),lengths:Object.freeze({publicKey:$.bytesLen,secretKey:M.bytesLen,signature:z.bytesLen,seed:T.bytesLen,signRand:n}),keygen(E){E!==void 0&&We(E,T.bytesLen,"seed"),E=E===void 0?Ze(T.bytesLen):Ae(E);let[y,I,A]=T.decode(E),U=u(A,y),C=m({layer:i-1}),j=m({layer:i-1}),{root:V}=H(U,j,C,-1>>>0),J=$.encode([A,V]),N=M.encode([y,I,J]);return U.clean(),jt(y,I,V,j,C),{publicKey:J,secretKey:N}},getPublicKey:E=>{let[y,I,A]=M.decode(E);return Uint8Array.from(A)},sign:(E,y,I={})=>{He(I);let{extraEntropy:A}=I,[U,C,j]=M.decode(y),[V,J]=$.decode(j);A===!1?A=Ae(V):A===void 0?A=Ze(n):A=Ae(A),We(A,n);let N=u(V,U),Z=N.PRFmsg(C,A,E),{tree:Y,leafIdx:ot,md:at}=w(Z,j,E,N),ft=m({type:nt.WOTS,tree:Y,keypair:ot}),Bt=[],ht=m({keypairAddr:ft}),At=m({keypairAddr:ft}),st=D(at),lt=[];for(let it=0;it<st.length;it++){let Ut=it<<a;m({type:nt.FORSPRF,height:0,index:st[it]+Ut},At);let ut=N.PRFaddr(At);m({type:nt.FORSTREE},At);let{root:Yt,authPath:be}=L(N,st[it],Ut,At,ht);Bt.push(Yt),lt.push([ut,be])}let qt=m({type:nt.FORSPK,keypairAddr:ft}),Tt=N.thashN(c,Kt(...Bt),qt),et=m({type:nt.HASHTREE}),Ft=[];for(let it=0;it<i;it++,Y>>=BigInt(g)){m({tree:Y,layer:it},et),m({subtreeAddr:et,keypair:ot},ft);let{sigWots:Ut,sigAuth:ut,root:Yt}=H(N,ft,et,ot,Tt);Tt.set(Yt),jt(Yt),Ft.push([Ut,ut]),ot=Number(Y&Je(g))}N.clean();let oe=z.encode([Z,lt,Ft]);return jt(Z,A,et,ft,ht,At,st,Bt),oe},verify:(E,y,I)=>{let[A,U]=$.decode(I),[C,j,V]=z.decode(E),J=I;if(E.length!==z.bytesLen)return!1;let N=u(A),{tree:Z,leafIdx:Y,md:ot}=w(C,J,y,N),at=m({type:nt.WOTS,tree:Z,keypair:Y}),ft=[],Bt=m({type:nt.FORSTREE,keypairAddr:at}),ht=D(ot);for(let et=0;et<j.length;et++){let[Ft,oe]=j[et],it=et<<a;m({height:0,index:ht[et]+it},Bt);let Ut=N.thash1(Ft,Bt);ft.push(O(Ut,ht[et],it,oe,a,N,Bt))}let At=m({type:nt.FORSPK,keypairAddr:at}),st=N.thashN(c,Kt(...ft),At),lt=m({type:nt.HASHTREE}),qt=m({type:nt.WOTSPK}),Tt=new Uint8Array(B*n);for(let et=0;et<V.length;et++,Z>>=BigInt(g)){let[Ft,oe]=V[et];m({tree:Z,layer:et},lt),m({subtreeAddr:lt,keypair:Y},at),m({keypairAddr:at},qt);let it=gt(st);for(let ut=0;ut<B;ut++){m({chain:ut},at);let Yt=o-1-it[ut],be=it[ut],Me=Tt.subarray(ut*n);Me.set(Ft.subarray(ut*n,(ut+1)*n));for(let pe=be;pe<be+Yt&&pe<o;pe++)m({hash:pe},at),Me.set(N.thash1(Me,at))}let Ut=N.thashN(B,Tt,qt);st=O(Ut,Y,0,oe,g,N,lt),Y=Number(Z&Je(g))}return Pe(st,U)}});return Object.freeze({info:Object.freeze({type:"slh-dsa"}),internal:Q,securityLevel:f,lengths:Q.lengths,keygen:Q.keygen,getPublicKey:Q.getPublicKey,sign:(E,y,I={})=>{He(I);let A=Xe(E,I.context),U=Q.sign(A,y,I);return jt(A),U},verify:(E,y,I,A={})=>(Se(A),Q.verify(E,Xe(y,A.context),I)),prehash:E=>{er(E,f);let y=E;return Object.freeze({info:Object.freeze({type:"hashslh-dsa"}),lengths:Q.lengths,keygen:Q.keygen,getPublicKey:Q.getPublicKey,sign:(I,A,U={})=>{He(U);let C=ze(y,I,U.context),j=Q.sign(C,A,U);return jt(C),j},verify:(I,A,U,C={})=>(Se(C),Q.verify(I,ze(y,A,C.context),U))})}})}var So=()=>e=>(t,r)=>{let{N:n}=e,o={prf:0,thash:0,hmsg:0,gen_message_random:0},s=Be.create({}).update(t),i=s.clone(),c=(a,f,u)=>(o.thash++,s._cloneInto(i).update(u).update(f.subarray(0,a*n)).xof(n));return{PRFaddr:a=>{if(!r)throw new Error("no sk seed");return o.prf++,s._cloneInto(i).update(a).update(r).xof(n)},PRFmsg:(a,f,u)=>(o.gen_message_random++,Be.create({}).update(a).update(f).update(u).digest().subarray(0,n)),Hmsg:(a,f,u,d)=>(o.hmsg++,Be.create({}).update(a.subarray(0,n)).update(f).update(u).xof(d)),thash1:c.bind(null,1),thashN:c,clean:()=>{s.destroy(),i.destroy()}}},Ho={getContext:So()},sr=or(rr["128f"],Ho);var vo=(e,t)=>r=>(n,o)=>{let{N:s}=r,i={prf:0,thash:0,hmsg:0,gen_message_random:0,mgf1:0},c=new Uint8Array(4),a=Vt(c),f=e.create().update(n).update(new Uint8Array(e.blockLen-s)),u=t.create().update(n).update(new Uint8Array(t.blockLen-s)),d=f.clone(),p=u.clone();function l(B,S,R){i.mgf1++;let q=new Uint8Array(Math.ceil(S/R.outputLen)*R.outputLen);if(S>2**32)throw new Error("mask too long");for(let P=0,K=q;K.length;P++)a.setUint32(0,P,!1),R.create().update(B).update(c).digestInto(K),K=K.subarray(R.outputLen);return jt(q.subarray(S)),q.subarray(0,S)}let g=(B,S,R)=>(q,P,K)=>(i.thash++,S._cloneInto(R).update(K).update(P.subarray(0,q*s)).digest().subarray(0,s));return{PRFaddr:B=>{if(!o)throw new Error("No sk seed");return i.prf++,f._cloneInto(d).update(B).update(o).digest().subarray(0,s)},PRFmsg:(B,S,R)=>(i.gen_message_random++,Mn.create(t,B).update(S).update(R).digest().subarray(0,s)),Hmsg:(B,S,R,q)=>{i.hmsg++;let P=Kt(B.subarray(0,s),S.subarray(0,s),t.create().update(B.subarray(0,s)).update(S).update(R).digest());return l(P,q,t)},thash1:g(e,f,d).bind(null,1),thashN:g(t,u,p),clean:()=>{f.destroy(),u.destroy(),d.destroy(),p.destroy()}}},Lo={isCompressed:!0,getContext:vo(Ge,Ge)};var ir=or(rr["128f"],Lo);function ie(e){return e instanceof Uint8Array||ArrayBuffer.isView(e)&&e.constructor.name==="Uint8Array"}function mt(e,t=""){if(!Number.isSafeInteger(e)||e<0){let r=t&&`"${t}" `;throw new Error(`${r}expected integer >= 0, got ${e}`)}}function G(e,t,r=""){let n=ie(e),o=e?.length,s=t!==void 0;if(!n||s&&o!==t){let i=r&&`"${r}" `,c=s?` of length ${t}`:"",a=n?`length=${o}`:`type=${typeof e}`;throw new Error(i+"expected Uint8Array"+c+", got "+a)}return e}function ve(e){if(typeof e!="function"||typeof e.create!="function")throw new Error("Hash must wrapped by utils.createHasher");mt(e.outputLen),mt(e.blockLen)}function zt(e,t=!0){if(e.destroyed)throw new Error("Hash instance has been destroyed");if(t&&e.finished)throw new Error("Hash#digest() has already been called")}function ar(e,t){G(e,void 0,"digestInto() output");let r=t.outputLen;if(e.length<r)throw new Error('"digestInto() output" expected to be of length >='+r)}function Et(...e){for(let t=0;t<e.length;t++)e[t].fill(0)}function Le(e){return new DataView(e.buffer,e.byteOffset,e.byteLength)}function bt(e,t){return e<<32-t|e>>>t}function ce(e,t){return e<<t|e>>>32-t>>>0}var fr=typeof Uint8Array.from([]).toHex=="function"&&typeof Uint8Array.fromHex=="function",_o=Array.from({length:256},(e,t)=>t.toString(16).padStart(2,"0"));function _t(e){if(G(e),fr)return e.toHex();let t="";for(let r=0;r<e.length;r++)t+=_o[e[r]];return t}var Lt={_0:48,_9:57,A:65,F:70,a:97,f:102};function cr(e){if(e>=Lt._0&&e<=Lt._9)return e-Lt._0;if(e>=Lt.A&&e<=Lt.F)return e-(Lt.A-10);if(e>=Lt.a&&e<=Lt.f)return e-(Lt.a-10)}function Gt(e){if(typeof e!="string")throw new Error("hex string expected, got "+typeof e);if(fr)return Uint8Array.fromHex(e);let t=e.length,r=t/2;if(t%2)throw new Error("hex string expected, got unpadded hex of length "+t);let n=new Uint8Array(r);for(let o=0,s=0;o<r;o++,s+=2){let i=cr(e.charCodeAt(s)),c=cr(e.charCodeAt(s+1));if(i===void 0||c===void 0){let a=e[s]+e[s+1];throw new Error('hex string expected, got non-hex character "'+a+'" at index '+s)}n[o]=i*16+c}return n}function dr(e){if(typeof e!="string")throw new Error("string expected");return new Uint8Array(new TextEncoder().encode(e))}function pt(...e){let t=0;for(let n=0;n<e.length;n++){let o=e[n];G(o),t+=o.length}let r=new Uint8Array(t);for(let n=0,o=0;n<e.length;n++){let s=e[n];r.set(s,o),o+=s.length}return r}function _e(e,t={}){let r=(o,s)=>e(s).update(o).digest(),n=e(void 0);return r.outputLen=n.outputLen,r.blockLen=n.blockLen,r.create=o=>e(o),Object.assign(r,t),Object.freeze(r)}function Qt(e=32){let t=typeof globalThis=="object"?globalThis.crypto:null;if(typeof t?.getRandomValues!="function")throw new Error("crypto.getRandomValues must be defined");return t.getRandomValues(new Uint8Array(e))}var ur=e=>({oid:Uint8Array.from([6,9,96,134,72,1,101,3,4,2,e])});function tn(e,t,r){return e&t^~e&r}function en(e,t,r){return e&t^e&r^t&r}var Jt=class{blockLen;outputLen;padOffset;isLE;buffer;view;finished=!1;length=0;pos=0;destroyed=!1;constructor(t,r,n,o){this.blockLen=t,this.outputLen=r,this.padOffset=n,this.isLE=o,this.buffer=new Uint8Array(t),this.view=Le(this.buffer)}update(t){zt(this),G(t);let{view:r,buffer:n,blockLen:o}=this,s=t.length;for(let i=0;i<s;){let c=Math.min(o-this.pos,s-i);if(c===o){let a=Le(t);for(;o<=s-i;i+=o)this.process(a,i);continue}n.set(t.subarray(i,i+c),this.pos),this.pos+=c,i+=c,this.pos===o&&(this.process(r,0),this.pos=0)}return this.length+=t.length,this.roundClean(),this}digestInto(t){zt(this),ar(t,this),this.finished=!0;let{buffer:r,view:n,blockLen:o,isLE:s}=this,{pos:i}=this;r[i++]=128,Et(this.buffer.subarray(i)),this.padOffset>o-i&&(this.process(n,0),i=0);for(let d=i;d<o;d++)r[d]=0;n.setBigUint64(o-8,BigInt(this.length*8),s),this.process(n,0);let c=Le(t),a=this.outputLen;if(a%4)throw new Error("_sha2: outputLen must be aligned to 32bit");let f=a/4,u=this.get();if(f>u.length)throw new Error("_sha2: outputLen bigger than state");for(let d=0;d<f;d++)c.setUint32(4*d,u[d],s)}digest(){let{buffer:t,outputLen:r}=this;this.digestInto(t);let n=t.slice(0,r);return this.destroy(),n}_cloneInto(t){t||=new this.constructor,t.set(...this.get());let{blockLen:r,buffer:n,length:o,finished:s,destroyed:i,pos:c}=this;return t.destroyed=i,t.finished=s,t.length=o,t.pos=c,o%r&&t.buffer.set(n),t}clone(){return this._cloneInto()}},Ot=Uint32Array.from([1779033703,3144134277,1013904242,2773480762,1359893119,2600822924,528734635,1541459225]);var Oo=Uint32Array.from([1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298]),Nt=new Uint32Array(64),nn=class extends Jt{constructor(t){super(64,t,8,!1)}get(){let{A:t,B:r,C:n,D:o,E:s,F:i,G:c,H:a}=this;return[t,r,n,o,s,i,c,a]}set(t,r,n,o,s,i,c,a){this.A=t|0,this.B=r|0,this.C=n|0,this.D=o|0,this.E=s|0,this.F=i|0,this.G=c|0,this.H=a|0}process(t,r){for(let d=0;d<16;d++,r+=4)Nt[d]=t.getUint32(r,!1);for(let d=16;d<64;d++){let p=Nt[d-15],l=Nt[d-2],g=bt(p,7)^bt(p,18)^p>>>3,B=bt(l,17)^bt(l,19)^l>>>10;Nt[d]=B+Nt[d-7]+g+Nt[d-16]|0}let{A:n,B:o,C:s,D:i,E:c,F:a,G:f,H:u}=this;for(let d=0;d<64;d++){let p=bt(c,6)^bt(c,11)^bt(c,25),l=u+p+tn(c,a,f)+Oo[d]+Nt[d]|0,B=(bt(n,2)^bt(n,13)^bt(n,22))+en(n,o,s)|0;u=f,f=a,a=c,c=i+l|0,i=s,s=o,o=n,n=l+B|0}n=n+this.A|0,o=o+this.B|0,s=s+this.C|0,i=i+this.D|0,c=c+this.E|0,a=a+this.F|0,f=f+this.G|0,u=u+this.H|0,this.set(n,o,s,i,c,a,f,u)}roundClean(){Et(Nt)}destroy(){this.set(0,0,0,0,0,0,0,0),Et(this.buffer)}},rn=class extends nn{A=Ot[0]|0;B=Ot[1]|0;C=Ot[2]|0;D=Ot[3]|0;E=Ot[4]|0;F=Ot[5]|0;G=Ot[6]|0;H=Ot[7]|0;constructor(){super(32)}};var Oe=_e(()=>new rn,ur(1));var sn=BigInt(0),on=BigInt(1);function ae(e,t=""){if(typeof e!="boolean"){let r=t&&`"${t}" `;throw new Error(r+"expected boolean, got type="+typeof e)}return e}function hr(e){if(typeof e=="bigint"){if(!Ie(e))throw new Error("positive bigint expected, got "+e)}else mt(e);return e}function fe(e){let t=hr(e).toString(16);return t.length&1?"0"+t:t}function lr(e){if(typeof e!="string")throw new Error("hex string expected, got "+typeof e);return e===""?sn:BigInt("0x"+e)}function te(e){return lr(_t(e))}function cn(e){return lr(_t(Io(G(e)).reverse()))}function Re(e,t){mt(t),e=hr(e);let r=Gt(e.toString(16).padStart(t*2,"0"));if(r.length!==t)throw new Error("number too large");return r}function an(e,t){return Re(e,t).reverse()}function Io(e){return Uint8Array.from(e)}var Ie=e=>typeof e=="bigint"&&sn<=e;function Ro(e,t,r){return Ie(e)&&Ie(t)&&Ie(r)&&t<=e&&e<r}function xr(e,t,r,n){if(!Ro(t,r,n))throw new Error("expected valid "+e+": "+r+" <= n < "+n+", got "+t)}function fn(e){let t;for(t=0;e>sn;e>>=on,t+=1);return t}var de=e=>(on<<BigInt(e))-on;function br(e,t,r){if(mt(e,"hashLen"),mt(t,"qByteLen"),typeof r!="function")throw new Error("hmacFn must be a function");let n=S=>new Uint8Array(S),o=Uint8Array.of(),s=Uint8Array.of(0),i=Uint8Array.of(1),c=1e3,a=n(e),f=n(e),u=0,d=()=>{a.fill(1),f.fill(0),u=0},p=(...S)=>r(f,pt(a,...S)),l=(S=o)=>{f=p(s,S),a=p(),S.length!==0&&(f=p(i,S),a=p())},g=()=>{if(u++>=c)throw new Error("drbg: tried max amount of iterations");let S=0,R=[];for(;S<t;){a=p();let q=a.slice();R.push(q),S+=a.length}return pt(...R)};return(S,R)=>{d(),l(S);let q;for(;!(q=R(g()));)l();return d(),q}}function ue(e,t={},r={}){if(!e||typeof e!="object")throw new Error("expected valid options object");function n(s,i,c){let a=e[s];if(c&&a===void 0)return;let f=typeof a;if(f!==i||a===null)throw new Error(`param "${s}" is invalid: expected ${i}, got ${f}`)}let o=(s,i)=>Object.entries(s).forEach(([c,a])=>n(c,a,i));o(t,!1),o(r,!0)}function dn(e){let t=new WeakMap;return(r,...n)=>{let o=t.get(r);if(o!==void 0)return o;let s=e(r,...n);return t.set(r,s),s}}var ct=BigInt(0),rt=BigInt(1),$t=BigInt(2),gr=BigInt(3),wr=BigInt(4),mr=BigInt(5),To=BigInt(7),Er=BigInt(8),Uo=BigInt(9),Br=BigInt(16);function yt(e,t){let r=e%t;return r>=ct?r:t+r}function dt(e,t,r){let n=e;for(;t-- >ct;)n*=n,n%=r;return n}function pr(e,t){if(e===ct)throw new Error("invert: expected non-zero number");if(t<=ct)throw new Error("invert: expected positive modulus, got "+t);let r=yt(e,t),n=t,o=ct,s=rt,i=rt,c=ct;for(;r!==ct;){let f=n/r,u=n%r,d=o-i*f,p=s-c*f;n=r,r=u,o=i,s=c,i=d,c=p}if(n!==rt)throw new Error("invert: does not exist");return yt(o,t)}function hn(e,t,r){if(!e.eql(e.sqr(t),r))throw new Error("Cannot find square root")}function Ar(e,t){let r=(e.ORDER+rt)/wr,n=e.pow(t,r);return hn(e,n,t),n}function ko(e,t){let r=(e.ORDER-mr)/Er,n=e.mul(t,$t),o=e.pow(n,r),s=e.mul(t,o),i=e.mul(e.mul(s,$t),o),c=e.mul(s,e.sub(i,e.ONE));return hn(e,c,t),c}function Co(e){let t=ee(e),r=Sr(e),n=r(t,t.neg(t.ONE)),o=r(t,n),s=r(t,t.neg(n)),i=(e+To)/Br;return(c,a)=>{let f=c.pow(a,i),u=c.mul(f,n),d=c.mul(f,o),p=c.mul(f,s),l=c.eql(c.sqr(u),a),g=c.eql(c.sqr(d),a);f=c.cmov(f,u,l),u=c.cmov(p,d,g);let B=c.eql(c.sqr(u),a),S=c.cmov(f,u,B);return hn(c,S,a),S}}function Sr(e){if(e<gr)throw new Error("sqrt is not defined for small field");let t=e-rt,r=0;for(;t%$t===ct;)t/=$t,r++;let n=$t,o=ee(e);for(;yr(o,n)===1;)if(n++>1e3)throw new Error("Cannot find square root: probably non-prime P");if(r===1)return Ar;let s=o.pow(n,t),i=(t+rt)/$t;return function(a,f){if(a.is0(f))return f;if(yr(a,f)!==1)throw new Error("Cannot find square root");let u=r,d=a.mul(a.ONE,s),p=a.pow(f,t),l=a.pow(f,i);for(;!a.eql(p,a.ONE);){if(a.is0(p))return a.ZERO;let g=1,B=a.sqr(p);for(;!a.eql(B,a.ONE);)if(g++,B=a.sqr(B),g===u)throw new Error("Cannot find square root");let S=rt<<BigInt(u-g-1),R=a.pow(d,S);u=g,d=a.sqr(R),p=a.mul(p,d),l=a.mul(l,R)}return l}}function No(e){return e%wr===gr?Ar:e%Er===mr?ko:e%Br===Uo?Co(e):Sr(e)}var Do=["create","isValid","is0","neg","inv","sqrt","sqr","eql","add","sub","mul","pow","div","addN","subN","mulN","sqrN"];function ln(e){let t={ORDER:"bigint",BYTES:"number",BITS:"number"},r=Do.reduce((n,o)=>(n[o]="function",n),t);return ue(e,r),e}function qo(e,t,r){if(r<ct)throw new Error("invalid exponent, negatives unsupported");if(r===ct)return e.ONE;if(r===rt)return t;let n=e.ONE,o=t;for(;r>ct;)r&rt&&(n=e.mul(n,o)),o=e.sqr(o),r>>=rt;return n}function Te(e,t,r=!1){let n=new Array(t.length).fill(r?e.ZERO:void 0),o=t.reduce((i,c,a)=>e.is0(c)?i:(n[a]=i,e.mul(i,c)),e.ONE),s=e.inv(o);return t.reduceRight((i,c,a)=>e.is0(c)?i:(n[a]=e.mul(i,n[a]),e.mul(i,c)),s),n}function yr(e,t){let r=(e.ORDER-rt)/$t,n=e.pow(t,r),o=e.eql(n,e.ONE),s=e.eql(n,e.ZERO),i=e.eql(n,e.neg(e.ONE));if(!o&&!s&&!i)throw new Error("invalid Legendre symbol result");return o?1:s?0:-1}function Mo(e,t){t!==void 0&&mt(t);let r=t!==void 0?t:e.toString(2).length,n=Math.ceil(r/8);return{nBitLength:r,nByteLength:n}}var un=class{ORDER;BITS;BYTES;isLE;ZERO=ct;ONE=rt;_lengths;_sqrt;_mod;constructor(t,r={}){if(t<=ct)throw new Error("invalid field: expected ORDER > 0, got "+t);let n;this.isLE=!1,r!=null&&typeof r=="object"&&(typeof r.BITS=="number"&&(n=r.BITS),typeof r.sqrt=="function"&&(this.sqrt=r.sqrt),typeof r.isLE=="boolean"&&(this.isLE=r.isLE),r.allowedLengths&&(this._lengths=r.allowedLengths?.slice()),typeof r.modFromBytes=="boolean"&&(this._mod=r.modFromBytes));let{nBitLength:o,nByteLength:s}=Mo(t,n);if(s>2048)throw new Error("invalid field: expected ORDER of <= 2048 bytes");this.ORDER=t,this.BITS=o,this.BYTES=s,this._sqrt=void 0,Object.preventExtensions(this)}create(t){return yt(t,this.ORDER)}isValid(t){if(typeof t!="bigint")throw new Error("invalid field element: expected bigint, got "+typeof t);return ct<=t&&t<this.ORDER}is0(t){return t===ct}isValidNot0(t){return!this.is0(t)&&this.isValid(t)}isOdd(t){return(t&rt)===rt}neg(t){return yt(-t,this.ORDER)}eql(t,r){return t===r}sqr(t){return yt(t*t,this.ORDER)}add(t,r){return yt(t+r,this.ORDER)}sub(t,r){return yt(t-r,this.ORDER)}mul(t,r){return yt(t*r,this.ORDER)}pow(t,r){return qo(this,t,r)}div(t,r){return yt(t*pr(r,this.ORDER),this.ORDER)}sqrN(t){return t*t}addN(t,r){return t+r}subN(t,r){return t-r}mulN(t,r){return t*r}inv(t){return pr(t,this.ORDER)}sqrt(t){return this._sqrt||(this._sqrt=No(this.ORDER)),this._sqrt(this,t)}toBytes(t){return this.isLE?an(t,this.BYTES):Re(t,this.BYTES)}fromBytes(t,r=!1){G(t);let{_lengths:n,BYTES:o,isLE:s,ORDER:i,_mod:c}=this;if(n){if(!n.includes(t.length)||t.length>o)throw new Error("Field.fromBytes: expected "+n+" bytes, got "+t.length);let f=new Uint8Array(o);f.set(t,s?0:f.length-t.length),t=f}if(t.length!==o)throw new Error("Field.fromBytes: expected "+o+" bytes, got "+t.length);let a=s?cn(t):te(t);if(c&&(a=yt(a,i)),!r&&!this.isValid(a))throw new Error("invalid field element: outside of range 0..ORDER");return a}invertBatch(t){return Te(this,t)}cmov(t,r,n){return n?r:t}};function ee(e,t={}){return new un(e,t)}function Hr(e){if(typeof e!="bigint")throw new Error("field order must be bigint");let t=e.toString(2).length;return Math.ceil(t/8)}function xn(e){let t=Hr(e);return t+Math.ceil(t/2)}function bn(e,t,r=!1){G(e);let n=e.length,o=Hr(t),s=xn(t);if(n<16||n<s||n>1024)throw new Error("expected "+s+"-1024 bytes of input, got "+n);let i=r?cn(e):te(e),c=yt(i,t-rt)+rt;return r?an(c,o):Re(c,o)}var ne=BigInt(0),Wt=BigInt(1);function he(e,t){let r=t.negate();return e?r:t}function wn(e,t){let r=Te(e.Fp,t.map(n=>n.Z));return t.map((n,o)=>e.fromAffine(n.toAffine(r[o])))}function Or(e,t){if(!Number.isSafeInteger(e)||e<=0||e>t)throw new Error("invalid window size, expected [1.."+t+"], got W="+e)}function pn(e,t){Or(e,t);let r=Math.ceil(t/e)+1,n=2**(e-1),o=2**e,s=de(e),i=BigInt(e);return{windows:r,windowSize:n,mask:s,maxNumber:o,shiftBy:i}}function vr(e,t,r){let{windowSize:n,mask:o,maxNumber:s,shiftBy:i}=r,c=Number(e&o),a=e>>i;c>n&&(c-=s,a+=Wt);let f=t*n,u=f+Math.abs(c)-1,d=c===0,p=c<0,l=t%2!==0;return{nextN:a,offset:u,isZero:d,isNeg:p,isNegF:l,offsetF:f}}var yn=new WeakMap,Ir=new WeakMap;function gn(e){return Ir.get(e)||1}function Lr(e){if(e!==ne)throw new Error("invalid wNAF")}var Ue=class{BASE;ZERO;Fn;bits;constructor(t,r){this.BASE=t.BASE,this.ZERO=t.ZERO,this.Fn=t.Fn,this.bits=r}_unsafeLadder(t,r,n=this.ZERO){let o=t;for(;r>ne;)r&Wt&&(n=n.add(o)),o=o.double(),r>>=Wt;return n}precomputeWindow(t,r){let{windows:n,windowSize:o}=pn(r,this.bits),s=[],i=t,c=i;for(let a=0;a<n;a++){c=i,s.push(c);for(let f=1;f<o;f++)c=c.add(i),s.push(c);i=c.double()}return s}wNAF(t,r,n){if(!this.Fn.isValid(n))throw new Error("invalid scalar");let o=this.ZERO,s=this.BASE,i=pn(t,this.bits);for(let c=0;c<i.windows;c++){let{nextN:a,offset:f,isZero:u,isNeg:d,isNegF:p,offsetF:l}=vr(n,c,i);n=a,u?s=s.add(he(p,r[l])):o=o.add(he(d,r[f]))}return Lr(n),{p:o,f:s}}wNAFUnsafe(t,r,n,o=this.ZERO){let s=pn(t,this.bits);for(let i=0;i<s.windows&&n!==ne;i++){let{nextN:c,offset:a,isZero:f,isNeg:u}=vr(n,i,s);if(n=c,!f){let d=r[a];o=o.add(u?d.negate():d)}}return Lr(n),o}getPrecomputes(t,r,n){let o=yn.get(r);return o||(o=this.precomputeWindow(r,t),t!==1&&(typeof n=="function"&&(o=n(o)),yn.set(r,o))),o}cached(t,r,n){let o=gn(t);return this.wNAF(o,this.getPrecomputes(o,t,n),r)}unsafe(t,r,n,o){let s=gn(t);return s===1?this._unsafeLadder(t,r,o):this.wNAFUnsafe(s,this.getPrecomputes(s,t,n),r,o)}createCache(t,r){Or(r,this.bits),Ir.set(t,r),yn.delete(t)}hasCache(t){return gn(t)!==1}};function Rr(e,t,r,n){let o=t,s=e.ZERO,i=e.ZERO;for(;r>ne||n>ne;)r&Wt&&(s=s.add(o)),n&Wt&&(i=i.add(o)),o=o.double(),r>>=Wt,n>>=Wt;return{p1:s,p2:i}}function _r(e,t,r){if(t){if(t.ORDER!==e)throw new Error("Field.ORDER must match order: Fp == p, Fn == n");return ln(t),t}else return ee(e,{isLE:r})}function Tr(e,t,r={},n){if(n===void 0&&(n=e==="edwards"),!t||typeof t!="object")throw new Error(`expected valid ${e} CURVE object`);for(let a of["p","n","h"]){let f=t[a];if(!(typeof f=="bigint"&&f>ne))throw new Error(`CURVE.${a} must be positive bigint`)}let o=_r(t.p,r.Fp,n),s=_r(t.n,r.Fn,n),c=["Gx","Gy","a",e==="weierstrass"?"b":"d"];for(let a of c)if(!o.isValid(t[a]))throw new Error(`CURVE.${a} must be valid field element of CURVE.Fp`);return t=Object.freeze(Object.assign({},t)),{CURVE:t,Fp:o,Fn:s}}function Ur(e,t){return function(n){let o=e(n);return{secretKey:o,publicKey:t(o)}}}var ke=class{oHash;iHash;blockLen;outputLen;finished=!1;destroyed=!1;constructor(t,r){if(ve(t),G(r,void 0,"key"),this.iHash=t.create(),typeof this.iHash.update!="function")throw new Error("Expected instance of class which extends utils.Hash");this.blockLen=this.iHash.blockLen,this.outputLen=this.iHash.outputLen;let n=this.blockLen,o=new Uint8Array(n);o.set(r.length>n?t.create().update(r).digest():r);for(let s=0;s<o.length;s++)o[s]^=54;this.iHash.update(o),this.oHash=t.create();for(let s=0;s<o.length;s++)o[s]^=106;this.oHash.update(o),Et(o)}update(t){return zt(this),this.iHash.update(t),this}digestInto(t){zt(this),G(t,this.outputLen,"output"),this.finished=!0,this.iHash.digestInto(t),this.oHash.update(t),this.oHash.digestInto(t),this.destroy()}digest(){let t=new Uint8Array(this.oHash.outputLen);return this.digestInto(t),t}_cloneInto(t){t||=Object.create(Object.getPrototypeOf(this),{});let{oHash:r,iHash:n,finished:o,destroyed:s,blockLen:i,outputLen:c}=this;return t=t,t.finished=o,t.destroyed=s,t.blockLen=i,t.outputLen=c,t.oHash=r._cloneInto(t.oHash),t.iHash=n._cloneInto(t.iHash),t}clone(){return this._cloneInto()}destroy(){this.destroyed=!0,this.oHash.destroy(),this.iHash.destroy()}},mn=(e,t,r)=>new ke(e,t).update(r).digest();mn.create=(e,t)=>new ke(e,t);var kr=(e,t)=>(e+(e>=0?t:-t)/Cr)/t;function Vo(e,t,r){let[[n,o],[s,i]]=t,c=kr(i*e,r),a=kr(-o*e,r),f=e-c*n-a*s,u=-c*o-a*i,d=f<It,p=u<It;d&&(f=-f),p&&(u=-u);let l=de(Math.ceil(fn(r)/2))+re;if(f<It||f>=l||u<It||u>=l)throw new Error("splitScalar (endomorphism): failed, k="+e);return{k1neg:d,k1:f,k2neg:p,k2:u}}function Bn(e){if(!["compact","recovered","der"].includes(e))throw new Error('Signature format must be "compact", "recovered", or "der"');return e}function En(e,t){let r={};for(let n of Object.keys(t))r[n]=e[n]===void 0?t[n]:e[n];return ae(r.lowS,"lowS"),ae(r.prehash,"prehash"),r.format!==void 0&&Bn(r.format),r}var An=class extends Error{constructor(t=""){super(t)}},Dt={Err:An,_tlv:{encode:(e,t)=>{let{Err:r}=Dt;if(e<0||e>256)throw new r("tlv.encode: wrong tag");if(t.length&1)throw new r("tlv.encode: unpadded data");let n=t.length/2,o=fe(n);if(o.length/2&128)throw new r("tlv.encode: long form length too big");let s=n>127?fe(o.length/2|128):"";return fe(e)+s+o+t},decode(e,t){let{Err:r}=Dt,n=0;if(e<0||e>256)throw new r("tlv.encode: wrong tag");if(t.length<2||t[n++]!==e)throw new r("tlv.decode: wrong tlv");let o=t[n++],s=!!(o&128),i=0;if(!s)i=o;else{let a=o&127;if(!a)throw new r("tlv.decode(long): indefinite length not supported");if(a>4)throw new r("tlv.decode(long): byte length is too big");let f=t.subarray(n,n+a);if(f.length!==a)throw new r("tlv.decode: length bytes not complete");if(f[0]===0)throw new r("tlv.decode(long): zero leftmost byte");for(let u of f)i=i<<8|u;if(n+=a,i<128)throw new r("tlv.decode(long): not minimal encoding")}let c=t.subarray(n,n+i);if(c.length!==i)throw new r("tlv.decode: wrong value length");return{v:c,l:t.subarray(n+i)}}},_int:{encode(e){let{Err:t}=Dt;if(e<It)throw new t("integer: negative integers are not allowed");let r=fe(e);if(Number.parseInt(r[0],16)&8&&(r="00"+r),r.length&1)throw new t("unexpected DER parsing assertion: unpadded hex");return r},decode(e){let{Err:t}=Dt;if(e[0]&128)throw new t("invalid signature integer: negative");if(e[0]===0&&!(e[1]&128))throw new t("invalid signature integer: unnecessary leading zero");return te(e)}},toSig(e){let{Err:t,_int:r,_tlv:n}=Dt,o=G(e,void 0,"signature"),{v:s,l:i}=n.decode(48,o);if(i.length)throw new t("invalid signature: left bytes after parsing");let{v:c,l:a}=n.decode(2,s),{v:f,l:u}=n.decode(2,a);if(u.length)throw new t("invalid signature: left bytes after parsing");return{r:r.decode(c),s:r.decode(f)}},hexFromSig(e){let{_tlv:t,_int:r}=Dt,n=t.encode(2,r.encode(e.r)),o=t.encode(2,r.encode(e.s)),s=n+o;return t.encode(48,s)}},It=BigInt(0),re=BigInt(1),Cr=BigInt(2),Ce=BigInt(3),Ko=BigInt(4);function Nr(e,t={}){let r=Tr("weierstrass",e,t),{Fp:n,Fn:o}=r,s=r.CURVE,{h:i,n:c}=s;ue(t,{},{allowInfinityPoint:"boolean",clearCofactor:"function",isTorsionFree:"function",fromBytes:"function",toBytes:"function",endo:"object"});let{endo:a}=t;if(a&&(!n.is0(s.a)||typeof a.beta!="bigint"||!Array.isArray(a.basises)))throw new Error('invalid endo: expected "beta": bigint and "basises": array');let f=qr(n,o);function u(){if(!n.isOdd)throw new Error("compression is not supported: Field does not have .isOdd()")}function d(D,b,x){let{x:h,y:w}=b.toAffine(),v=n.toBytes(h);if(ae(x,"isCompressed"),x){u();let _=!n.isOdd(w);return pt(Dr(_),v)}else return pt(Uint8Array.of(4),v,n.toBytes(w))}function p(D){G(D,void 0,"Point");let{publicKey:b,publicKeyUncompressed:x}=f,h=D.length,w=D[0],v=D.subarray(1);if(h===b&&(w===2||w===3)){let _=n.fromBytes(v);if(!n.isValid(_))throw new Error("bad point: is not on curve, wrong x");let L=B(_),H;try{H=n.sqrt(L)}catch($){let M=$ instanceof Error?": "+$.message:"";throw new Error("bad point: is not on curve, sqrt error"+M)}u();let O=n.isOdd(H);return(w&1)===1!==O&&(H=n.neg(H)),{x:_,y:H}}else if(h===x&&w===4){let _=n.BYTES,L=n.fromBytes(v.subarray(0,_)),H=n.fromBytes(v.subarray(_,_*2));if(!S(L,H))throw new Error("bad point: is not on curve");return{x:L,y:H}}else throw new Error(`bad point: got length ${h}, expected compressed=${b} or uncompressed=${x}`)}let l=t.toBytes||d,g=t.fromBytes||p;function B(D){let b=n.sqr(D),x=n.mul(b,D);return n.add(n.add(x,n.mul(D,s.a)),s.b)}function S(D,b){let x=n.sqr(b),h=B(D);return n.eql(x,h)}if(!S(s.Gx,s.Gy))throw new Error("bad curve params: generator point");let R=n.mul(n.pow(s.a,Ce),Ko),q=n.mul(n.sqr(s.b),BigInt(27));if(n.is0(n.add(R,q)))throw new Error("bad curve params: a or b");function P(D,b,x=!1){if(!n.isValid(b)||x&&n.is0(b))throw new Error(`bad point coordinate ${D}`);return b}function K(D){if(!(D instanceof m))throw new Error("Weierstrass Point expected")}function F(D){if(!a||!a.basises)throw new Error("no endo");return Vo(D,a.basises,o.ORDER)}let tt=dn((D,b)=>{let{X:x,Y:h,Z:w}=D;if(n.eql(w,n.ONE))return{x,y:h};let v=D.is0();b==null&&(b=v?n.ONE:n.inv(w));let _=n.mul(x,b),L=n.mul(h,b),H=n.mul(w,b);if(v)return{x:n.ZERO,y:n.ZERO};if(!n.eql(H,n.ONE))throw new Error("invZ was invalid");return{x:_,y:L}}),Zt=dn(D=>{if(D.is0()){if(t.allowInfinityPoint&&!n.is0(D.Y))return;throw new Error("bad point: ZERO")}let{x:b,y:x}=D.toAffine();if(!n.isValid(b)||!n.isValid(x))throw new Error("bad point: x or y not field elements");if(!S(b,x))throw new Error("bad point: equation left != right");if(!D.isTorsionFree())throw new Error("bad point: not in prime-order subgroup");return!0});function Rt(D,b,x,h,w){return x=new m(n.mul(x.X,D),x.Y,x.Z),b=he(h,b),x=he(w,x),b.add(x)}class m{static BASE=new m(s.Gx,s.Gy,n.ONE);static ZERO=new m(n.ZERO,n.ONE,n.ZERO);static Fp=n;static Fn=o;X;Y;Z;constructor(b,x,h){this.X=P("x",b),this.Y=P("y",x,!0),this.Z=P("z",h),Object.freeze(this)}static CURVE(){return s}static fromAffine(b){let{x,y:h}=b||{};if(!b||!n.isValid(x)||!n.isValid(h))throw new Error("invalid affine point");if(b instanceof m)throw new Error("projective point not allowed");return n.is0(x)&&n.is0(h)?m.ZERO:new m(x,h,n.ONE)}static fromBytes(b){let x=m.fromAffine(g(G(b,void 0,"point")));return x.assertValidity(),x}static fromHex(b){return m.fromBytes(Gt(b))}get x(){return this.toAffine().x}get y(){return this.toAffine().y}precompute(b=8,x=!0){return gt.createCache(this,b),x||this.multiply(Ce),this}assertValidity(){Zt(this)}hasEvenY(){let{y:b}=this.toAffine();if(!n.isOdd)throw new Error("Field doesn't support isOdd");return!n.isOdd(b)}equals(b){K(b);let{X:x,Y:h,Z:w}=this,{X:v,Y:_,Z:L}=b,H=n.eql(n.mul(x,L),n.mul(v,w)),O=n.eql(n.mul(h,L),n.mul(_,w));return H&&O}negate(){return new m(this.X,n.neg(this.Y),this.Z)}double(){let{a:b,b:x}=s,h=n.mul(x,Ce),{X:w,Y:v,Z:_}=this,L=n.ZERO,H=n.ZERO,O=n.ZERO,T=n.mul(w,w),$=n.mul(v,v),M=n.mul(_,_),k=n.mul(w,v);return k=n.add(k,k),O=n.mul(w,_),O=n.add(O,O),L=n.mul(b,O),H=n.mul(h,M),H=n.add(L,H),L=n.sub($,H),H=n.add($,H),H=n.mul(L,H),L=n.mul(k,L),O=n.mul(h,O),M=n.mul(b,M),k=n.sub(T,M),k=n.mul(b,k),k=n.add(k,O),O=n.add(T,T),T=n.add(O,T),T=n.add(T,M),T=n.mul(T,k),H=n.add(H,T),M=n.mul(v,_),M=n.add(M,M),T=n.mul(M,k),L=n.sub(L,T),O=n.mul(M,$),O=n.add(O,O),O=n.add(O,O),new m(L,H,O)}add(b){K(b);let{X:x,Y:h,Z:w}=this,{X:v,Y:_,Z:L}=b,H=n.ZERO,O=n.ZERO,T=n.ZERO,$=s.a,M=n.mul(s.b,Ce),k=n.mul(x,v),W=n.mul(h,_),z=n.mul(w,L),Q=n.add(x,h),E=n.add(v,_);Q=n.mul(Q,E),E=n.add(k,W),Q=n.sub(Q,E),E=n.add(x,w);let y=n.add(v,L);return E=n.mul(E,y),y=n.add(k,z),E=n.sub(E,y),y=n.add(h,w),H=n.add(_,L),y=n.mul(y,H),H=n.add(W,z),y=n.sub(y,H),T=n.mul($,E),H=n.mul(M,z),T=n.add(H,T),H=n.sub(W,T),T=n.add(W,T),O=n.mul(H,T),W=n.add(k,k),W=n.add(W,k),z=n.mul($,z),E=n.mul(M,E),W=n.add(W,z),z=n.sub(k,z),z=n.mul($,z),E=n.add(E,z),k=n.mul(W,E),O=n.add(O,k),k=n.mul(y,E),H=n.mul(Q,H),H=n.sub(H,k),k=n.mul(Q,W),T=n.mul(y,T),T=n.add(T,k),new m(H,O,T)}subtract(b){return this.add(b.negate())}is0(){return this.equals(m.ZERO)}multiply(b){let{endo:x}=t;if(!o.isValidNot0(b))throw new Error("invalid scalar: out of range");let h,w,v=_=>gt.cached(this,_,L=>wn(m,L));if(x){let{k1neg:_,k1:L,k2neg:H,k2:O}=F(b),{p:T,f:$}=v(L),{p:M,f:k}=v(O);w=$.add(k),h=Rt(x.beta,T,M,_,H)}else{let{p:_,f:L}=v(b);h=_,w=L}return wn(m,[h,w])[0]}multiplyUnsafe(b){let{endo:x}=t,h=this;if(!o.isValid(b))throw new Error("invalid scalar: out of range");if(b===It||h.is0())return m.ZERO;if(b===re)return h;if(gt.hasCache(this))return this.multiply(b);if(x){let{k1neg:w,k1:v,k2neg:_,k2:L}=F(b),{p1:H,p2:O}=Rr(m,h,v,L);return Rt(x.beta,H,O,w,_)}else return gt.unsafe(h,b)}toAffine(b){return tt(this,b)}isTorsionFree(){let{isTorsionFree:b}=t;return i===re?!0:b?b(m,this):gt.unsafe(this,c).is0()}clearCofactor(){let{clearCofactor:b}=t;return i===re?this:b?b(m,this):this.multiplyUnsafe(i)}isSmallOrder(){return this.multiplyUnsafe(i).is0()}toBytes(b=!0){return ae(b,"isCompressed"),this.assertValidity(),l(m,this,b)}toHex(b=!0){return _t(this.toBytes(b))}toString(){return`<Point ${this.is0()?"ZERO":this.toHex()}>`}}let Pt=o.BITS,gt=new Ue(m,t.endo?Math.ceil(Pt/2):Pt);return m.BASE.precompute(8),m}function Dr(e){return Uint8Array.of(e?2:3)}function qr(e,t){return{secretKey:t.BYTES,publicKey:1+e.BYTES,publicKeyUncompressed:1+2*e.BYTES,publicKeyHasPrefix:!0,signature:2*t.BYTES}}function jo(e,t={}){let{Fn:r}=e,n=t.randomBytes||Qt,o=Object.assign(qr(e.Fp,r),{seed:xn(r.ORDER)});function s(l){try{let g=r.fromBytes(l);return r.isValidNot0(g)}catch{return!1}}function i(l,g){let{publicKey:B,publicKeyUncompressed:S}=o;try{let R=l.length;return g===!0&&R!==B||g===!1&&R!==S?!1:!!e.fromBytes(l)}catch{return!1}}function c(l=n(o.seed)){return bn(G(l,o.seed,"seed"),r.ORDER)}function a(l,g=!0){return e.BASE.multiply(r.fromBytes(l)).toBytes(g)}function f(l){let{secretKey:g,publicKey:B,publicKeyUncompressed:S}=o;if(!ie(l)||"_lengths"in r&&r._lengths||g===B)return;let R=G(l,void 0,"key").length;return R===B||R===S}function u(l,g,B=!0){if(f(l)===!0)throw new Error("first arg must be private key");if(f(g)===!1)throw new Error("second arg must be public key");let S=r.fromBytes(l);return e.fromBytes(g).multiply(S).toBytes(B)}let d={isValidSecretKey:s,isValidPublicKey:i,randomSecretKey:c},p=Ur(c,a);return Object.freeze({getPublicKey:a,getSharedSecret:u,keygen:p,Point:e,utils:d,lengths:o})}function Mr(e,t,r={}){ve(t),ue(r,{},{hmac:"function",lowS:"boolean",randomBytes:"function",bits2int:"function",bits2int_modN:"function"}),r=Object.assign({},r);let n=r.randomBytes||Qt,o=r.hmac||((x,h)=>mn(t,x,h)),{Fp:s,Fn:i}=e,{ORDER:c,BITS:a}=i,{keygen:f,getPublicKey:u,getSharedSecret:d,utils:p,lengths:l}=jo(e,r),g={prehash:!0,lowS:typeof r.lowS=="boolean"?r.lowS:!0,format:"compact",extraEntropy:!1},B=c*Cr<s.ORDER;function S(x){let h=c>>re;return x>h}function R(x,h){if(!i.isValidNot0(h))throw new Error(`invalid signature ${x}: out of range 1..Point.Fn.ORDER`);return h}function q(){if(B)throw new Error('"recovered" sig type is not supported for cofactor >2 curves')}function P(x,h){Bn(h);let w=l.signature,v=h==="compact"?w:h==="recovered"?w+1:void 0;return G(x,v)}class K{r;s;recovery;constructor(h,w,v){if(this.r=R("r",h),this.s=R("s",w),v!=null){if(q(),![0,1,2,3].includes(v))throw new Error("invalid recovery id");this.recovery=v}Object.freeze(this)}static fromBytes(h,w=g.format){P(h,w);let v;if(w==="der"){let{r:O,s:T}=Dt.toSig(G(h));return new K(O,T)}w==="recovered"&&(v=h[0],w="compact",h=h.subarray(1));let _=l.signature/2,L=h.subarray(0,_),H=h.subarray(_,_*2);return new K(i.fromBytes(L),i.fromBytes(H),v)}static fromHex(h,w){return this.fromBytes(Gt(h),w)}assertRecovery(){let{recovery:h}=this;if(h==null)throw new Error("invalid recovery id: must be present");return h}addRecoveryBit(h){return new K(this.r,this.s,h)}recoverPublicKey(h){let{r:w,s:v}=this,_=this.assertRecovery(),L=_===2||_===3?w+c:w;if(!s.isValid(L))throw new Error("invalid recovery id: sig.r+curve.n != R.x");let H=s.toBytes(L),O=e.fromBytes(pt(Dr((_&1)===0),H)),T=i.inv(L),$=tt(G(h,void 0,"msgHash")),M=i.create(-$*T),k=i.create(v*T),W=e.BASE.multiplyUnsafe(M).add(O.multiplyUnsafe(k));if(W.is0())throw new Error("invalid recovery: point at infinify");return W.assertValidity(),W}hasHighS(){return S(this.s)}toBytes(h=g.format){if(Bn(h),h==="der")return Gt(Dt.hexFromSig(this));let{r:w,s:v}=this,_=i.toBytes(w),L=i.toBytes(v);return h==="recovered"?(q(),pt(Uint8Array.of(this.assertRecovery()),_,L)):pt(_,L)}toHex(h){return _t(this.toBytes(h))}}let F=r.bits2int||function(h){if(h.length>8192)throw new Error("input is too large");let w=te(h),v=h.length*8-a;return v>0?w>>BigInt(v):w},tt=r.bits2int_modN||function(h){return i.create(F(h))},Zt=de(a);function Rt(x){return xr("num < 2^"+a,x,It,Zt),i.toBytes(x)}function m(x,h){return G(x,void 0,"message"),h?G(t(x),void 0,"prehashed message"):x}function Pt(x,h,w){let{lowS:v,prehash:_,extraEntropy:L}=En(w,g);x=m(x,_);let H=tt(x),O=i.fromBytes(h);if(!i.isValidNot0(O))throw new Error("invalid private key");let T=[Rt(O),Rt(H)];if(L!=null&&L!==!1){let W=L===!0?n(l.secretKey):L;T.push(G(W,void 0,"extraEntropy"))}let $=pt(...T),M=H;function k(W){let z=F(W);if(!i.isValidNot0(z))return;let Q=i.inv(z),E=e.BASE.multiply(z).toAffine(),y=i.create(E.x);if(y===It)return;let I=i.create(Q*i.create(M+y*O));if(I===It)return;let A=(E.x===y?0:2)|Number(E.y&re),U=I;return v&&S(I)&&(U=i.neg(I),A^=1),new K(y,U,B?void 0:A)}return{seed:$,k2sig:k}}function gt(x,h,w={}){let{seed:v,k2sig:_}=Pt(x,h,w);return br(t.outputLen,i.BYTES,o)(v,_).toBytes(w.format)}function D(x,h,w,v={}){let{lowS:_,prehash:L,format:H}=En(v,g);if(w=G(w,void 0,"publicKey"),h=m(h,L),!ie(x)){let O=x instanceof K?", use sig.toBytes()":"";throw new Error("verify expects Uint8Array signature"+O)}P(x,H);try{let O=K.fromBytes(x,H),T=e.fromBytes(w);if(_&&O.hasHighS())return!1;let{r:$,s:M}=O,k=tt(h),W=i.inv(M),z=i.create(k*W),Q=i.create($*W),E=e.BASE.multiplyUnsafe(z).add(T.multiplyUnsafe(Q));return E.is0()?!1:i.create(E.x)===$}catch{return!1}}function b(x,h,w={}){let{prehash:v}=En(w,g);return h=m(h,v),K.fromBytes(x,"recovered").recoverPublicKey(h).toBytes()}return Object.freeze({keygen:f,getPublicKey:u,getSharedSecret:d,utils:p,lengths:l,Point:e,sign:gt,verify:D,recoverPublicKey:b,Signature:K,hash:t})}var Hn={p:BigInt("0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffefffffc2f"),n:BigInt("0xfffffffffffffffffffffffffffffffebaaedce6af48a03bbfd25e8cd0364141"),h:BigInt(1),a:BigInt(0),b:BigInt(7),Gx:BigInt("0x79be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798"),Gy:BigInt("0x483ada7726a3c4655da4fbfc0e1108a8fd17b448a68554199c47d08ffb10d4b8")},Go={beta:BigInt("0x7ae96a2b657c07106e64479eac3434e99cf0497512f58995c1396c28719501ee"),basises:[[BigInt("0x3086d221a7d46bcde86c90e49284eb15"),-BigInt("0xe4437ed6010e88286f547fa90abfe4c3")],[BigInt("0x114ca50f7a8e2f3f657c1108d9d44cfd8"),BigInt("0x3086d221a7d46bcde86c90e49284eb15")]]};var Vr=BigInt(2);function $o(e){let t=Hn.p,r=BigInt(3),n=BigInt(6),o=BigInt(11),s=BigInt(22),i=BigInt(23),c=BigInt(44),a=BigInt(88),f=e*e*e%t,u=f*f*e%t,d=dt(u,r,t)*u%t,p=dt(d,r,t)*u%t,l=dt(p,Vr,t)*f%t,g=dt(l,o,t)*l%t,B=dt(g,s,t)*g%t,S=dt(B,c,t)*B%t,R=dt(S,a,t)*S%t,q=dt(R,c,t)*B%t,P=dt(q,r,t)*u%t,K=dt(P,i,t)*g%t,F=dt(K,n,t)*f%t,tt=dt(F,Vr,t);if(!Sn.eql(Sn.sqr(tt),e))throw new Error("Cannot find square root");return tt}var Sn=ee(Hn.p,{sqrt:$o}),Wo=Nr(Hn,{Fp:Sn,endo:Go}),Kr=Mr(Wo,Oe);var Zo=Uint8Array.from([7,4,13,1,10,6,15,3,12,0,9,5,2,14,11,8]),Gr=Uint8Array.from(new Array(16).fill(0).map((e,t)=>t)),Po=Gr.map(e=>(9*e+5)%16),$r=(()=>{let r=[[Gr],[Po]];for(let n=0;n<4;n++)for(let o of r)o.push(o[n].map(s=>Zo[s]));return r})(),Wr=$r[0],Zr=$r[1],Pr=[[11,14,15,12,5,8,7,9,11,13,14,15,6,7,9,8],[12,13,11,15,6,9,9,7,12,15,11,13,7,8,7,7],[13,15,14,11,7,7,6,8,13,14,13,12,5,5,6,9],[14,11,12,14,8,6,5,5,15,12,15,14,9,9,8,6],[15,12,13,13,9,5,8,6,14,11,12,11,8,6,5,5]].map(e=>Uint8Array.from(e)),Fo=Wr.map((e,t)=>e.map(r=>Pr[t][r])),Yo=Zr.map((e,t)=>e.map(r=>Pr[t][r])),Xo=Uint32Array.from([0,1518500249,1859775393,2400959708,2840853838]),zo=Uint32Array.from([1352829926,1548603684,1836072691,2053994217,0]);function jr(e,t,r,n){return e===0?t^r^n:e===1?t&r|~t&n:e===2?(t|~r)^n:e===3?t&n|r&~n:t^(r|~n)}var Ne=new Uint32Array(16),vn=class extends Jt{h0=1732584193;h1=-271733879;h2=-1732584194;h3=271733878;h4=-1009589776;constructor(){super(64,20,8,!0)}get(){let{h0:t,h1:r,h2:n,h3:o,h4:s}=this;return[t,r,n,o,s]}set(t,r,n,o,s){this.h0=t|0,this.h1=r|0,this.h2=n|0,this.h3=o|0,this.h4=s|0}process(t,r){for(let l=0;l<16;l++,r+=4)Ne[l]=t.getUint32(r,!0);let n=this.h0|0,o=n,s=this.h1|0,i=s,c=this.h2|0,a=c,f=this.h3|0,u=f,d=this.h4|0,p=d;for(let l=0;l<5;l++){let g=4-l,B=Xo[l],S=zo[l],R=Wr[l],q=Zr[l],P=Fo[l],K=Yo[l];for(let F=0;F<16;F++){let tt=ce(n+jr(l,s,c,f)+Ne[R[F]]+B,P[F])+d|0;n=d,d=f,f=ce(c,10)|0,c=s,s=tt}for(let F=0;F<16;F++){let tt=ce(o+jr(g,i,a,u)+Ne[q[F]]+S,K[F])+p|0;o=p,p=u,u=ce(a,10)|0,a=i,i=tt}}this.set(this.h1+c+u|0,this.h2+f+p|0,this.h3+d+o|0,this.h4+n+i|0,this.h0+s+a|0)}roundClean(){Et(Ne)}destroy(){this.destroyed=!0,Et(this.buffer),this.set(0,0,0,0,0)}},Fr=_e(()=>new vn);function Qr(e){return e instanceof Uint8Array||ArrayBuffer.isView(e)&&e.constructor.name==="Uint8Array"}function Jr(e,t){return Array.isArray(t)?t.length===0?!0:e?t.every(r=>typeof r=="string"):t.every(r=>Number.isSafeInteger(r)):!1}function Qo(e){if(typeof e!="function")throw new Error("function expected");return!0}function xe(e,t){if(typeof t!="string")throw new Error(`${e}: string expected`);return!0}function to(e){if(!Number.isSafeInteger(e))throw new Error(`invalid integer: ${e}`)}function Ln(e){if(!Array.isArray(e))throw new Error("array expected")}function eo(e,t){if(!Jr(!0,t))throw new Error(`${e}: array of strings expected`)}function no(e,t){if(!Jr(!1,t))throw new Error(`${e}: array of numbers expected`)}function Jo(...e){let t=s=>s,r=(s,i)=>c=>s(i(c)),n=e.map(s=>s.encode).reduceRight(r,t),o=e.map(s=>s.decode).reduce(r,t);return{encode:n,decode:o}}function ts(e){let t=typeof e=="string"?e.split(""):e,r=t.length;eo("alphabet",t);let n=new Map(t.map((o,s)=>[o,s]));return{encode:o=>(Ln(o),o.map(s=>{if(!Number.isSafeInteger(s)||s<0||s>=r)throw new Error(`alphabet.encode: digit index outside alphabet "${s}". Allowed: ${e}`);return t[s]})),decode:o=>(Ln(o),o.map(s=>{xe("alphabet.decode",s);let i=n.get(s);if(i===void 0)throw new Error(`Unknown letter: "${s}". Allowed: ${e}`);return i}))}}function es(e=""){return xe("join",e),{encode:t=>(eo("join.decode",t),t.join(e)),decode:t=>(xe("join.decode",t),t.split(e))}}var ro=(e,t)=>t===0?e:ro(t,e%t),qe=(e,t)=>e+(t-ro(e,t)),De=(()=>{let e=[];for(let t=0;t<40;t++)e.push(2**t);return e})();function _n(e,t,r,n){if(Ln(e),t<=0||t>32)throw new Error(`convertRadix2: wrong from=${t}`);if(r<=0||r>32)throw new Error(`convertRadix2: wrong to=${r}`);if(qe(t,r)>32)throw new Error(`convertRadix2: carry overflow from=${t} to=${r} carryBits=${qe(t,r)}`);let o=0,s=0,i=De[t],c=De[r]-1,a=[];for(let f of e){if(to(f),f>=i)throw new Error(`convertRadix2: invalid data word=${f} from=${t}`);if(o=o<<t|f,s+t>32)throw new Error(`convertRadix2: carry overflow pos=${s} from=${t}`);for(s+=t;s>=r;s-=r)a.push((o>>s-r&c)>>>0);let u=De[s];if(u===void 0)throw new Error("invalid carry");o&=u-1}if(o=o<<r-s&c,!n&&s>=t)throw new Error("Excess padding");if(!n&&o>0)throw new Error(`Non-zero padding: ${o}`);return n&&s>0&&a.push(o>>>0),a}function ns(e,t=!1){if(to(e),e<=0||e>32)throw new Error("radix2: bits should be in (0..32]");if(qe(8,e)>32||qe(e,8)>32)throw new Error("radix2: carry overflow");return{encode:r=>{if(!Qr(r))throw new Error("radix2.encode input should be Uint8Array");return _n(Array.from(r),8,e,!t)},decode:r=>(no("radix2.decode",r),Uint8Array.from(_n(r,e,8,t)))}}function Yr(e){return Qo(e),function(...t){try{return e.apply(null,t)}catch{}}}var On=Jo(ts("qpzry9x8gf2tvdw0s3jn54khce6mua7l"),es("")),Xr=[996825010,642813549,513874426,1027748829,705979059];function le(e){let t=e>>25,r=(e&33554431)<<5;for(let n=0;n<Xr.length;n++)(t>>n&1)===1&&(r^=Xr[n]);return r}function zr(e,t,r=1){let n=e.length,o=1;for(let s=0;s<n;s++){let i=e.charCodeAt(s);if(i<33||i>126)throw new Error(`Invalid prefix (${e})`);o=le(o)^i>>5}o=le(o);for(let s=0;s<n;s++)o=le(o)^e.charCodeAt(s)&31;for(let s of t)o=le(o)^s;for(let s=0;s<6;s++)o=le(o);return o^=r,On.encode(_n([o%De[30]],30,5,!1))}function rs(e){let t=e==="bech32"?1:734539939,r=ns(5),n=r.decode,o=r.encode,s=Yr(n);function i(d,p,l=90){xe("bech32.encode prefix",d),Qr(p)&&(p=Array.from(p)),no("bech32.encode",p);let g=d.length;if(g===0)throw new TypeError(`Invalid prefix length ${g}`);let B=g+7+p.length;if(l!==!1&&B>l)throw new TypeError(`Length ${B} exceeds limit ${l}`);let S=d.toLowerCase(),R=zr(S,p,t);return`${S}1${On.encode(p)}${R}`}function c(d,p=90){xe("bech32.decode input",d);let l=d.length;if(l<8||p!==!1&&l>p)throw new TypeError(`invalid string length: ${l} (${d}). Expected (8..${p})`);let g=d.toLowerCase();if(d!==g&&d!==d.toUpperCase())throw new Error("String must be lowercase or uppercase");let B=g.lastIndexOf("1");if(B===0||B===-1)throw new Error('Letter "1" must be present between prefix and data only');let S=g.slice(0,B),R=g.slice(B+1);if(R.length<6)throw new Error("Data must be at least 6 characters long");let q=On.decode(R).slice(0,-6),P=zr(S,q,t);if(!R.endsWith(P))throw new Error(`Invalid checksum in ${d}: expected "${P}"`);return{prefix:S,words:q}}let a=Yr(c);function f(d){let{prefix:p,words:l}=c(d,!1);return{prefix:p,words:l,bytes:n(l)}}function u(d,p){return i(d,o(p))}return{encode:i,decode:c,encodeFromBytes:u,decodeToBytes:f,decodeUnsafe:a,fromWords:n,fromWordsUnsafe:s,toWords:o}}var In=rs("bech32");globalThis.XC={sha2:ir,shake:sr,secp256k1:Kr,sha256:Oe,ripemd160:Fr,randomBytes:Qt,hex:_t,utf8:dr,segwit(e,t){return In.encode(e,[0,...In.toWords(t)])}};})();
+/*! Bundled license information:
+
+@noble/post-quantum/utils.js:
+@noble/post-quantum/slh-dsa.js:
+  (*! noble-post-quantum - MIT License (c) 2024 Paul Miller (paulmillr.com) *)
+
+@noble/hashes/utils.js:
+  (*! noble-hashes - MIT License (c) 2022 Paul Miller (paulmillr.com) *)
+
+@noble/curves/utils.js:
+@noble/curves/abstract/modular.js:
+@noble/curves/abstract/curve.js:
+@noble/curves/abstract/weierstrass.js:
+@noble/curves/secp256k1.js:
+  (*! noble-curves - MIT License (c) 2022 Paul Miller (paulmillr.com) *)
+
+@scure/base/index.js:
+  (*! scure-base - MIT License (c) 2022 Paul Miller (paulmillr.com) *)
+*/
+</script>
+<script>
+(() => {
+"use strict";
+const X = window.XC;
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const frame = () => new Promise(r => requestAnimationFrame(() => setTimeout(r, 0)));
+const BTC = 100000000;
+const fmt = sats => (sats / BTC).toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 8 });
+const short = (s, a = 10, b = 8) => s.length > a + b + 3 ? s.slice(0, a) + "…" + s.slice(-b) : s;
+const now = () => new Date().toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+const nowSec = () => Math.floor(Date.now() / 1000);
+const PAY = 10 * BTC;
+const START = 500 * BTC;
+const FEE = 3400;
+const FEE_CAP = 20000;
+const MIN_PER_KEY = 9;
+const BLOCK_MIN = 10;
+
+/* Demo strength: the browser grinds for real, at reduced difficulty. */
+const DEMO = { rounds: 10, H: 90 };
+/* Production strength (EternaX analysis of the mined script shape: ten rounds over 90 commitments). */
+const STRENGTH = {
+  std:  { label: "Standard",   bits: 80.2, owner: 40.5, desc: "10 rounds, 4 of them 58 bytes", ownerTime: "about 6 minutes on one modern GPU" },
+  high: { label: "High value", bits: 88.2, owner: 48.0, desc: "10 rounds, 5 of them 58 bytes", ownerTime: "about 2 hours on eight modern GPUs" },
+};
+/* Thief resources, in puzzle tries per second (EternaX attack-cost estimates). */
+const ATTACKERS = [
+  { id: "qc",   label: "1 quantum computer",          rate: 1.6e3,           note: "Grover's algorithm under the most favourable published assumptions: about 1,600 tries a second." },
+  { id: "gpu",  label: "+ 1 million GPUs",            rate: 1.6e3 + 4.4e15,  note: "One million RTX 4090-class GPUs at about 4.4 billion tries a second each." },
+  { id: "farm", label: "+ chips as large as Bitcoin mining", rate: 1.6e3 + 4.4e15 + 3.9e20, note: "Purpose-built SHA-256 chips with the throughput of the entire Bitcoin network. No such chips exist: today's miners are hard-wired to block headers and cannot run this search." },
+];
+
+/* ---------- People (fictional) ---------- */
+const REQUESTER = { name: "Amara Osei", role: "Treasury Operations, requests payments" };
+const PEOPLE = [
+  { id: "lena",   name: "Lena Fischer",  role: "Chief Risk Officer",      fam: "sha2" },
+  { id: "rohan",  name: "Rohan Iyer",    role: "Head of Digital Assets",  fam: "sha2", away: true },
+  { id: "claire", name: "Claire Dubois", role: "Chief Operating Officer", fam: "sha2" },
+  { id: "marcus", name: "Marcus Hale",   role: "Chief Financial Officer", fam: "shake" },
+  { id: "yuki",   name: "Yuki Tanaka",   role: "Head of Custody",         fam: "shake", away: true },
+];
+const FAM = { sha2: { label: "SHA2", alg: () => X.sha2 }, shake: { label: "SHAKE", alg: () => X.shake } };
+
+/* ---------- State ---------- */
+const S = {
+  scene: "bunker", busy: false, created: false, creating: null,
+  approvers: {}, vaults: [], cur: -1, ordinary: null, hsm: {},
+  attack: null, tries: {}, race: { strength: "std", attacker: "gpu", phase: "idle", min: 0, ran: false },
+  spend: null, drill: { step: 0, res: {} }, audience: "bank", rollout: false, log: [], breach: null,
+};
+const curVault = () => S.vaults[S.cur];
+const vaultByName = n => S.vaults.find(v => v.name === n);
+function log(text, cls = "") { S.log.unshift({ t: now(), text, cls }); }
+
+/* ---------- Lock arithmetic: real secp256k1 and hashes, on demo keys ---------- */
+const P = X.secp256k1.Point;
+const N = P.CURVE().n;
+const mod = a => { const r = a % N; return r < 0n ? r + N : r; };
+function inv(a) { let t = 0n, nt = 1n, r = N, nr = mod(a); while (nr) { const q = r / nr; [t, nt] = [nt, t - q * nt]; [r, nr] = [nr, r - q * nr]; } return mod(t); }
+const HALF = (N + 1n) / 2n;                       /* the nonce k = 1/2 */
+const RH = mod(P.BASE.multiply(HALF).x);          /* r of every puzzle signature: 21 bytes */
+const RH_INV = inv(RH);
+const big = b => BigInt("0x" + (X.hex(b) || "0"));
+function b32(v) { const h = v.toString(16).padStart(64, "0"); const o = new Uint8Array(32); for (let i = 0; i < 32; i++) o[i] = parseInt(h.substr(i * 2, 2), 16); return o; }
+function cat(...a) { const n = a.reduce((x, y) => x + y.length, 0); const o = new Uint8Array(n); let p = 0; for (const x of a) { o.set(x, p); p += x.length; } return o; }
+const lowS = t => t > N / 2n ? N - t : t;
+function intBytes(v) { let h = v.toString(16); if (h.length % 2) h = "0" + h; const o = []; for (let i = 0; i < h.length; i += 2) o.push(parseInt(h.substr(i, 2), 16)); if (o[0] & 0x80) o.unshift(0); return o; }
+function der(r, s) { const R = intBytes(r), Sb = intBytes(s); return Uint8Array.from([0x30, 4 + R.length + Sb.length, 2, R.length, ...R, 2, Sb.length, ...Sb, 1]); }
+const LO = 1n << 240n, HI = 1n << 247n;
+const is59 = t => { const x = lowS(t); return x >= LO && x < HI; };   /* DER length 59 with sighash byte */
+const compact = (r, s) => cat(b32(r), b32(s));
+const hash160 = b => X.ripemd160(X.sha256(b));
+const ecVerify = (r, s, z, pk) => X.secp256k1.verify(compact(r, s), b32(z), pk, { prehash: false });
+const Q = (() => { const q = Number((HI - LO) * 1000000n / (N / 2n)) / 1e6; return q; })();
+function demoWork() {
+  const q = 2 * Q;                                 /* each value can be opened with either sign */
+  let owner = 0;
+  for (let k = 0; k < DEMO.rounds; k++) owner -= Math.log2(1 - Math.pow(1 - q, DEMO.H - k));
+  let fact = 0; for (let k = 2; k <= DEMO.rounds; k++) fact += Math.log2(k);
+  return { owner, thief: -DEMO.rounds * Math.log2(q) - fact };
+}
+const DW = demoWork();
+
+/* The 90 one-time values come from one 32-byte secret. */
+function secretsFrom(seed) {
+  const out = [];
+  for (let i = 0; i < DEMO.H; i++) { let s = mod(big(X.sha256(cat(seed, Uint8Array.of(i))))); if (s === 0n) s = 1n; out.push(lowS(s)); }
+  return out;
+}
+/* A transaction digest per OP_CODESEPARATOR position (in production, BIP-143 signature hashes). */
+function zAt(tx, k) { return mod(big(X.sha256(X.sha256(X.utf8(JSON.stringify([tx.in, tx.out, tx.fee, tx.seq, tx.lt, k])))))); }
+
+function newApproverKey(person, version = 1) {
+  const kp = FAM[person.fam].alg().keygen();
+  return { id: person.id + "#" + version, person: person.id, fam: person.fam, pk: kp.publicKey, sk: kp.secretKey };
+}
+function makeVault(name, approverIds) {
+  const seed = X.randomBytes(32);
+  const s = secretsFrom(seed);
+  const commits = s.map(v => hash160(der(RH, v)));
+  const fsk = X.secp256k1.utils.randomSecretKey();
+  const fpk = X.secp256k1.getPublicKey(fsk, true);
+  const script = cat(...commits.map(h => cat(Uint8Array.of(0x14), h)), Uint8Array.of(0x21), fpk, Uint8Array.of(0xac));
+  const hash = X.sha256(script);
+  S.hsm[name] = { seed, finalSk: fsk };            /* inside the simulated HSM */
+  return { name, label: "Vault " + name, commits, finalPk: fpk, hash: X.hex(hash), addr: X.segwit("tb", hash),
+    sealId: X.hex(X.sha256(cat(X.utf8("sealed"), seed))).slice(0, 24), approvers: approverIds.slice(),
+    bal: 0, state: "empty", opened: [] };
+}
+function p2wpkh() {
+  const sk = X.secp256k1.utils.randomSecretKey();
+  const pk = X.secp256k1.getPublicKey(sk, true);
+  return { sk, pk, addr: X.segwit("tb", X.ripemd160(X.sha256(pk))) };
+}
+
+/* Owner's grind: vary nLockTime until every round has an unused committed value whose second signature is 59 bytes. */
+async function grind(tx0, s, onTick) {
+  const t0 = performance.now(); let tries = 0;
+  for (let lt = 500000000; ; lt++) {
+    const tx = Object.assign({}, tx0, { lt }); tries++;
+    const zs = [zAt(tx, 0), zAt(tx, 1)];
+    const used = new Set(), order = []; let ok = true;
+    for (let k = 0; k < DEMO.rounds; k++) {
+      if (zs.length < k + 2) zs.push(zAt(tx, k + 1));
+      const d = mod(2n * (zs[k + 1] - zs[k]));
+      const pick = fit(s, used, d);
+      if (!pick) { ok = false; break; }
+      used.add(pick.i); order.push(pick);
+    }
+    if (ok) return { tx, order, zs, tries, ms: performance.now() - t0 };
+    if (tries % 250 === 0) { onTick(tries, performance.now() - t0); await frame(); }
+  }
+}
+/* First unused committed value that solves a round, with either sign: T = ±s + 2(z2 − z1). */
+function fit(s, used, d) {
+  for (let i = 0; i < s.length; i++) {
+    if (used.has(i)) continue;
+    if (is59(mod(s[i] + d))) return { i, e: 1n };
+    if (is59(mod(d - s[i]))) return { i, e: -1n };
+  }
+  return null;
+}
+/* The witness for each round: the opened value C, the two keys it implies, and the short second signature T. */
+function buildWitness(s, order, zs) {
+  return order.map(({ i, e }, k) => {
+    const z1 = zs[k], z2 = zs[k + 1], si = s[i];
+    const a = mod((e * si * HALF - z1) * RH_INV), b = mod((-e * si * HALF - z2) * RH_INV);
+    const t = lowS(mod(e * si + 2n * (z2 - z1)));
+    return { idx: i, Cs: si, Ts: t, A: P.BASE.multiply(a).toBytes(true), B: P.BASE.multiply(b).toBytes(true), C: der(RH, si), Tlen: der(RH, t).length };
+  });
+}
+/* What every Bitcoin node checks: the script's rules, run on this transaction. */
+function checkSpend(vault, tx, wit, finalSig) {
+  const t0 = performance.now();
+  const zs = []; for (let k = 0; k <= wit.length; k++) zs.push(zAt(tx, k));
+  const used = new Set(); let ec = 0;
+  const fail = why => ({ ok: false, why, ms: performance.now() - t0 });
+  for (let k = 0; k < wit.length; k++) {
+    const w = wit[k];
+    const h = X.hex(hash160(w.C));
+    const j = vault.commits.findIndex(c => X.hex(c) === h);
+    if (j < 0 || used.has(j)) return fail(`round ${k + 1}: the opened value is not an unused commitment of this vault`);
+    used.add(j);
+    if (w.Tlen !== 59) return fail(`round ${k + 1}: the second signature is ${w.Tlen} bytes, the script requires 59`);
+    const ok = ecVerify(RH, w.Cs, zs[k], w.A) && ecVerify(RH, w.Cs, zs[k + 1], w.B) && ecVerify(RH, w.Ts, zs[k + 1], w.A) && ecVerify(RH, w.Ts, zs[k], w.B);
+    ec += 4;
+    if (!ok) return fail(`round ${k + 1}: the puzzle signatures were made for a different transaction`);
+  }
+  ec++;
+  if (!X.secp256k1.verify(finalSig, b32(zs[wit.length]), vault.finalPk, { prehash: false })) return fail("the final signature does not match");
+  return { ok: true, rounds: wit.length, ec, ms: performance.now() - t0 };
+}
+
+/* ---------- Approvals and the simulated HSM ---------- */
+function tokenFor(op, vault, payload, time) { return X.utf8(JSON.stringify({ op, v: vault.addr, p: payload, t: time })); }
+function approve(key, op, vault, payload, time = nowSec()) {
+  const token = tokenFor(op, vault, payload, time);
+  return { approver: key.id, token, sig: FAM[key.fam].alg().sign(token, key.sk) };
+}
+/* The checks an approval policy on the HSM enforces before it releases the vault secret or signs. */
+function hsmCheck(vault, op, payload, approvals, quorum = 3) {
+  const t0 = performance.now(); const seen = new Set(); let valid = 0;
+  const no = why => ({ ok: false, why, ms: performance.now() - t0 });
+  for (const a of approvals) {
+    const key = S.approvers[a.approver];
+    if (!key || !vault.approvers.includes(a.approver)) return no("approver is not in this vault's policy");
+    let tok; try { tok = JSON.parse(new TextDecoder().decode(a.token)); } catch (e) { return no("approval token unreadable"); }
+    if (tok.op !== op) return no("approval is for a different operation");
+    if (tok.v !== vault.addr) return no("approval is for a different vault");
+    if (tok.p !== payload) return no(op === "sign" ? "approval is for a different transaction" : "approval is for a different sealed secret");
+    if (Math.abs(nowSec() - tok.t) > 300) return no("approval has expired");
+    if (!FAM[key.fam].alg().verify(a.sig, a.token, key.pk)) return no("SLH-DSA signature invalid");
+    if (seen.has(key.person)) return no("the same officer approved twice");
+    seen.add(key.person); valid++;
+  }
+  if (valid < quorum) return no(`approvals insufficient (${valid} of ${quorum})`);
+  return { ok: true, valid, ms: performance.now() - t0 };
+}
+
+
+/* ================= Demo v3: live diagram, one payment, attack cards ================= */
+const BY = {
+  hash: `<span class="pill hash">Hash maths</span>`, btc: `<span class="pill">Bitcoin's rules</span>`,
+  hsm: `<span class="pill hsm">Your HSM</span>`, apps: `<span class="pill">Officers' apps</span>`,
+  ops: `<span class="pill amber">Bank operations</span>`, gov: `<span class="pill">Bank governance</span>`,
+};
+const D = { ready: false, busy: false, step: false, pay: null, atk: {}, rot: null, gate: null };
+const OFFICERS = ["lena", "claire", "marcus"];
+const initials = n => n.split(" ").map(w => w[0]).join("");
+const nf = n => Math.round(n).toLocaleString("en-US");
+const ms = x => x < 1000 ? `${Math.max(1, Math.round(x))} ms` : `${(x / 1000).toFixed(1)} s`;
+const pow2 = b => `2<sup>${b}</sup>`;
+const hx = (b, a = 10, z = 8) => short(typeof b === "string" ? b : X.hex(b), a, z);
+const status = html => { const e = $("#sysSt"); if (e) e.innerHTML = html; const m = $("#mst"); if (m) m.innerHTML = html; const l = $("#live"); if (l) l.textContent = e ? e.textContent : ""; };
+const W = r => esc(r.why.replace(/approvals insufficient \((\d+) of (\d+)\)/, "only $1 of the $2 required approvals"));
+
+/* ---------- Diagram helpers ---------- */
+function nodeState(id, cls, hold = 1600) {
+  const n = $("#n-" + id); if (!n) return;
+  n.classList.remove("on", "ok", "bad", "warn", "shake");
+  void n.offsetWidth;
+  if (cls) n.classList.add(...cls.split(" "));
+  if (hold && cls) { clearTimeout(n._t); n._t = setTimeout(() => n.classList.remove("on", "ok", "bad", "warn", "shake"), hold); }
+}
+function link(i, cls, hold = 1100) {
+  const l = $("#lk-" + i); if (!l) return;
+  l.classList.remove("live", "cut"); void l.offsetWidth;
+  if (cls) { l.classList.add(cls); clearTimeout(l._t); l._t = setTimeout(() => l.classList.remove("live", "cut"), hold); }
+}
+function chainState(cls, hold = 1600) {
+  const c = $("#chain"); if (!c) return;
+  c.classList.remove("ok", "bad"); void c.offsetWidth;
+  if (cls) { c.classList.add(cls); clearTimeout(c._t); c._t = setTimeout(() => c.classList.remove("ok", "bad"), hold); }
+}
+const setT = (id, html) => { const e = $("#" + id); if (e) e.innerHTML = html; };
+function av(pid, cls) { const a = $("#av-" + pid); if (!a) return; a.classList.remove("sig", "bad"); if (cls) a.classList.add(cls); }
+function resetAvs() { PEOPLE.forEach(p => av(p.id, null)); }
+function paintChain() {
+  const v = curVault(); if (!v) return;
+  setT("ch-name", `${esc(v.label)}`);
+  setT("ch-addr", esc(v.addr));
+  setT("ch-bal", `<b>${fmt(v.bal)} BTC</b>`);
+  setT("ch-keys", `Public keys on-chain: <span class="keys0">0</span>`);
+  setT("hsm-secret", S.hsm[v.name] ? "sealed" : "destroyed");
+  setT("hsm-key", S.hsm[v.name] ? "inside, never leaves" : "destroyed");
+}
+
+/* ---------- Setup: five officers, Vault A ---------- */
+async function setup() {
+  status("Setting up: five officers make their SLH-DSA approval keys in this browser…");
+  nodeState("officers", "on", 0);
+  for (const p of PEOPLE) { const k = newApproverKey(p); S.approvers[k.id] = k; p.key = k.id; await frame(); }
+  nodeState("officers", null);
+  status("Sealing Vault A's one-time secret in the HSM and building its 90 hash commitments…");
+  nodeState("hsm", "on", 0); await frame();
+  const v = makeVault("A", PEOPLE.map(p => p.key));
+  v.bal = START; v.state = "hidden"; S.vaults.push(v); S.cur = 0;
+  nodeState("hsm", "ok"); chainState("ok");
+  paintChain();
+  D.ready = true;
+  document.querySelectorAll("[data-need=ready]").forEach(b => b.disabled = false);
+  status(`<b>Ready.</b> Vault A holds 500 BTC. Bitcoin sees only a script hash: no public key, nothing to attack.`);
+}
+
+/* ---------- Step-by-step gate ---------- */
+function gate() {
+  if (!D.step) return sleep(650);
+  const b = $("#nextBtn"); b.hidden = false; b.focus();
+  return new Promise(r => { D.gate = () => { D.gate = null; b.hidden = true; r(); }; });
+}
+function stp(i, state, res) {
+  const li = $("#s" + i); if (!li) return;
+  li.classList.remove("act", "done", "fail"); if (state) li.classList.add(state);
+  if (res !== undefined) li.querySelector(".res").innerHTML = res;
+  if (state === "act" && $("#follow").checked) li.scrollIntoView({ block: "nearest", behavior: "smooth" });
+}
+
+/* ---------- The payment ---------- */
+async function pay() {
+  if (!D.ready || D.busy) return;
+  if (D.pay && D.pay.done) resetPayment();
+  D.busy = true; lock(true);
+  const from = curVault(); const p = D.pay = { from: from.name };
+  try {
+    /* 1. Request */
+    stp(1, "act"); status("Treasury requests a payment.");
+    const meridian = p2wpkh().addr;
+    const next = makeVault(String.fromCharCode(65 + S.vaults.length), from.approvers); S.vaults.push(next);
+    p.to = next.name; p.meridian = meridian;
+    p.out = [{ to: meridian, sats: PAY }, { to: next.addr, sats: from.bal - PAY - FEE }];
+    stp(1, "done", `10 BTC to Meridian OTC <span class="ctr">${hx(meridian, 8, 6)}</span>. Change, ${fmt(p.out[1].sats)} BTC, goes to a fresh vault: <b>${esc(next.label)}</b>, with its own sealed secret.`);
+    await gate();
+
+    /* 2. Round-1 approvals */
+    stp(2, "act"); nodeState("officers", "on", 0); status("Three of five officers approve releasing the vault's secret. Two are away.");
+    const a1 = [];
+    for (const pid of OFFICERS) {
+      const per = PEOPLE.find(x => x.id === pid); const t0 = performance.now();
+      a1.push(approve(S.approvers[per.key], "release", from, from.sealId));
+      av(pid, "sig"); await sleep(D.step ? 120 : 260);
+      p["a1" + pid] = performance.now() - t0;
+    }
+    nodeState("officers", "ok");
+    stp(2, "done", `<span class="ok-t">3 of 5 approved</span>: Lena (SLH-DSA-SHA2), Claire (SLH-DSA-SHA2), Marcus (SLH-DSA-SHAKE). Rohan and Yuki are away; nothing waits for them.
+      <details class="uh"><summary>Under the hood</summary><div>3 real FIPS 205 signatures (128f) over {op: release, vault: ${esc(hx(from.addr, 12, 6))}, sealed secret: ${esc(from.sealId)}, time}. Signature size: ${a1[0].sig.length.toLocaleString("en-US")} bytes each.</div></details>`);
+    await gate();
+
+    /* 3. HSM releases */
+    stp(3, "act"); link(1, "live"); nodeState("hsm", "on", 0);
+    status("Your HSM verifies the three post-quantum signatures itself.");
+    await sleep(D.step ? 200 : 550);
+    const r1 = hsmCheck(from, "release", from.sealId, a1);
+    if (!r1.ok) throw new Error("HSM refused: " + r1.why);
+    nodeState("hsm", "ok"); link(2, "live"); setT("hsm-secret", "released, once"); setT("gr-secret", "in memory");
+    nodeState("grinder", "on", 0);
+    stp(3, "done", `<span class="ok-t">Verified 3 of 3</span> in ${ms(r1.ms)} and released the secret to the bank's grinding server only. No approvals, no release: the HSM decides, not EternaX's software.`);
+    await gate();
+
+    /* 4. Grind */
+    stp(4, "act"); status("The grinding server solves the Bitcoin Hash Lock for this exact payment.");
+    const slots = $("#slots"); slots.innerHTML = Array.from({ length: DEMO.rounds }, (_, i) => `<i>${i + 1}</i>`).join("");
+    let s = secretsFrom(S.hsm[from.name].seed);
+    const tx0 = { in: from.addr, out: p.out, fee: FEE, seq: 0xfffffffd };
+    const t0 = performance.now();
+    const res = await grind(tx0, s, (tries) => { setT("ctr4", `${nf(tries)} tries`); setT("gr-tries", nf(tries)); });
+    const minDur = D.step ? 600 : 1800;
+    for (let k = 0; k < DEMO.rounds; k++) {
+      const el = slots.children[k]; el.classList.add("f"); el.textContent = "#" + res.order[k].i;
+      setT("ctr4", `${nf(res.tries)} tries · round ${k + 1} of ${DEMO.rounds} fits`);
+      await sleep(Math.max(40, (minDur - (performance.now() - t0)) / (DEMO.rounds - k)));
+    }
+    p.grind = res; p.tx = res.tx; p.wit = buildWitness(s, res.order, res.zs);
+    p.digestHex = res.zs[DEMO.rounds].toString(16);
+    s.fill(0n); s = null;
+    setT("gr-tries", nf(res.tries)); setT("gr-secret", "wiped"); nodeState("grinder", "ok");
+    stp(4, "done", `<span class="ok-t">Solved</span> after ${nf(res.tries)} tries (${ms(res.ms)}): every round found one of the vault's 90 committed values whose second signature is exactly 59 bytes. The secret is then wiped.
+      <br><span class="has">This demo: about ${pow2(DW.owner.toFixed(1))} tries for the bank, ${pow2(DW.thief.toFixed(1))} for a thief. Production: ${pow2(STRENGTH.std.owner)} for the bank (an estimated 6 minutes on one GPU), ${pow2(STRENGTH.std.bits)} for a thief.</span>
+      <details class="uh"><summary>Under the hood</summary><div>nLockTime ${res.tx.lt}. Opened values: ${res.order.map(o => "#" + o.i).join(", ")}. Each round: T = ±s + 2(z2 − z1) must encode in 59 bytes; keys A and B are recovered from the opened signature C, so no private key is involved. Final digest: ${esc(hx(p.digestHex, 12, 8))}.</div></details>`);
+    await gate();
+
+    /* 5. Round-2 approvals */
+    stp(5, "act"); resetAvs(); nodeState("officers", "on", 0);
+    status("The officers' apps rebuild the transaction and approve this exact payment.");
+    const a2 = [];
+    for (const pid of OFFICERS) {
+      const per = PEOPLE.find(x => x.id === pid);
+      a2.push(approve(S.approvers[per.key], "sign", from, p.digestHex));
+      av(pid, "sig"); await sleep(D.step ? 120 : 240);
+    }
+    p.a2 = a2;
+    nodeState("officers", "ok");
+    stp(5, "done", `<span class="ok-t">3 of 5 approved the exact transaction</span>: 10 BTC to Meridian OTC, change to ${esc(next.label)}. Each app recomputed the digest itself before signing.`);
+    await gate();
+
+    /* 6. HSM signs */
+    stp(6, "act"); link(1, "live"); nodeState("hsm", "on", 0); status("Your HSM checks the approvals again, then signs with the vault's final key.");
+    await sleep(D.step ? 200 : 500);
+    const r2 = hsmCheck(from, "sign", p.digestHex, a2);
+    if (!r2.ok) throw new Error("HSM refused: " + r2.why);
+    p.finalSig = X.secp256k1.sign(b32(BigInt("0x" + p.digestHex)), S.hsm[from.name].finalSk, { prehash: false });
+    p.brokenKey = S.hsm[from.name].finalSk;   /* kept only so the attack card can play a thief who broke this key */
+    nodeState("hsm", "ok"); link(3, "live");
+    stp(6, "done", `<span class="ok-t">Signed</span> after re-verifying 3 SLH-DSA approvals for this digest (${ms(r2.ms)}). The final key never left the HSM.`);
+    await gate();
+
+    /* 7. Bitcoin's rules */
+    stp(7, "act"); nodeState("btc", "on", 0); setT("btc-mem", "1 payment waiting");
+    status("Every Bitcoin node runs the script's checks.");
+    await sleep(D.step ? 200 : 500);
+    p.net = checkSpend(from, p.tx, p.wit, p.finalSig);
+    if (!p.net.ok) throw new Error("Script check failed: " + p.net.why);
+    from.state = "exposed"; from.opened = p.wit.map(w => w.idx);
+    paintThief(from.opened);
+    nodeState("btc", "ok");
+    stp(7, "done", `<span class="ok-t">Valid</span>: ${p.net.rounds} hash-committed rounds and ${p.net.ec} ECDSA checks pass. A standard transaction, about 1,130 vB in production: ordinary nodes relay it, no special miner.`);
+    await gate();
+
+    /* 8. Mined */
+    stp(8, "act"); status("Mined.");
+    await sleep(D.step ? 200 : 600);
+    const to = vaultByName(p.to);
+    from.bal = 0; from.state = "retired"; to.bal = p.out[1].sats; to.state = "hidden"; S.cur = S.vaults.indexOf(to);
+    delete S.hsm[from.name];
+    setT("btc-mem", "empty"); setT("btc-blk", "confirmed ✓"); setT("hsm-secret", "sealed (new vault)"); setT("gr-secret", "none");
+    resetAvs(); paintChain(); chainState("ok", 2200);
+    stp(8, "done", `<span class="ok-t">Confirmed.</span> Meridian OTC has 10 BTC. ${fmt(to.bal)} BTC rests in ${esc(to.label)}, behind a new script hash. ${esc(from.label)} is retired: its unopened values and final key are destroyed and never guard money again.`);
+    p.done = true;
+    status(`<b>Done.</b> Now try to steal it: run the attacks below.`);
+    document.querySelectorAll("[data-need=pay]").forEach(b => b.disabled = false);
+    const pn = $("#payNote"); if (pn) pn.hidden = true;
+    $("#payBtn").textContent = "Send another payment";
+  } catch (e) {
+    const cur = document.querySelector(".st8.act"); if (cur) { cur.classList.remove("act"); cur.classList.add("fail"); cur.querySelector(".res").innerHTML = `<span class="bad-t">${esc(e.message)}</span>`; }
+    status(`<span class="bad-t">${esc(e.message)}</span>`);
+  } finally { D.busy = false; lock(false); }
+}
+function resetPayment() {
+  for (let i = 1; i <= 8; i++) stp(i, null, "");
+  $("#slots").innerHTML = ""; setT("ctr4", ""); setT("btc-blk", "—"); setT("gr-tries", "0");
+}
+function lock(on) { document.querySelectorAll("[data-busy]").forEach(b => { b.disabled = on || (b.dataset.need === "pay" && !(D.pay && D.pay.done)) || (b.dataset.need === "ready" && !D.ready); }); }
+
+function paintThief(opened) {
+  const g = $("#vxThief"); if (!g) return;
+  const set = new Set(opened);
+  [...g.children].forEach((d, k) => { d.className = set.has(k) ? "o" : "h"; });
+}
+
+/* ---------- Attacks ---------- */
+const OUT = (id, html, stopped = true) => { const c = $("#ac-" + id); if (!c) return; c.classList.toggle("stopped", stopped); c.querySelector(".out").innerHTML = html; };
+async function attack(id) {
+  if (!D.ready || D.busy) return;
+  D.busy = true; lock(true);
+  try { await ATTACKS[id](); } finally { D.busy = false; lock(false); }
+}
+const ATTACKS = {
+  async rest() {
+    const v = curVault();
+    status("A quantum computer, or a new algorithm that breaks elliptic curves, looks at the vault on-chain.");
+    nodeState("btc", "on", 0); await sleep(500);
+    chainState("ok"); nodeState("btc", null);
+    OUT("rest", `<ul><li>On-chain: <span class="ctr">${hx(v.hash, 12, 8)}</span>, a 32-byte SHA-256 script hash.</li>
+      <li>Public keys on-chain: <b>0</b>. Shor's algorithm and any curve-breaking maths need a public key to start from.</li></ul>
+      <p class="verdict ok-t">Nothing to attack. Stopped by hashes.</p>`);
+    status(`<b>Stopped.</b> At rest the vault shows only a hash.`);
+  },
+  async mempool() {
+    const p = D.pay; if (!p || !p.done) return;
+    const from = vaultByName(p.from);
+    status("The thief copies the payment from the mempool and breaks its final ECDSA key (simulated: we hand the key over).");
+    nodeState("btc", "on", 0); link(3, "cut", 2400);
+    const thiefAddr = p2wpkh().addr;
+    const total = p.tx.out.reduce((n, o) => n + o.sats, 0);
+    const copy = Object.assign({}, p.tx, { out: [{ to: thiefAddr, sats: total }] });
+    const forged = X.secp256k1.sign(b32(zAt(copy, DEMO.rounds)), p.brokenKey, { prehash: false });
+    const c1 = checkSpend(from, copy, p.wit, forged);
+    OUT("mempool", `<ul><li>Step 1, copy and redirect with a valid final signature: <span class="bad-t">refused by every node</span> (${esc(c1.why)}).</li><li id="thiefLive">Step 2, search for a new solution using only the 10 opened values: <span class="ctr" id="thiefTries">0</span> tries…</li></ul>`, false);
+    const opened = p.wit.map(w => w.Cs);
+    const t0 = performance.now(); let tries = 0, found = 0, lt = 600000000;
+    while (performance.now() - t0 < 3500) {
+      for (let j = 0; j < 300; j++) {
+        const tx = Object.assign({}, copy, { lt: lt++ }); tries++;
+        const zs = [zAt(tx, 0), zAt(tx, 1)]; const used = new Set(); let ok = true;
+        for (let k = 0; k < DEMO.rounds; k++) {
+          if (zs.length < k + 2) zs.push(zAt(tx, k + 1));
+          const pick = fit(opened, used, mod(2n * (zs[k + 1] - zs[k])));
+          if (!pick) { ok = false; break; }
+          used.add(pick.i);
+        }
+        if (ok) found++;
+      }
+      setT("thiefTries", nf(tries)); await frame();
+    }
+    D.atk.mempool = { tries, found, why: c1.why };
+    nodeState("btc", "ok"); chainState("ok");
+    OUT("mempool", `<ul><li>Copy and redirect, even with the final key broken: <span class="bad-t">refused</span>. The rounds were solved for the bank's outputs, not the thief's.</li>
+      <li>New search with only the 10 opened values: ${nf(tries)} tries, <b>${found} found</b>. Expected work at demo strength: ${pow2(DW.thief.toFixed(1))}. In production: ${pow2(STRENGTH.std.bits)}, before the next block.</li></ul>
+      <p class="verdict ok-t">Payment confirms to Meridian. Stopped by hashes and Bitcoin's rules.</p>`);
+    status(`<b>Stopped.</b> Breaking the key is not enough: the redirected payment needs a new hash puzzle.`);
+    paintOdds();
+  },
+  async breach() {
+    const v = curVault(); if (!S.hsm[v.name]) return;
+    status("A hacker copies every bank server and backup. First: what if the secret sat in a database?");
+    nodeState("grinder", "bad", 2400); await frame();
+    const thief = p2wpkh().addr, amount = v.bal - FEE;
+    const tx0 = { in: v.addr, out: [{ to: thief, sats: amount }], fee: FEE, seq: 0xfffffffd };
+    let s = secretsFrom(S.hsm[v.name].seed);
+    const res = await grind(tx0, s, () => {});
+    const wit = buildWitness(s, res.order, res.zs); s.fill(0n); s = null;
+    const sig = X.secp256k1.sign(b32(res.zs[DEMO.rounds]), S.hsm[v.name].finalSk, { prehash: false });
+    const without = checkSpend(v, res.tx, wit, sig); setT("gr-tries", nf(res.tries));
+    await sleep(400);
+    status("Now with your HSM: the copy holds a sealed blob, and the HSM wants three approvals.");
+    nodeState("hsm", "ok shake", 2200); link(2, "cut", 2200);
+    const withH = hsmCheck(v, "release", v.sealId, []);
+    OUT("breach", `<ul><li><b>Without an HSM</b>, the copied secret and final key would redirect ${fmt(amount)} BTC: Bitcoin's rules ${without.ok ? '<span class="bad-t">accept the theft</span>' : "reject it"} (${nf(res.tries)} tries, like the bank).</li>
+      <li><b>With your HSM</b>, the copy holds only the sealed secret <span class="ctr">${hx(v.sealId, 8, 6)}</span>. Release request: <span class="ok-t">refused</span> (${W(withH)}).</li></ul>
+      <p class="verdict ok-t">Nothing moves. Stopped by your HSM.</p>`);
+    status(`<b>Stopped by your HSM.</b> This is the one secret the hash lock depends on, and it never sits on a server.`);
+  },
+  async login() {
+    const v = curVault();
+    status("An attacker logs in with a stolen HSM administrator credential.");
+    nodeState("hsm", "on", 0); await sleep(450);
+    const rel = hsmCheck(v, "release", v.sealId, []);
+    const sig = hsmCheck(v, "sign", "00", []);
+    nodeState("hsm", "ok shake", 2000);
+    OUT("login", `<ul><li>Release the vault secret: <span class="ok-t">refused</span> (${W(rel)}).</li>
+      <li>Sign a payment: <span class="ok-t">refused</span> (${W(sig)}).</li>
+      <li>Replace or loosen the approval policy: <span class="ok-t">refused</span>. A login can't change the rules.</li></ul>
+      <p class="verdict ok-t">A login is not an approval. Stopped by your HSM.</p><p class="has">These three refusals were tested on Securosys CloudHSM. In this demo the HSM is simulated.</p>`);
+    status(`<b>Stopped by your HSM.</b> An administrator credential can't release, sign or change the rules.`);
+  },
+  async officer() {
+    const v = curVault();
+    status("An attacker steals Lena's approval key, and forges two more approvals.");
+    nodeState("officers", "on", 0); av("lena", "bad"); await frame();
+    const stolen = approve(S.approvers[PEOPLE[0].key], "release", v, v.sealId);
+    const one = hsmCheck(v, "release", v.sealId, [stolen]);
+    const fake = PEOPLE.slice(1, 3).map(per => { const a = approve(S.approvers[per.key], "release", v, v.sealId); const sig = a.sig.slice(); sig[100] ^= 1; return Object.assign({}, a, { sig }); });
+    const forged = hsmCheck(v, "release", v.sealId, [stolen, ...fake]);
+    await sleep(300);
+    nodeState("hsm", "ok shake", 2000); av("lena", null); nodeState("officers", null);
+    OUT("officer", `<ul><li>One stolen key, one genuine approval: <span class="ok-t">refused</span> (${W(one)}).</li>
+      <li>Plus two forged approvals: <span class="ok-t">refused</span> (${W(forged)}). SLH-DSA is built only on hash functions, so a quantum computer gives no shortcut to forging it.</li></ul>
+      <p class="verdict ok-t">One key is one vote of three. Stopped by your HSM.</p>`);
+    status(`<b>Stopped by your HSM.</b> The stolen key is then retired with one routine spend.`);
+  },
+  async paysys() {
+    const v = curVault();
+    status("The payment system is compromised. It gets a payment approved, then swaps the destination.");
+    nodeState("officers", "on", 0);
+    const approved = X.hex(X.sha256(X.utf8("10 BTC to Meridian OTC " + Date.now())));
+    const swapped = X.hex(X.sha256(X.utf8("10 BTC to attacker " + Date.now())));
+    const ap = OFFICERS.map(pid => approve(S.approvers[PEOPLE.find(x => x.id === pid).key], "sign", v, approved));
+    OFFICERS.forEach(pid => av(pid, "sig")); await sleep(350);
+    const r = hsmCheck(v, "sign", swapped, ap);
+    nodeState("hsm", "ok shake", 2000); resetAvs(); nodeState("officers", null);
+    OUT("paysys", `<ul><li>Three genuine approvals for the Meridian payment, presented with a swapped transaction: <span class="ok-t">refused</span> (${W(r)}).</li>
+      <li>It never sees the vault secret, and the officers' apps recompute the digest themselves, so a swapped destination is caught twice.</li></ul>
+      <p class="verdict ok-t">Approvals are bound to one exact payment. Stopped by the officers' apps and your HSM.</p>`);
+    status(`<b>Stopped.</b> An approval signs one exact transaction, nothing else.`);
+  },
+};
+
+/* ---------- Odds within one block (production strength) ---------- */
+function pct(p) {
+  const x = p * 100;
+  if (x >= 1) return x.toFixed(0) + "%";
+  if (x >= 0.001) return x.toFixed(3).replace(/0+$/, "") + "%";
+  if (x === 0) return "below 10<sup>−15</sup>%";
+  const e = Math.floor(Math.log10(x)); return `about ${(x / Math.pow(10, e)).toFixed(1)} × 10<sup>${e}</sup>%`;
+}
+function paintOdds() {
+  const st = STRENGTH[$("#oddS").value], at = ATTACKERS.find(a => a.id === $("#oddA").value);
+  const x = at.rate * BLOCK_MIN * 60 / Math.pow(2, st.bits), p = x / (1 + x);   /* exponential search racing an exponential block */
+  setT("oddV", `Chance the thief's search beats the next block: <b>${pct(p)}</b>. It must also break the final key in time. <span class="has">${esc(at.note)}</span>`);
+}
+
+/* ---------- Key rotation ---------- */
+async function rotate() {
+  if (!D.ready || D.busy || D.rot) return;
+  D.busy = true; lock(true);
+  try {
+    const rohan = PEOPLE.find(p => p.id === "rohan"), oldKey = S.approvers[rohan.key];
+    status("Rohan leaves the bank. His replacement registers a new SLH-DSA key.");
+    nodeState("officers", "on", 0); await frame();
+    const nk = newApproverKey(rohan, 2); S.approvers[nk.id] = nk;
+    const v = curVault();
+    const nv = makeVault("R", v.approvers.map(id => id === oldKey.id ? nk.id : id));
+    const oldAp = approve(oldKey, "release", nv, nv.sealId);
+    const r = hsmCheck(nv, "release", nv.sealId, [oldAp]);
+    delete S.hsm["R"];
+    nodeState("officers", "ok"); nodeState("hsm", "ok shake", 2000);
+    D.rot = true;
+    setT("rotOut", `<ul><li>New key registered: SLH-DSA-SHA2, <span class="ctr">${hx(nk.pk, 8, 6)}</span>.</li>
+      <li>The next routine payment moves the change into a vault whose policy lists the new key, as every payment does.</li>
+      <li>Rohan's old key, presented to that vault: <span class="ok-t">refused</span> (${W(r)}).</li></ul>
+      <p class="has">The same routine spend changes the approval algorithm or the hash-lock strength, or moves coins to Bitcoin's native post-quantum outputs once they exist.</p>`);
+    $("#ac-rot").classList.add("stopped");
+    status(`<b>Rotated.</b> No ceremony, no downtime: one routine payment.`);
+  } finally { D.busy = false; lock(false); }
+}
+
+/* ---------- Board summary ---------- */
+function summary() {
+  const p = D.pay, m = D.atk.mempool;
+  return [
+    "EternaX Bitcoin Vault: what the interactive demo showed",
+    "",
+    "At rest: the vault shows Bitcoin only a SHA-256 script hash, with no public key for a quantum computer or a curve-breaking algorithm to attack.",
+    p && p.done ? `In flight: a 10 BTC payment needed ${p.grind.tries.toLocaleString("en-US")} hash tries from the bank at demo strength. In production the Bitcoin Hash Lock costs the bank about 2^40.5 tries (an estimated 6 minutes on one GPU) and a thief about 2^80.2 before the next block, even after breaking the final ECDSA key.` : "In flight: the Bitcoin Hash Lock costs the bank about 2^40.5 tries (an estimated 6 minutes on one GPU) and a thief about 2^80.2 before the next block, even after breaking the final ECDSA key.",
+    m ? `A simulated thief holding the broken final key had its redirected copy refused, then found ${m.found} solutions in ${m.tries.toLocaleString("en-US")} attempts.` : "",
+    "Every movement: 3 of 5 officers' SLH-DSA (NIST FIPS 205) approvals, verified inside the HSM before it releases the vault's secret and again before it signs. A server breach, a stolen HSM login, a stolen officer key or a swapped destination moves nothing.",
+    "Standard Bitcoin: about 1,130 vB per spend, relayed by ordinary nodes. No fork, no special miner. Tested on Securosys CloudHSM.",
+    "EternaX never holds keys or bitcoin. 30-day pilot: info@eternax.ai",
+  ].filter(Boolean).join("\n");
+}
+
+/* ---------- Events ---------- */
+document.addEventListener("click", e => {
+  const t = e.target.closest("button"); if (!t) return;
+  const d = t.dataset;
+  if (d.atk) return attack(d.atk);
+  switch (d.act) {
+    case "pay": return pay();
+    case "next": return D.gate && D.gate();
+    case "rotate": return rotate();
+    case "copy": {
+      const ta = $("#summary"); ta.value = summary();
+      const done = ok => { setT("copied", ok ? "Copied." : "Select the text and copy it."); if (!ok) { ta.focus(); ta.select(); } };
+      try { navigator.clipboard.writeText(ta.value).then(() => done(true), () => done(false)); } catch (err) { done(false); }
+      return;
+    }
+  }
+});
+$("#stepMode").addEventListener("change", e => { D.step = e.target.checked; });
+["oddS", "oddA"].forEach(id => $("#" + id).addEventListener("change", paintOdds));
+$("#summary").value = summary();
+document.addEventListener("focusin", e => { if (e.target.id === "summary") e.target.value = summary(); });
+paintOdds();
+setup();
+})();
+</script>
+</body>
+</html>
