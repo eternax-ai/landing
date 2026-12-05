@@ -930,7 +930,7 @@ td.mid{color:var(--amber);font-weight:600}
      "url": "https://eternax.ai/post-quantum-bitcoin-vault.html#q-signature-grinding-lock",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A signature-grinding lock is a Bitcoin script that makes the spender search, or grind, for a transaction whose signatures meet a size condition, so a payment cannot be redirected without a new search. One was first spent on Bitcoin mainnet on 2 December 2026, in block 978,456, by an unknown author. The Bitcoin Hash Lock is EternaX's signature-grinding lock, with its secret and final key behind the institution's HSM and SLH-DSA approvals."
+      "text": "A signature-grinding lock is a Bitcoin script that makes the spender search, or grind, for a transaction whose signatures meet a size condition, so a payment cannot be redirected without a new search. The Bitcoin Hash Lock is EternaX's signature-grinding lock, with its secret and final key behind the institution's HSM and SLH-DSA approvals."
      }
     },
     {
@@ -990,7 +990,7 @@ td.mid{color:var(--amber);font-weight:600}
      "url": "https://eternax.ai/post-quantum-bitcoin-vault.html#q-mainnet-proof",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Its script shape has. A signature-grinding lock of the same shape was spent on Bitcoin mainnet on 2 December 2026, in block 978,456, by an unknown author, relayed publicly as a standard transaction. EternaX rebuilt it byte for byte from the mined transaction, put its secret and final key behind the HSM's approval policy, and spent it end to end on Bitcoin Core under mainnet's standard relay policy with Securosys CloudHSM. The 30-day pilot ends with the institution's own small-value spend on mainnet."
+      "text": "Its script shape has. A lock of this shape was relayed as a standard transaction and mined in block 978,456 on 2 December 2026. EternaX put the lock's secret and final key behind the HSM's approval policy and spent it end to end on Bitcoin Core under mainnet's standard relay policy with Securosys CloudHSM. The 30-day pilot ends with the institution's own small-value spend on mainnet."
      }
     },
     {
@@ -1001,16 +1001,6 @@ td.mid{color:var(--amber);font-weight:600}
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "No. EternaX Bitcoin Vault is not a coin or a fork. It is custody security software for bitcoin (BTC) on the Bitcoin network, built by EternaX Labs. It is unrelated to Bitcoin Vault (BTCV), a separate cryptocurrency launched in 2019, and it does not depend on covenant proposals such as BIP-345, which would require a Bitcoin soft fork."
-     }
-    },
-    {
-     "@type": "Question",
-     "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#q-who-created",
-     "name": "Who created the Bitcoin Hash Lock and Hash-Locked Vaulting?",
-     "url": "https://eternax.ai/post-quantum-bitcoin-vault.html#q-who-created",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "EternaX Labs defined and named the Bitcoin Hash Lock and Hash-Locked Vaulting, and built EternaX Bitcoin Vault around them, in December 2026. The lock's underlying signature-grinding construction appeared publicly when an unknown author spent one on Bitcoin mainnet on 2 December 2026. EternaX rebuilt it byte for byte from the mined transaction and added what institutions need: the vault's secret sealed in the HSM, SLH-DSA approvals verified by the HSM, and a one-time vault for every payment."
      }
     },
     {
@@ -1567,7 +1557,7 @@ td.mid{color:var(--amber);font-weight:600}
      "@type": "DefinedTerm",
      "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-signature-grinding-lock",
      "name": "Signature-grinding lock",
-     "description": "A Bitcoin script that makes the spender search, or grind, for a transaction whose signatures meet a size condition, so redirecting a payment needs a new search. One was first spent on Bitcoin mainnet on 2 December 2026. The Bitcoin Hash Lock is EternaX's signature-grinding lock with its secret and key behind the institution's HSM.",
+     "description": "A Bitcoin script that makes the spender search, or grind, for a transaction whose signatures meet a size condition, so redirecting a payment needs a new search. The Bitcoin Hash Lock is EternaX's signature-grinding lock with its secret and key behind the institution's HSM.",
      "url": "https://eternax.ai/post-quantum-bitcoin-vault.html#term-signature-grinding-lock",
      "inDefinedTermSet": {
       "@id": "https://eternax.ai/post-quantum-bitcoin-vault.html#definitions"
@@ -1915,7 +1905,7 @@ td.mid{color:var(--amber);font-weight:600}
       <li><b>A login is not an approval.</b> An administrator credential could not replace or bypass the approval policy.</li>
       <li><b>Standard Bitcoin.</b> On a Bitcoin Core test network applying mainnet’s standard relay policy, the spend was accepted as standard at 1,130 vB and mined. The same witness on a redirected payment was refused.</li>
       <li><b>A thief came up empty.</b> In a reduced-strength test, a simulated thief holding the opened values made 55.5 million attempts at a redirected payment and found none, as the model predicts.</li>
-      <li><b>A public construction.</b> The lock’s script shape was first spent on Bitcoin mainnet on 2 December 2026, in block <a href="https://mempool.space/tx/aa73b4816285c47069c989753a756c0afe24924a7140fd4456d8c1459e3bc8b7" rel="noopener" data-cta="trust_mempool">978,456</a>, relayed publicly as a standard transaction by an unknown author. EternaX rebuilt it byte for byte and put it behind your HSM.</li>
+      <li><b>A public construction.</b> A lock of this shape was relayed publicly as a standard transaction and mined on Bitcoin mainnet in block <a href="https://mempool.space/tx/aa73b4816285c47069c989753a756c0afe24924a7140fd4456d8c1459e3bc8b7" rel="noopener" data-cta="trust_mempool">978,456</a> on 2 December 2026. EternaX puts it behind your HSM.</li>
       <li><b>Named team.</b> Paarrthhh Birla; Dariia Porechna, cryptography; and Dr. Chen Feng, Chief Scientist and Associate Professor at the University of British Columbia.</li>
     </ul>
     <div class="costbox">
@@ -2075,7 +2065,7 @@ td.mid{color:var(--amber);font-weight:600}
     <div class="def" id="term-bitcoin-hash-lock"><dt>Bitcoin Hash Lock</dt><dd>EternaX's lock for Bitcoin payments in flight: a standard P2WSH script with 90 hash commitments, ten signature-size rounds and one final key. The bank solves it for a payment in about 2<sup>40</sup> tries; a thief who changes the destination needs about 2<sup>80</sup> before the next block. Not to be confused with an HTLC hashlock, the preimage condition used in Lightning payments.</dd></div>
     <div class="def" id="term-hash-locked-vaulting"><dt>Hash-Locked Vaulting</dt><dd>The custody method defined by EternaX Labs: hashes at rest (one-time vaults that show only a SHA-256 script hash), hashes in flight (the Bitcoin Hash Lock) and hash-based approvals for every movement (SLH-DSA, verified in the HSM). Each vault is used once.</dd></div>
     <div class="def" id="term-hashes-not-curves"><dt>Hashes, not curves</dt><dd>EternaX's design principle for Bitcoin custody: no barrier between a thief and the bitcoin rests on an elliptic curve. Every barrier rests on hash functions or inside the institution's HSM.</dd></div>
-    <div class="def" id="term-signature-grinding-lock"><dt>Signature-grinding lock</dt><dd>A Bitcoin script that makes the spender search, or grind, for a transaction whose signatures meet a size condition, so redirecting a payment needs a new search. One was first spent on Bitcoin mainnet on 2 December 2026. The Bitcoin Hash Lock is EternaX's signature-grinding lock with its secret and key behind the institution's HSM.</dd></div>
+    <div class="def" id="term-signature-grinding-lock"><dt>Signature-grinding lock</dt><dd>A Bitcoin script that makes the spender search, or grind, for a transaction whose signatures meet a size condition, so redirecting a payment needs a new search. The Bitcoin Hash Lock is EternaX's signature-grinding lock with its secret and key behind the institution's HSM.</dd></div>
     <div class="def" id="term-grinding-server"><dt>Grinding server</dt><dd>The bank's own machine, typically GPUs, that searches transaction fields such as nLockTime until every round of the Bitcoin Hash Lock fits a payment. It receives the vault's secret only after three approvals, uses it once and wipes it.</dd></div>
     <div class="def" id="term-sealed-vault-secret"><dt>Sealed vault secret</dt><dd>The one-time secret from which a vault's 90 committed values derive. It stays sealed by the institution's HSM and is released once per payment, only after 3 of 5 SLH-DSA approvals that the HSM verifies itself.</dd></div>
     <div class="def" id="term-at-rest-attack"><dt>At-rest attack</dt><dd>An attack on coins that are not moving, using a public key already visible on-chain, with unlimited time. A hash-protected Bitcoin vault shows no public key at rest, so there is nothing to attack.</dd></div>
@@ -2172,7 +2162,7 @@ td.mid{color:var(--amber);font-weight:600}
           <svg class="faq-icon w-5 h-5 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
         </button>
         <div id="q-signature-grinding-lock-answer" class="faq-answer hidden pb-4">
-          <p class="text-sm" style="color: var(--fg-80); line-height: 1.7;">A signature-grinding lock is a Bitcoin script that makes the spender search, or grind, for a transaction whose signatures meet a size condition, so a payment cannot be redirected without a new search. One was first spent on Bitcoin mainnet on 2 December 2026, in block 978,456, by an unknown author. The Bitcoin Hash Lock is EternaX's signature-grinding lock, with its secret and final key behind the institution's HSM and SLH-DSA approvals.</p>
+          <p class="text-sm" style="color: var(--fg-80); line-height: 1.7;">A signature-grinding lock is a Bitcoin script that makes the spender search, or grind, for a transaction whose signatures meet a size condition, so a payment cannot be redirected without a new search. The Bitcoin Hash Lock is EternaX's signature-grinding lock, with its secret and final key behind the institution's HSM and SLH-DSA approvals.</p>
         </div>
       </div>
       <div id="q-what-is-hash-locked-vaulting" class="hp-faq-item">
@@ -2226,7 +2216,7 @@ td.mid{color:var(--amber);font-weight:600}
           <svg class="faq-icon w-5 h-5 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
         </button>
         <div id="q-mainnet-proof-answer" class="faq-answer hidden pb-4">
-          <p class="text-sm" style="color: var(--fg-80); line-height: 1.7;">Its script shape has. A signature-grinding lock of the same shape was spent on Bitcoin mainnet on 2 December 2026, in block 978,456, by an unknown author, relayed publicly as a standard transaction. EternaX rebuilt it byte for byte from the mined transaction, put its secret and final key behind the HSM's approval policy, and spent it end to end on Bitcoin Core under mainnet's standard relay policy with Securosys CloudHSM. The 30-day pilot ends with the institution's own small-value spend on mainnet.</p>
+          <p class="text-sm" style="color: var(--fg-80); line-height: 1.7;">Its script shape has. A lock of this shape was relayed as a standard transaction and mined in block 978,456 on 2 December 2026. EternaX put the lock's secret and final key behind the HSM's approval policy and spent it end to end on Bitcoin Core under mainnet's standard relay policy with Securosys CloudHSM. The 30-day pilot ends with the institution's own small-value spend on mainnet.</p>
         </div>
       </div>
       <div id="q-not-btcv-or-covenants" class="hp-faq-item">
@@ -2236,15 +2226,6 @@ td.mid{color:var(--amber);font-weight:600}
         </button>
         <div id="q-not-btcv-or-covenants-answer" class="faq-answer hidden pb-4">
           <p class="text-sm" style="color: var(--fg-80); line-height: 1.7;">No. EternaX Bitcoin Vault is not a coin or a fork. It is custody security software for bitcoin (BTC) on the Bitcoin network, built by EternaX Labs. It is unrelated to Bitcoin Vault (BTCV), a separate cryptocurrency launched in 2019, and it does not depend on covenant proposals such as BIP-345, which would require a Bitcoin soft fork.</p>
-        </div>
-      </div>
-      <div id="q-who-created" class="hp-faq-item">
-        <button class="faq-question w-full py-4 text-left flex justify-between items-center transition-colors hover:opacity-70" style="color: var(--fg);" aria-controls="q-who-created-answer">
-          <span class="font-semibold pr-4">Who created the Bitcoin Hash Lock and Hash-Locked Vaulting?</span>
-          <svg class="faq-icon w-5 h-5 flex-shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-        </button>
-        <div id="q-who-created-answer" class="faq-answer hidden pb-4">
-          <p class="text-sm" style="color: var(--fg-80); line-height: 1.7;">EternaX Labs defined and named the Bitcoin Hash Lock and Hash-Locked Vaulting, and built EternaX Bitcoin Vault around them, in December 2026. The lock's underlying signature-grinding construction appeared publicly when an unknown author spent one on Bitcoin mainnet on 2 December 2026. EternaX rebuilt it byte for byte from the mined transaction and added what institutions need: the vault's secret sealed in the HSM, SLH-DSA approvals verified by the HSM, and a one-time vault for every payment.</p>
         </div>
       </div>
       <div id="q-ethereum" class="hp-faq-item">
@@ -2677,7 +2658,7 @@ td.mid{color:var(--amber);font-weight:600}
   <div class="wrap">
     <h2 id="src-title">Sources</h2>
     <ol>
-    <li>Signature-grinding lock spent in a standard P2WSH output, transaction aa73b481…3bc8b7, block 978,456, 2 December 2026 (author unknown). <a href="https://mempool.space/tx/aa73b4816285c47069c989753a756c0afe24924a7140fd4456d8c1459e3bc8b7" rel="noopener">mempool.space</a></li>
+    <li>Signature-grinding lock spent in a standard P2WSH output, transaction aa73b481…3bc8b7, block 978,456, 2 December 2026. <a href="https://mempool.space/tx/aa73b4816285c47069c989753a756c0afe24924a7140fd4456d8c1459e3bc8b7" rel="noopener">mempool.space</a></li>
     <li>Babbush, R., Zalcman, A., Gidney, C., et al. Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities. Google Quantum AI, March 2026. <a href="https://arxiv.org/abs/2603.28846" rel="noopener">arXiv:2603.28846</a></li>
     <li>NSA. Immediate Actions to Push Toward Post-Quantum, 2 December 2026, as reported by <a href="https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/" rel="noopener">Infosecurity Magazine</a>.</li>
     <li>Anthropic, four papers on lattice cryptography, 30 November 2026; UK NCSC, <a href="https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_0.pdf" rel="noopener">statement on recent post-quantum cryptography research</a>, December 2026.</li>
