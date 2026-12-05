@@ -93,7 +93,7 @@
     "@id": "https://eternax.ai/#organization"
    },
    "datePublished": "2026-12-04",
-   "dateModified": "2026-12-04",
+   "dateModified": "2026-12-05",
    "breadcrumb": {
     "@id": "https://eternax.ai/bitcoin-vault-demo.html#breadcrumb"
    },
@@ -151,6 +151,30 @@
    "@type": "FAQPage",
    "@id": "https://eternax.ai/bitcoin-vault-demo.html#faq",
    "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is Bitcoin quantum safe?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No, not yet. Bitcoin's signatures rest on elliptic curves, and a large enough quantum computer could derive a private key from a visible public key. Roughly a third of all bitcoin already sits behind visible keys, and every other coin exposes its key for about ten minutes each time it is spent. Bitcoin developers aim to draft post-quantum proposals by the end of January 2027, with no activation date set. This demo shows how EternaX Bitcoin Vault protects institutional custody in the meantime, with hashes, on today's Bitcoin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why can a quantum computer steal bitcoin?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because Shor's algorithm lets a large enough quantum computer derive a private key from its public key, and Bitcoin reveals public keys: some coins show theirs while they sit, and every payment shows its key until the next block. Google Quantum AI estimated in March 2026 that a prepared machine could derive a key in about nine minutes. In this demo the thief gets that broken key and still fails, because redirecting the payment also needs about 2^80 hash tries at production strength."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are Bitcoin developers doing about quantum computers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On 3 December 2026 nine Bitcoin developers made post-quantum signatures their top priority and said they intend to draft proposals by the end of January 2027: a post-quantum signature scheme, its integration into Bitcoin Script and at least one new output type. Adoption will depend on Bitcoin's users. Coins in EternaX Bitcoin Vault move to native post-quantum outputs in one routine payment when they arrive."
+     }
+    },
     {
      "@type": "Question",
      "name": "What is hash-protected Bitcoin?",
@@ -771,7 +795,10 @@ footer{border-top:1px solid var(--border);margin-top:30px;padding:18px 0 34px;fo
   </section>
 
   <section class="sec faq" id="faq" aria-labelledby="faq-h">
-    <h2 id="faq-h">About this demo</h2>
+    <h2 id="faq-h">Is Bitcoin quantum safe? About this demo</h2>
+<details><summary>Is Bitcoin quantum safe?</summary><p>No, not yet. Bitcoin&#x27;s signatures rest on elliptic curves, and a large enough quantum computer could derive a private key from a visible public key. Roughly a third of all bitcoin already sits behind visible keys, and every other coin exposes its key for about ten minutes each time it is spent. Bitcoin developers aim to draft post-quantum proposals by the end of January 2027, with no activation date set. This demo shows how EternaX Bitcoin Vault protects institutional custody in the meantime, with hashes, on today&#x27;s Bitcoin. <a href="post-quantum-bitcoin-vault.html#q-is-bitcoin-quantum-safe">Full answer &rarr;</a></p></details>
+<details><summary>Why can a quantum computer steal bitcoin?</summary><p>Because Shor&#x27;s algorithm lets a large enough quantum computer derive a private key from its public key, and Bitcoin reveals public keys: some coins show theirs while they sit, and every payment shows its key until the next block. Google Quantum AI estimated in March 2026 that a prepared machine could derive a key in about nine minutes. In this demo the thief gets that broken key and still fails, because redirecting the payment also needs about 2<sup>80</sup> hash tries at production strength. <a href="post-quantum-bitcoin-vault.html#q-why-bitcoin-not-quantum-safe">Why Bitcoin isn't quantum safe &rarr;</a></p></details>
+<details><summary>What are Bitcoin developers doing about quantum computers?</summary><p>On 3 December 2026 nine Bitcoin developers made post-quantum signatures their top priority and said they intend to draft proposals by the end of January 2027: a post-quantum signature scheme, its integration into Bitcoin Script and at least one new output type. Adoption will depend on Bitcoin&#x27;s users. Coins in EternaX Bitcoin Vault move to native post-quantum outputs in one routine payment when they arrive. <a href="post-quantum-bitcoin-vault.html#q-bitcoin-developers-quantum">What developers are doing &rarr;</a></p></details>
 <details><summary>What is hash-protected Bitcoin?</summary><p>Bitcoin whose protection against theft rests on hash functions rather than on elliptic-curve keys: no public key at rest, a hash search a thief must win to redirect a payment, and hash-based SLH-DSA approvals for every movement. EternaX Labs defined the category and built EternaX Bitcoin Vault, the hash-protected Bitcoin vault, to deliver it on today&#x27;s Bitcoin with no fork.</p></details>
 <details><summary>What makes it PQ-secure and PQAI-secure?</summary><p>Every barrier rests on hashes or inside the bank&#x27;s HSM. Quantum computers break elliptic curves with Shor&#x27;s algorithm but gain only a square root against hashes, and AI-found mathematics has so far targeted structured problems such as lattices, not hashes. So the coins are PQ-secure with hashes against a quantum thief, and PQAI-secure against both threats: SHA-256 at rest, about 2<sup>80</sup> hash tries to redirect a payment in flight, and SLH-DSA (FIPS 205) approvals.</p></details>
 <details><summary>What is the Bitcoin Hash Lock?</summary><p>EternaX&#x27;s lock for Bitcoin payments in flight: a standard P2WSH script with 90 hash commitments, ten signature-size rounds and one final key. The bank, holding all 90 one-time values, solves it in about 2<sup>40</sup> tries; a thief who copies a payment holds only the 10 values it opened and needs about 2<sup>80</sup> tries before the next block, even with the final key broken. This demo runs it for real, at reduced strength.</p></details>
