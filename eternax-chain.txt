@@ -3,7 +3,7 @@
 > EternaX PQAI Secure Chain (EternaX Chain for short) is the first private, EVM-compatible PQAI Layer 1: a hash-based, post-quantum and post-AI blockchain for institutional settlement, built by EternaX Labs.
 
 Canonical page: https://eternax.ai/eternax-chain.html
-Last reviewed: December 1, 2026
+Last reviewed: December 6, 2026
 
 ## What is a PQAI Layer 1?
 
@@ -24,6 +24,7 @@ Plus: private by default (the public sees only hashes), EVM with Solidity unchan
 - Settlement: atomic DvP, PvP and multi-leg, across any institutions' ledgers.
 - Privacy: each institution keeps its own private ledger; the network settles across institutions without reading their trades; the public sees hashes only.
 - Audit: scoped access for regulators and auditors at four levels; completeness provable against the network's own record; no master key. EternaX never holds keys or funds.
+- Speed: 50,000-200,000 TPS for native payments and trading-venue operations; 20-50 ms soft finality; 400-520 ms hard finality at seven clustered validators; about 2% throughput cost for post-quantum security.
 - Security: zero quantum-vulnerable components; no lattices and no elliptic curves; every algorithm NIST-approved, with signatures based on SLH-DSA (FIPS 205).
 - CNSA 2.0: aligned, with two documented, deliberate choices that avoid lattice cryptography.
 - Developers: Solidity unchanged, on private ledgers, consortium ledgers or the shared settlement layer.
@@ -114,7 +115,11 @@ Yes. Solidity contracts deploy unchanged on EternaX Chain, on its shared settlem
 
 **How fast is EternaX Chain?**
 
-EternaX Chain is built for market-speed settlement. Because it was designed post-quantum from the start, its per-transaction record stays the size of a classical signature, so post-quantum security adds no size tax or throughput loss, and its privacy adds no proving delays. Throughput and finality figures will be published after benchmarks on the upgraded testnet.
+EternaX Chain is built for market-speed settlement. It runs at 50,000 to 200,000 transactions per second for native payments and trading-venue operations, with 20 to 50 milliseconds soft finality and 400 to 520 milliseconds hard finality at seven clustered validators. Because it was designed post-quantum from the start, its per-transaction record stays the size of a classical signature, so post-quantum security costs about 2% of throughput instead of the 84 to 90% that retrofitted chains lose, and its privacy adds no proving delays.
+
+**What is EternaX Chain's finality time?**
+
+EternaX Chain has two-step finality: 20 to 50 milliseconds soft finality, for fast execution, and 400 to 520 milliseconds hard finality at seven clustered validators, after which a transaction is settled and cannot be rolled back or reorganized. For comparison, Ethereum takes about 15 minutes to finalise and Solana about 12.8 seconds.
 
 
 ### For institutions

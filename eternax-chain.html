@@ -1111,7 +1111,16 @@ body { background-color: var(--bg); color: var(--fg); }
           "name": "How fast is EternaX Chain?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "EternaX Chain is built for market-speed settlement. Because it was designed post-quantum from the start, its per-transaction record stays the size of a classical signature, so post-quantum security adds no size tax or throughput loss, and its privacy adds no proving delays. Throughput and finality figures will be published after benchmarks on the upgraded testnet."
+            "text": "EternaX Chain is built for market-speed settlement. It runs at 50,000 to 200,000 transactions per second for native payments and trading-venue operations, with 20 to 50 milliseconds soft finality and 400 to 520 milliseconds hard finality at seven clustered validators. Because it was designed post-quantum from the start, its per-transaction record stays the size of a classical signature, so post-quantum security costs about 2% of throughput instead of the 84 to 90% that retrofitted chains lose, and its privacy adds no proving delays."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://eternax.ai/eternax-chain.html#faq-finality",
+          "name": "What is EternaX Chain's finality time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EternaX Chain has two-step finality: 20 to 50 milliseconds soft finality, for fast execution, and 400 to 520 milliseconds hard finality at seven clustered validators, after which a transaction is settled and cannot be rolled back or reorganized. For comparison, Ethereum takes about 15 minutes to finalise and Solana about 12.8 seconds."
           }
         },
         {
@@ -1376,6 +1385,7 @@ body { background-color: var(--bg); color: var(--fg); }
       <div><dt>Settlement</dt><dd><strong>Atomic</strong> DvP, PvP and multi-leg, across any institutions' ledgers</dd></div>
       <div><dt>Privacy</dt><dd>Your <strong>own private ledger</strong>; operators see sealed instructions only</dd></div>
       <div><dt>Audit</dt><dd><strong>Scoped access</strong> for regulators and auditors; completeness provable</dd></div>
+      <div><dt>Speed</dt><dd><strong>50,000&ndash;200,000 TPS</strong>; 20&ndash;50 ms soft, 400&ndash;520 ms hard finality</dd></div>
       <div><dt>Security</dt><dd><strong>Zero</strong> quantum-vulnerable components; zero lattices</dd></div>
       <div><dt>Standards</dt><dd><strong>NIST-approved only</strong>, led by SLH-DSA (FIPS 205)</dd></div>
       <div><dt>Developers</dt><dd><strong>Solidity unchanged</strong>; EVM in private ledgers and the shared layer</dd></div>
@@ -1651,7 +1661,7 @@ body { background-color: var(--bg); color: var(--fg); }
           <tr><td>Circle Arc</td><td><span class="b p">Partial</span><span class="note">Opt-in</span></td><td><span class="b p">Partial</span><span class="note">Stablecoin-native</span></td><td><span class="b y">Yes</span></td><td><span class="b p">Partial</span><span class="note">Hash-based SLH-DSA verification live on mainnet (experimental); consensus classical</span></td><td><span class="score" aria-label="2.5/4"><i class="p"></i><i class="p"></i><i class="y"></i><i class="p"></i></span><span class="note">2.5/4</span></td><td>Mainnet</td></tr>
           <tr><td>ZKsync Prividium</td><td><span class="b p">Partial</span><span class="note">Selective disclosure</span></td><td><span class="b p">Partial</span><span class="note">Ethereum-anchored</span></td><td><span class="b y">Yes</span></td><td><span class="b x">No</span><span class="note">Inherits Ethereum timeline</span></td><td><span class="score" aria-label="2/4"><i class="p"></i><i class="p"></i><i class="y"></i><i class="x"></i></span><span class="note">2/4</span></td><td>Early deployments</td></tr>
           <tr><td>Hyperliquid</td><td><span class="b x">No</span><span class="note">Public by default</span></td><td><span class="b p">Partial</span></td><td><span class="b p">Partial</span><span class="note">HyperEVM</span></td><td><span class="b x">No</span><span class="note">secp256k1</span></td><td><span class="score" aria-label="1/4"><i class="x"></i><i class="p"></i><i class="p"></i><i class="x"></i></span><span class="note">1/4</span></td><td>Mainnet</td></tr>
-          <tr class="us"><td>EternaX Chain</td><td><span class="b y">Yes</span><span class="note">Each institution's own private ledger</span></td><td><span class="b y">Yes</span><span class="note">All-or-nothing across ledgers; native pledge</span></td><td><span class="b y">Yes</span><span class="note">Solidity unchanged</span></td><td><span class="b y">Yes</span><span class="note">NIST-only; zero lattices</span></td><td><span class="score" aria-label="4/4"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i></span><span class="note">4/4</span></td><td><strong>Public testnet</strong><span class="note">Rebuilding to this design</span></td></tr>
+          <tr class="us"><td>EternaX Chain</td><td><span class="b y">Yes</span><span class="note">Each institution's own private ledger</span></td><td><span class="b y">Yes</span><span class="note">All-or-nothing across ledgers; native pledge</span></td><td><span class="b y">Yes</span><span class="note">Solidity unchanged</span></td><td><span class="b y">Yes</span><span class="note">NIST-only; zero lattices; ~2% throughput cost; 50K&ndash;200K TPS</span></td><td><span class="score" aria-label="4/4"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i></span><span class="note">4/4</span></td><td><strong>Public testnet</strong><span class="note">Rebuilding to this design</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -1828,7 +1838,7 @@ body { background-color: var(--bg); color: var(--fg); }
   <div class="wrap">
     <span class="eyebrow">Performance</span>
     <h2>Post-quantum without the post-quantum tax</h2>
-    <p class="lede">Moving an existing chain to post-quantum signatures makes every transaction many times larger, and throughput drops with it. EternaX Chain was designed post-quantum from the start, so its per-transaction record stays the size of a classical signature.</p>
+    <p class="lede">Moving an existing chain to post-quantum signatures makes every transaction many times larger, and throughput drops with it. EternaX Chain was designed post-quantum from the start, so its per-transaction record stays the size of a classical signature. It runs at <strong>50,000&ndash;200,000 TPS</strong> with <strong>20&ndash;50 ms soft</strong> and <strong>400&ndash;520 ms hard finality</strong>, and post-quantum security costs about 2% of throughput.</p>
 
     <figure class="fig" aria-labelledby="v10a-t">
       <div class="fig-label">Fig. 9 &middot; Bytes per transaction (log scale)</div>
@@ -1844,10 +1854,16 @@ body { background-color: var(--bg); color: var(--fg); }
       <figcaption class="src">Permanent per-transaction record (design figure). Signature sizes from FIPS 204, FIPS 205 and the Falcon specification.</figcaption>
     </figure>
 
+    <div class="stats4" id="speed">
+      <div class="stat"><div class="n">50K&ndash;200K</div><div class="l">Transactions per second for native payments and trading-venue operations</div></div>
+      <div class="stat"><div class="n">20&ndash;50 ms</div><div class="l">Soft finality, for fast execution</div></div>
+      <div class="stat"><div class="n">400&ndash;520 ms</div><div class="l">Hard finality at seven clustered validators: settled, with no rollback</div></div>
+      <div class="stat"><div class="n">~2%</div><div class="l">Throughput cost of post-quantum security, versus 84&ndash;90% for chains that retrofit it</div></div>
+    </div>
     <div class="stats4 three">
-      <div class="stat"><div class="n">No size tax</div><div class="l">Post-quantum security without bigger transactions or lost throughput</div></div>
+      <div class="stat"><div class="n">No size tax</div><div class="l">Post-quantum security without bigger transactions</div></div>
       <div class="stat"><div class="n">No proving delays</div><div class="l">Privacy without heavy cryptographic proofs or special hardware</div></div>
-      <div class="stat pending"><div class="n">Benchmarks next</div><div class="l">Throughput and finality figures are published after benchmarks on the upgraded testnet</div></div>
+      <div class="stat"><div class="n">Under a second</div><div class="l">From instruction to final settlement, with no reorganization after hard finality</div></div>
     </div>
   </div>
 </section>
@@ -1975,7 +1991,7 @@ body { background-color: var(--bg); color: var(--fg); }
         <a href="#faq-for-institutions">For institutions</a>
         <a href="#faq-privacy-and-compliance">Privacy and compliance</a>
         <a href="#faq-security-and-standards">Security and standards</a>
-        <div class="stamp">42 questions &middot; Last reviewed December 6, 2026</div>
+        <div class="stamp">43 questions &middot; Last reviewed December 6, 2026</div>
       </nav>
       <div>
         <div class="faq-group"><h3 class="gh" id="faq-post-quantum-blockchains">Post-quantum blockchains</h3>
@@ -2004,7 +2020,8 @@ body { background-color: var(--bg); color: var(--fg); }
           <details class="faq" id="faq-is-eternax-chain-live" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Is EternaX Chain live?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">EternaX Chain runs as a public testnet, which has operated since November 2025 and processed over one million transactions. The testnet is being upgraded to the current design. Mainnet has not launched; the first institutions settle on testnet before mainnet.</p><div class="rel"><a href="#status">Status</a><a class="perma" href="#faq-is-eternax-chain-live">#</a></div></div></details>
           <details class="faq" id="faq-can-individuals-use-eternax-chain" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Can individuals and developers use EternaX Chain?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Yes, on the public testnet: developers can deploy Solidity contracts unchanged and anyone can explore the network. EternaX Chain mainnet is permissioned, so institutions and applications join through onboarding, and individuals will use it through those onboarded applications.</p><div class="rel"><a href="./pluto-testnet.html">Public testnet</a><a class="perma" href="#faq-can-individuals-use-eternax-chain">#</a></div></div></details>
           <details class="faq" id="faq-evm-compatible" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">Is EternaX Chain EVM compatible?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Yes. Solidity contracts deploy unchanged on EternaX Chain, on its shared settlement layer and inside private and consortium ledgers. Confidentiality depends on where an application runs, not on rewriting it.</p><div class="rel"><a href="#build">Build</a><a class="perma" href="#faq-evm-compatible">#</a></div></div></details>
-          <details class="faq" id="faq-how-fast" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">How fast is EternaX Chain?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">EternaX Chain is built for market-speed settlement. Because it was designed post-quantum from the start, its per-transaction record stays the size of a classical signature, so post-quantum security adds no size tax or throughput loss, and its privacy adds no proving delays. Throughput and finality figures will be published after benchmarks on the upgraded testnet.</p><div class="rel"><a href="#performance">Performance</a><a class="perma" href="#faq-how-fast">#</a></div></div></details>
+          <details class="faq" id="faq-how-fast" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">How fast is EternaX Chain?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">EternaX Chain is built for market-speed settlement. It runs at 50,000 to 200,000 transactions per second for native payments and trading-venue operations, with 20 to 50 milliseconds soft finality and 400 to 520 milliseconds hard finality at seven clustered validators. Because it was designed post-quantum from the start, its per-transaction record stays the size of a classical signature, so post-quantum security costs about 2% of throughput instead of the 84 to 90% that retrofitted chains lose, and its privacy adds no proving delays.</p><div class="rel"><a href="#performance">Performance</a><a class="perma" href="#faq-how-fast">#</a></div></div></details>
+          <details class="faq" id="faq-finality" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">What is EternaX Chain&#39;s finality time?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">EternaX Chain has two-step finality: 20 to 50 milliseconds soft finality, for fast execution, and 400 to 520 milliseconds hard finality at seven clustered validators, after which a transaction is settled and cannot be rolled back or reorganized. For comparison, Ethereum takes about 15 minutes to finalise and Solana about 12.8 seconds.</p></div></details>
         </div>
         <div class="faq-group"><h3 class="gh" id="faq-for-institutions">For institutions</h3>
           <details class="faq" id="faq-what-can-institutions-do" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary><h3 itemprop="name">What can institutions do on EternaX Chain?</h3></summary><div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Institutions use EternaX Chain for collateral mobility, repo and secured financing, payment-versus-payment settlement of tokenized deposits, issuance and settlement of tokenized funds and stablecoins, private trading venues, consortium workflows such as syndicated loans and trade finance, and regulatory oversight through a read-only regulator node.</p><div class="rel"><a href="#use-cases">Use cases</a><a class="perma" href="#faq-what-can-institutions-do">#</a></div></div></details>
