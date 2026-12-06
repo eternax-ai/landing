@@ -1307,7 +1307,7 @@ tbody tr:last-child td { border-bottom: none; }
 <tr><td><strong>Avalanche</strong></td><td>BENJI, ACRED, KKR SKHC</td><td>Not disclosed</td><td>secp256k1 (AVM/EVM)</td><td>No public PQ path</td><td><span class="risk-4">Critical Quantum Risk 4/5</span></td><td><span class="risk-4">Critical Quantum Risk 4/5</span></td><td>Public chain. Cross-chain integrations matter more than base-layer privacy.</td></tr>
 <tr><td><strong>GS DAP</strong></td><td>BNY/Goldman tokenized MMF mirrors</td><td>Not public</td><td>Private permissioned, exact algorithms not disclosed</td><td>Lower public-chain risk, higher migration/legal debt</td><td><span class="risk-3">High Quantum Risk 3/5</span></td><td><span class="risk-3">High Quantum Risk 3/5</span></td><td>Classical encryption protects inter-node privacy. When those keys break, historical flows become retroactively visible. Same HNDL exposure as Canton. Concentrated operator control.</td></tr>
 <tr><td><strong>Swift shared ledger</strong></td><td>Tokenized deposits, interoperability</td><td>Flow-scale</td><td>Standards stack, crypto not fully exposed</td><td>Migration burden high: multi-party standardization</td><td><span class="risk-3">High Quantum Risk 3/5</span></td><td><span class="risk-3">High Quantum Risk 3/5</span></td><td>Classical encryption protects inter-bank messaging. HNDL applies. PQ migration requires coordination across 11,000+ institutions.</td></tr>
-<tr class="row-green"><td><strong>EternaX</strong></td><td>PQ-native issuance: stablecoins, RWAs, tokenized funds, collateral, settlement</td><td>Testnet live. Institutional pilots.</td><td>SPHINCS+ (NIST FIPS 205) + SILMARILS 160-byte. Hash-only. No pairings, no BLS, no KZG.</td><td>PQ-native from genesis. Zero migration debt. ~2% TPS loss. 50,000+ TPS, ~120ms finality.</td><td><span class="risk-0">0/5</span></td><td><span class="risk-0">0/5</span></td><td>The only EVM-compatible PQ-native L1. Auditable privacy. Validator-blind confidentiality. MEV-zero. No classical primitives to migrate. New issuance starts here.</td></tr>
+<tr class="row-green"><td><strong>EternaX</strong></td><td>PQ-native issuance: stablecoins, RWAs, tokenized funds, collateral, settlement</td><td>Testnet live. Institutional pilots.</td><td>SPHINCS+ (NIST FIPS 205) + SILMARILS 160-byte. Hash-only. No pairings, no BLS, no KZG.</td><td>PQ-native from genesis. Zero migration debt. ~2% TPS loss. 50,000-200,000 TPS, 20-50ms soft and 400-520ms hard finality.</td><td><span class="risk-0">0/5</span></td><td><span class="risk-0">0/5</span></td><td>The only EVM-compatible PQ-native L1. Auditable privacy. Validator-blind confidentiality. MEV-zero. No classical primitives to migrate. New issuance starts here.</td></tr>
 </tbody>
 </table>
 </div>
@@ -1515,7 +1515,7 @@ tbody tr:last-child td { border-bottom: none; }
 
 <p><strong>Novel where novelty matters:</strong> <a href="https://arxiv.org/abs/2605.03230">SILMARILS</a> (Khodaiemehr, Bagheri, Feng, Porechna; arXiv:2605.03230, UBC and EternaX Labs, May 2026). 160-byte information-theoretic authentication record. 49x smaller than standalone SPHINCS+. Forgery probability ~1/2<sup>255</sup>. Hash-only crypto stack: no pairings, no BLS, no KZG.</p>
 
-<p><strong>Performance:</strong> EternaX loses ~2% throughput under PQ operation (50,000+ TPS to ~49,000+ TPS). Solana loses ~90%. Ethereum models at ~84%. Canton loses ~88%. Finality ~120ms.</p>
+<p><strong>Performance:</strong> EternaX loses ~2% throughput under PQ operation and runs at 50,000-200,000 TPS. Solana loses ~90%. Ethereum models at ~84%. Canton loses ~88%. Finality: 20-50ms soft, 400-520ms hard.</p>
 
 <p><strong>EVM compatible:</strong> existing Solidity DeFi protocols deploy with minimal modifications and automatically inherit PQ security and institutional privacy.</p>
 
@@ -1527,7 +1527,7 @@ tbody tr:last-child td { border-bottom: none; }
 <p>The ~$300 trillion tokenization opportunity will choose its rails in the next 3-5 years. The infrastructure that wins will carry institutional value for decades.</p>
 <p>Start with new issuance. Launch the next share class, stablecoin, RWA, collateral pilot, or settlement corridor on PQ-native rails.</p>
 <p>Deploy your existing Solidity contracts on EternaX testnet. Issue a PQ-native stablecoin wrapper. Test collateral movement with auditable privacy. Build evidence before full migration.</p>
-<p style="font-size:0.88rem; opacity:0.85; font-family:'IBM Plex Sans',sans-serif;">Testnet live: 1M+ transactions. 475K+ prediction market bets. 50,000+ TPS. ~120ms finality. Zero migration debt.</p>
+<p style="font-size:0.88rem; opacity:0.85; font-family:'IBM Plex Sans',sans-serif;">Testnet live: 1M+ transactions. 475K+ prediction market bets. 50,000-200,000 TPS. 20-50ms soft, 400-520ms hard finality. Zero migration debt.</p>
 <a href="mailto:info@eternax.ai" class="cta-link">Book an Institutional Pilot Call</a>
 </div>
 </div>
