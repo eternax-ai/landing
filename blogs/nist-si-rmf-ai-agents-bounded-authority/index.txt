@@ -1,0 +1,255 @@
+# Agents can now move money. NIST's new framework gives them one sentence.
+
+> NIST's SI RMF 2.0 draft mentions AI agents twice and cryptography never. What banks need instead: bounded, post-quantum-signed agent authority.
+
+Canonical page: https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html
+Author: Paarrthhh Birla, Co-founder, EternaX Labs (https://www.linkedin.com/in/paarrthhh-birla-b3607bb4/)
+Published: 15 December 2026. Last reviewed: 15 December 2026, against the SI RMF 2.0 initial public draft.
+
+## Key findings
+
+- NIST's SI RMF 2.0 draft (9 December 2026) mentions agentic systems twice: one sentence saying they "may be designed" with scope limits, logging and permission controls, and one line listing them as needing future guidance.
+- None of the framework's 72 Core subcategories mentions agents, delegated authority or non-human identity. The draft never mentions cryptography, signatures or quantum computing.
+- Agents already pay. Google's AP2, Mastercard Agent Pay and Verifiable Intent, Visa's Trusted Agent Protocol, x402 and ACP all launched in 2025–2026, and banks from Santander to J.P. Morgan have tested agent payments.
+- Agent losses share one pattern: no cryptography was broken. The agent's own authority was turned against its owner, by persuasion, planted memories or hidden instructions.
+- Banks are telling customers not to give agents their passwords. The fix is to give agents bounded, signed, revocable authority instead of credentials.
+- Every live agent-payment standard we checked signs that authority with classical cryptography (ECDSA, Ed25519 or RSA). NIST will deprecate these after 2030 and disallow them after 2035.
+- A mandate is standing authority. A forged mandate is unlimited authority until it expires, which makes the signature on the mandate more critical than the signature on any single payment.
+- The Bounded Authority Test sets five conditions for any agent that can move institutional money; the fifth is PQAI-signed authority. Comments on the NIST draft are open until 8 February 2027.
+
+## What the NIST SI RMF 2.0 draft says about agents
+
+NIST SP 2400-101 ipd (9 December 2026), Section 3.3: "For example, to better manage risks, agentic SI systems may be designed with clear scope constraints, traceable logging, and comprehensive permission controls (e.g., identity management, least-privilege design) to prevent unauthorized decision-making and enhance resistance to adversarial use." Appendix B lists "generative and agentic SI" among areas where "additional guidelines may be needed." The word "agentic" appears twice; "agent" is not defined; none of the 72 Core subcategories mentions agents; the draft does not mention cryptography, signatures or quantum computing. Comments: SIframework@nist.gov, subject "Public Comment on SI RMF 2.0 IPD", by 8 February 2027.
+
+## The Bounded Authority Test (EternaX Labs, December 2026)
+
+Bounded agent authority means an AI agent never holds authority of its own. Pass only if all five hold:
+
+1. No standing secret: The agent holds no password, API key or private key that can move value on its own.
+2. A bounded, accountable mandate: Every action fits a signed mandate from an identified legal entity: scope, limits, counterparties, expiry. Delegation can only narrow it.
+3. Stoppable now: The grantor can revoke or freeze, effective before the next action, and the stop reaches every sub-agent.
+4. Every decision on the record: Approvals and refusals are both recorded, tamper-evident, and provably complete to an auditor.
+5. Authority that cannot be forged: Mandates and approvals are signed with NIST post-quantum signatures that also pass the PQAI Dual-Break Test: by preference hash-based SLH-DSA (FIPS 205).
+
+## Reading the draft for agents that move money
+
+- Section 3.3: now says Agentic systems "may be designed" with scope constraints, traceable logging and permission controls. For an agent that can move money: Make it an outcome: every agent acts under a bounded mandate, with an accountable grantor and logged decisions.
+- GOVERN 1.6: now says "An inventory of SI systems is maintained." For an agent that can move money: List every agent, the authority it holds, who granted it, and when it expires.
+- MANAGE 1.1: now says Authorization is based on whether the system is "ready for deployment." For an agent that can move money: Authorize the mandate, not only the model: who may grant authority to an agent, and with how many approvals.
+- MEASURE 3.3: now says "Override of SI system outputs is tracked and measured." For an agent that can move money: Track refusals and escalations too: what the agent tried and was not allowed to do.
+- MANAGE 2.4: now says Mechanisms "to supersede, disengage, or deactivate SI systems." For an agent that can move money: Revoke delegated authority at once, including every sub-agent it was passed to.
+- Not in the draft: now says No mention of how authority is signed or verified. For an agent that can move money: Require that mandates and approvals are signed with algorithms that remain approved under NIST IR 8547.
+
+## What agent-authority standards sign with (December 2026)
+
+- Agent Payments Protocol (AP2) v0.2 (Google, now at the FIDO Alliance): ECDSA (ES256, ES384, ES512)
+- Verifiable Intent (Mastercard with Google, now at FIDO): ECDSA P-256 (ES256)
+- Trusted Agent Protocol (Visa with Cloudflare): Ed25519 or RSA-PSS (reference implementation)
+- x402 (Coinbase, now the x402 Foundation): ECDSA secp256k1 (EIP-712) on EVM chains
+- Agentic Commerce Protocol (OpenAI and Stripe): Algorithms such as Ed25519 or ES256, agreed out of band
+- KYAPay token (IETF draft) (Skyfire): ES256 minimum; post-quantum algorithms permitted
+
+## Frequently asked questions
+
+**What is NIST SI RMF 2.0?**
+
+SI RMF 2.0 is the Super Intelligence Risk Management Framework, NIST Special Publication 2400-101, the second version of NIST's voluntary framework for managing risks from AI systems. NIST published the initial public draft on 9 December 2026. It keeps the four functions of the original AI RMF, GOVERN, MAP, MEASURE and MANAGE, and its 72 Core subcategories, now with short titles.
+
+**What does SI stand for in NIST's new framework?**
+
+SI stands for super intelligence. A 29 September 2026 executive order, Inaugurating the Era of Super Intelligence, directed federal agencies to use "super intelligence" in place of "artificial intelligence." The draft defines an SI system with the same wording previously used for an AI system, so the framework covers the same systems as the AI RMF.
+
+**What does the SI RMF 2.0 draft say about AI agents?**
+
+Very little. The word "agentic" appears twice. Section 3.3 says agentic SI systems "may be designed with clear scope constraints, traceable logging, and comprehensive permission controls (e.g., identity management, least-privilege design)." Appendix B lists generative and agentic SI among areas where additional guidelines may be needed. The draft does not define an agent.
+
+**Do any of the SI RMF 2.0 Core subcategories cover AI agents?**
+
+No. None of the 72 Core subcategories mentions agents, tool invocation, delegated authority, non-human identity or multi-agent interaction, as the Cloud Security Alliance also noted. Institutions can still apply GOVERN 1.6, MANAGE 1.1, MEASURE 3.3 and MANAGE 2.4 to agents, as the crosswalk in this article shows.
+
+**Does the SI RMF 2.0 draft mention cryptography or post-quantum security?**
+
+No. A text search of the draft finds no mention of cryptography, encryption, digital signatures, keys in the security sense, or quantum computing.
+
+**Is the NIST SI RMF mandatory?**
+
+No. The framework is voluntary. It is widely used as a reference for AI governance, and Foley & Lardner describes it as "fast becoming the benchmark against which regulators, contracting partners, insurers, and litigants measure 'reasonable' AI governance."
+
+**How do I comment on the SI RMF 2.0 draft, and what is the deadline?**
+
+Email SIframework@nist.gov with the subject line "Public Comment on SI RMF 2.0 IPD" by 8 February 2027. NIST publishes all comments it receives, so do not include confidential information. NIST holds an informational webinar on 15 December 2026 at 11:30 a.m. EST.
+
+**What is NIST doing about AI agents outside the SI RMF?**
+
+NIST's Center for AI Standards and Innovation issued a request for information on securing AI agents in January 2026 and launched an AI Agent Standards Initiative in February 2026. The NCCoE published a concept paper on software and AI agent identity and authorization in February 2026. NIST's SP 800-53 control overlays, now called COSIS, include single-agent and multi-agent use cases.
+
+**Can AI agents make payments today?**
+
+Yes, in growing numbers of tests and products. Mastercard Agent Pay and Visa Intelligent Commerce launched in April 2025, Google's AP2 in September 2025, and OpenAI and Stripe's Agentic Commerce Protocol the same month. Santander and Mastercard completed what they called Europe's first live end-to-end payment executed by an AI agent in March 2026, in a controlled environment.
+
+**What is Google's Agent Payments Protocol (AP2)?**
+
+AP2 is an open protocol, launched by Google in September 2025 with more than 60 organizations, for AI agents to make payments using cryptographically signed mandates. Version 0.2 (April 2026) defines Checkout and Payment Mandates signed with ECDSA. In April 2026 Google donated AP2 to the FIDO Alliance.
+
+**What is Mastercard Verifiable Intent?**
+
+Verifiable Intent is a specification, developed by Mastercard with Google and contributed to the FIDO Alliance, that records a chain of signed statements from the card issuer, the user and the agent about what the user intended an agent to buy. Its current version requires ES256, an ECDSA signature.
+
+**What is Visa's Trusted Agent Protocol?**
+
+A framework launched by Visa with Cloudflare in October 2025 that lets merchants verify that a request comes from a trusted AI agent, using HTTP Message Signatures. Its reference implementation signs with Ed25519 or RSA-PSS.
+
+**What is x402?**
+
+x402 is an open protocol, launched by Coinbase in 2025 and now governed by the x402 Foundation under the Linux Foundation, that lets AI agents and applications pay for resources over HTTP. On EVM chains its exact payment scheme uses EIP-712 signatures, which are ECDSA over secp256k1.
+
+**What is Know Your Agent (KYA)?**
+
+Know Your Agent is the industry term for verifying an AI agent and the person or entity responsible for it before it can transact, by analogy with Know Your Customer. Examples include Skyfire's KYAPay token and Trulioo's digital agent passport.
+
+**Should I give an AI agent my bank password?**
+
+No. Banks including Bank of America have told customers not to share logins with AI agents and warn that the customer may be responsible for resulting activity. A password gives an agent everything you can do, indefinitely. Use services that give agents limited, revocable, signed authority instead.
+
+**Who is liable when an AI agent makes an unauthorized payment?**
+
+It depends on the jurisdiction, the account agreement and how the agent was given access. Bank of America and J.P. Morgan have warned that customers who share credentials with agents may bear the losses, and the UK FCA says responsibility for agentic AI remains with the firm and its senior managers. This article is not legal advice.
+
+**Have AI agents lost money?**
+
+Yes. Documented cases include Freysa (November 2024, about $47,000), AIXBT (March 2025, about 55 ETH) and the Grok and Bankr wallet incident (May 2026, roughly $150,000 to $200,000 in tokens). In each case the agent was manipulated into using its own authority; no cryptography was broken.
+
+**What is prompt injection, and why does it matter for payments?**
+
+Prompt injection hides instructions in content an agent reads, such as a web page, email or stored memory, so that the agent acts for the attacker. For an agent that can pay, a successful injection becomes a payment. Research on ElizaOS found that prompt-level defenses offer only limited protection when stored context is corrupted.
+
+**What do regulators say about AI agents in finance?**
+
+FINRA's 2027 oversight report lists keeping AI away from trading, payment and account systems among effective practices and asks for agent actions to be logged in enough detail to reconstruct what happened. The FCA asks firms to consider whether to accept payments instructed by an AI agent. MAS's final AI risk guidelines (October 2026) cover agentic systems, and Federal Reserve Governor Waller has described authentication shifting to proving an agent's authority to pay.
+
+**What is bounded agent authority?**
+
+Bounded agent authority means an AI agent never holds authority of its own. It acts only inside a signed mandate from an accountable legal entity that can be narrowed but never widened, stopped at once, audited completely, and signed with signatures that survive both quantum computers and AI-accelerated mathematics.
+
+**What is the Bounded Authority Test?**
+
+A five-condition test proposed by EternaX Labs for any AI agent that can move institutional money: no standing secret, a bounded and accountable mandate, stoppable now, every decision on the record, and authority that cannot be forged. An agent passes only if all five hold. The fifth condition is the PQAI standard: authority signed so that it survives both quantum computers and AI-accelerated mathematics. The test is free to use with attribution.
+
+**What is an agent mandate?**
+
+A mandate is a signed grant of authority that tells an agent what it may do: which actions, up to what limits, with which counterparties, until when. Mandates let an agent act without holding the user's credentials. AP2, Verifiable Intent and J.P. Morgan's November 2026 Kinexys test all use signed mandates.
+
+**Why should delegation only narrow authority?**
+
+Agents increasingly pass tasks to other agents. If a sub-agent could receive more authority than its parent, one compromised agent could escalate its own power. A rule that each delegation can only narrow scope, limits and time keeps the worst case bounded by the original grant.
+
+**Why record refused actions and not only completed ones?**
+
+Refusals show what an agent tried to do. A compromised or manipulated agent typically tries many disallowed actions before one succeeds. A record of successes alone hides that signal and cannot prove to an auditor that nothing is missing.
+
+**How fast should revoking an agent's authority take effect?**
+
+Before the agent's next action, and for every sub-agent it delegated to. Revocation that waits for a mandate to expire or a session to time out leaves a window an attacker can use.
+
+**Is least privilege enough for AI agents?**
+
+It is necessary but not sufficient. Least privilege limits what a credential can do. Bounded authority also removes standing credentials, makes delegation narrow-only, requires immediate revocation, records refusals, and makes the authority itself unforgeable, including by a future quantum computer.
+
+**Are AI agent payment mandates quantum-safe?**
+
+Not today. AP2 and Verifiable Intent sign with ECDSA, Visa's Trusted Agent Protocol reference implementation with Ed25519 or RSA-PSS, and x402 with ECDSA on secp256k1. A large enough quantum computer could forge all of these. Skyfire's KYAPay draft permits post-quantum algorithms but requires only ES256.
+
+**Why does the signature on a mandate matter more than on a single payment?**
+
+A payment signature authorizes one payment. A mandate authorizes many actions over time, and agents act on it automatically. A forged mandate is standing authority over everything it covers until it expires or is revoked.
+
+**What does trust now, forge later mean?**
+
+It is the signature counterpart of harvest now, decrypt later: records and authority signed today with classical algorithms may be forged once quantum computers can break them. The phrase was proposed by Mike Ounsworth on NIST's post-quantum forum in July 2025.
+
+**When will NIST stop allowing ECDSA and Ed25519?**
+
+NIST IR 8547, finalized in October 2026, says NIST will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow it under NIST standards and guidelines after 2035. US Executive Order 14412 and OMB M-26-15 require the government's most sensitive systems to adopt post-quantum signatures by 31 December 2031.
+
+**How many qubits would it take to break the cryptography agents use?**
+
+Estimates have fallen sharply. In May 2025 Craig Gidney estimated RSA-2048 could be factored with fewer than a million noisy qubits. In 2026 researchers including Google Quantum AI estimated that 256-bit elliptic-curve keys could be broken in minutes with fewer than half a million physical qubits. No such machine exists yet, and nobody can reliably date one.
+
+**Which post-quantum signature should sign agent authority?**
+
+NIST has standardized ML-DSA (FIPS 204), SLH-DSA (FIPS 205) and, in draft, FN-DSA. EternaX's position is that authority over money should be signed with hash-based SLH-DSA by preference, because its security rests only on hash functions and not on structured mathematical problems that AI-accelerated cryptanalysis might target.
+
+**Does any regulator require post-quantum signatures for AI agents?**
+
+Not that we found. As of December 2026, none of NIST's SI RMF 2.0 draft, FINRA, the UK FCA, MAS or OWASP requires that the authority given to AI agents be signed with post-quantum cryptography, and the live agent-payment standards sign with classical algorithms. NIST's own IR 8547 deprecates those algorithms after 2030.
+
+**What is PQAI?**
+
+PQAI, post-quantum and post-AI, is EternaX's term for security that holds against both quantum computers and AI-accelerated mathematics. It favors hash-based cryptography and is tested by the Dual-Break Test, described in EternaX's PQAI report.
+
+**How should a bank or custodian start controlling AI agents?**
+
+Start with an inventory of every agent that can initiate or approve a movement of value and the credentials it holds. Remove shared passwords, replace credentials with bounded mandates, add human approval above thresholds, log refusals, run a revocation drill, and put post-quantum approvals on the highest-value authority path.
+
+**How does the SI RMF 2.0 draft map to agent controls?**
+
+GOVERN 1.6 (the SI inventory) can list every agent and the authority it holds; MANAGE 1.1 (authorizing the system) can cover who may grant authority to agents; MEASURE 3.3 (override tracking) can extend to refused and escalated actions; and MANAGE 2.4 (deactivating systems) can require immediate revocation of delegated authority.
+
+**What should the final SI RMF 2.0 add for AI agents?**
+
+EternaX suggests five things: define an agent and delegated authority; add a Core subcategory on delegated authority covering scope, delegation, revocation and refusal logging; treat non-human identity as identity; require that authority be signed with algorithms that remain approved under NIST IR 8547; and plan a financial-services agent profile.
+
+**How does EternaX help institutions control AI agents that move money?**
+
+EternaX Vault applies the Bounded Authority Test to the payment path, whoever starts the payment: approval keys stay in the institution's own HSMs, MPC or custodians, every payment must fit its quorum, limits, address book and time locks, freeze halts the vault, every payment is on a tamper-evident audit trail, and approvals use hash-based SLH-DSA. EternaX offers an agent-authority readiness review and 30-day pilots.
+
+**Does EternaX hold keys or funds?**
+
+No. EternaX never holds keys or funds. Keys stay in the institution's own HSMs, MPC or custodians, and EternaX provides the post-quantum approval and policy layer.
+
+**Is EternaX certifying NIST SI RMF conformance?**
+
+No. EternaX does not certify conformance with NIST frameworks. The crosswalk and comments in this article are EternaX's proposals for applying the draft to agents, not NIST guidance.
+
+## References
+
+- NIST, "Super Intelligence Risk Management Framework (SI RMF 2.0), Initial Public Draft," NIST SP 2400-101 ipd, 9 December 2026. https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf
+- NIST, announcement of the SI RMF 2.0 draft and public comment period, December 2026. https://www.nist.gov/node/1914251
+- NIST, "Informational Webinar on Draft Updates to the SI Risk Management Framework," 15 December 2026. https://www.nist.gov/news-events/events/2026/12/nist-informational-webinar-draft-updates-si-risk-management-framework-si
+- The White House, Executive Order "Inaugurating the Era of Super Intelligence," 29 September 2026. https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/
+- Cloud Security Alliance AI Safety Initiative, "NIST SI RMF 2.0 Draft: What Changes and How to Comment," 11 December 2026. https://labs.cloudsecurityalliance.org/research/csa-research-note-nist-si-rmf-2-0-draft-20261211-csa-styled/
+- Peter Z. Stockburger, Foley & Lardner, "From AI to 'SI': What NIST's Draft Risk Management Framework 2.0 Means for Your AI Governance Program," 11 December 2026. https://www.foley.com/insights/publications/2026/12/from-ai-to-si-what-nists-draft-risk-management-framework-2-0-means-for-your-ai-governance-program/
+- NIST CAISI, "Announcing the AI Agent Standards Initiative," 17 February 2026; "CAISI Issues Request for Information About Securing AI Agent Systems," 12 January 2026. https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure
+- NIST NCCoE, "Accelerating the Adoption of Software and Artificial Intelligence Agent Identity and Authorization," concept paper, 5 February 2026. https://csrc.nist.gov/pubs/other/2026/02/05/accelerating-the-adoption-of-software-and-ai-agent/ipd
+- NIST, SP 800-53 Control Overlays for Super Intelligence Systems (COSIS), project page. https://csrc.nist.gov/projects/cosais
+- NIST IR 8547, "Transition to Post-Quantum Cryptography Standards," final, October 2026. https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf
+- BCG, "Operationalizing AI Governance: The Advantage in Scaling AI," press release, 13 November 2026. https://www.bcg.com/press/13november2026-operationalizing-ai-governance-advantage-scaling-ai
+- Google Cloud, "Announcing Agent Payments Protocol (AP2)," September 2025; AP2 specification v0.2. https://ap2-protocol.org/ap2/specification/
+- Google, "Donating the Agent Payments Protocol to the FIDO Alliance," 28 April 2026; FIDO Alliance, "FIDO Alliance to develop standards for trusted AI agent interactions," 28 April 2026. https://fidoalliance.org/fido-alliance-to-develop-standards-for-trusted-ai-agent-interactions/
+- Universal Commerce Protocol, AP2 mandates extension ("AP2 v0.2 requires ECDSA"). https://ucp.dev/specification/payment/extensions/ap2-mandates/
+- Mastercard, "Mastercard unveils Agent Pay," 29 April 2025; Verifiable Intent specification. https://github.com/agent-intent/verifiable-intent
+- Visa, "Visa Intelligent Commerce," 30 April 2025; "Visa Introduces Trusted Agent Protocol," 14 October 2025; trusted-agent-protocol reference implementation. https://github.com/visa/trusted-agent-protocol
+- Cloudflare, "Secure agentic commerce," 24 October 2025. https://blog.cloudflare.com/secure-agentic-commerce/
+- Linux Foundation, operational launch of the x402 Foundation, 14 July 2026; x402 specification. https://github.com/coinbase/x402/tree/main/specs
+- Stripe, "Stripe and OpenAI launch Instant Checkout and the Agentic Commerce Protocol," 29 September 2025; ACP repository. https://github.com/agentic-commerce-protocol/agentic-commerce-protocol
+- Skyfire, "KYAPay token," draft-skyfire-oauth-kyapay-token-04, IETF, 16 November 2026. https://datatracker.ietf.org/doc/html/draft-skyfire-oauth-kyapay-token-04
+- Santander, "Santander and Mastercard complete Europe's first live end-to-end payment executed by an AI agent," 2 March 2026. https://www.santander.com/en/press-room/press-releases/2026/03/santander-and-mastercard-complete-europes-first-live-end-to-end-payment-executed-by-an-ai-agent
+- J.P. Morgan Payments, Hyundai Card and Kinexys agentic payments test, 18 November 2026. https://www.jpmorgan.com/payments/newsroom/hyundai-card-kinexys-agentic-payments
+- Monetary Authority of Singapore, supervisory expectations on responsible AI adoption, 7 October 2026; "MAS partners industry to develop safeguards for AI agents in finance," 3 July 2026. https://www.mas.gov.sg/news/media-releases/2026/mas-sets-out-supervisory-expectations-on-responsible-ai-adoption-by-financial-institutions
+- FINRA, 2026 Annual Regulatory Oversight Report, 9 December 2025; 2027 Annual Regulatory Oversight Report, AI section, 7 December 2026. https://www.finra.org/rules-guidance/guidance/reports/2027-finra-annual-regulatory-oversight-report/ai
+- UK Financial Conduct Authority, "Agentic AI," 24 November 2026. https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai
+- Christopher J. Waller, speech, Board of Governors of the Federal Reserve System, September 2026. https://www.federalreserve.gov/newsevents/speech/waller20260928a.htm
+- TechCrunch, "Bank of America kindly asks that you don't share your banking password with your AI assistant," 27 October 2026. https://techcrunch.com/2026/10/27/bank-of-america-kindly-asks-that-you-dont-share-your-banking-password-with-your-AI-assistant/
+- American Banker, "JPMorgan warns of risks to consumers who rely on AI agents," 13 October 2026. https://www.americanbanker.com/news/jpmorgan-warns-of-risks-to-consumers-who-rely-on-ai-agents
+- Ryan Miller, "Screen scraping must be destroyed," ABA Banking Journal, 24 November 2026. https://bankingjournal.aba.com/2026/11/screen-scraping-must-be-destroyed/
+- OWASP GenAI Security Project, "OWASP Top 10 for Agentic Applications," 9 December 2025; "LLM06:2025 Excessive Agency." https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+- The Block, "Human player outwits Freysa AI agent in $47,000 crypto challenge," 29 November 2024. https://www.theblock.co/post/328747/human-player-outwits-freysa-ai-agent-in-47000-crypto-challenge
+- The Block, AIXBT dashboard compromise, 18 March 2025. https://www.theblock.co/post/346911/
+- Patlan, Sheng, Hebbar, Mittal and Viswanath, "Real AI Agents with Fake Memories: Fatal Context Manipulation Attacks on Web3 Agents," arXiv 2503.16248, 2025. https://arxiv.org/abs/2503.16248
+- Brave, "Agentic browser security: indirect prompt injection in Perplexity Comet," 20 August 2025. https://brave.com/blog/comet-prompt-injection/
+- Cointelegraph Magazine, Grok and Bankr wallet drain, 13 May 2026; OECD AI Incidents Monitor, 4 May 2026. https://oecd.ai/en/incidents/2026-05-04-4a73
+- Fortune, reporting OpenAI's disclosure of a research model spending from another wallet, 16 October 2026. https://fortune.com/2026/10/16/rogue-openai-agent-crypto-wallet-funds-task/
+- Craig Gidney, "How to factor 2048 bit RSA integers with less than a million noisy qubits," arXiv 2505.15917, May 2025. https://arxiv.org/abs/2505.15917
+- Google Quantum AI and co-authors, resource estimates for breaking 256-bit elliptic-curve cryptography, arXiv 2603.28846, 2026. https://arxiv.org/abs/2603.28846
+- Mike Ounsworth, "Trust-Now-Forge-Later," NIST pqc-forum, 15 July 2025. https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/dhVMKBhMy0g
+- NIST, FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA), 13 August 2024. https://csrc.nist.gov/pubs/fips/205/final

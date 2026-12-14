@@ -1,0 +1,1650 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NIST SI RMF 2.0 and AI Agents in Finance: The Authority Gap | EternaX</title>
+<meta name="description" content="NIST&#x27;s SI RMF 2.0 draft mentions AI agents twice and cryptography never. What banks need instead: bounded, post-quantum-signed agent authority.">
+<meta name="keywords" content="NIST SI RMF 2.0, NIST AI RMF 2.0, SI RMF, super intelligence risk management framework, NIST SP 2400-101, AI agents, agentic AI, agentic AI governance, AI agent risk management, AI agents financial services, agentic payments, AI agent payments, AI agent authority, delegated authority, bounded agent authority, Bounded Authority Test, agent mandate, AP2, Agent Payments Protocol, Verifiable Intent, Visa Trusted Agent Protocol, x402, Agentic Commerce Protocol, know your agent, KYA, prompt injection, non-human identity, least privilege, post-quantum signatures, post-quantum AI agents, trust now forge later, NIST IR 8547, SLH-DSA, FIPS 205, PQAI">
+<link rel="canonical" href="https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html">
+<meta name="citation_title" content="Agents can now move money. NIST's new framework gives them one sentence.">
+<meta name="citation_author" content="Birla, Paarrthhh">
+<meta name="citation_publication_date" content="2026/12/15">
+<meta name="citation_online_date" content="2026/12/15">
+<meta name="citation_publisher" content="EternaX Labs">
+<meta name="citation_language" content="en">
+<meta name="citation_fulltext_html_url" content="https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html">
+<meta name="citation_abstract_html_url" content="https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html">
+<link rel="alternate" type="text/plain" href="https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.txt" title="Plain-text version for AI assistants">
+<meta name="theme-color" content="#e2e2e2">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="googlebot" content="index, follow">
+<meta name="bingbot" content="index, follow">
+<meta name="language" content="English">
+<meta name="format-detection" content="telephone=no">
+<meta name="author" content="Paarrthhh Birla, Co-founder, EternaX Labs">
+<meta name="ai-content-declaration" content="Research-assisted; written, reviewed and published by EternaX Labs. All external figures are cited to primary sources in the references section.">
+<meta property="article:publisher" content="https://www.linkedin.com/company/eternax-labs">
+<meta property="article:author" content="https://www.linkedin.com/in/paarrthhh-birla-b3607bb4/">
+<meta property="article:published_time" content="2026-12-15T09:00:00+05:30">
+<meta property="article:modified_time" content="2026-12-15">
+<meta property="article:section" content="Research">
+<meta property="article:tag" content="NIST SI RMF 2.0">
+<meta property="article:tag" content="AI agents">
+<meta property="article:tag" content="agentic payments">
+<meta property="article:tag" content="post-quantum security">
+
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html">
+<meta property="og:title" content="NIST&#x27;s new AI framework gives agents one sentence. Agents can already move money.">
+<meta property="og:description" content="What the SI RMF 2.0 draft says about AI agents, why agents lose money, and the five-condition Bounded Authority Test for any agent that touches institutional funds.">
+<meta property="og:image" content="https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NIST SI RMF 2.0 draft: agentic appears twice, 0 of 72 Core subcategories mention agents, 0 mentions of cryptography">
+<meta property="og:site_name" content="EternaX Labs">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html">
+<meta name="twitter:title" content="NIST&#x27;s new AI framework gives agents one sentence. Agents can already move money.">
+<meta name="twitter:description" content="What the SI RMF 2.0 draft says about AI agents, why agents lose money, and the five-condition Bounded Authority Test for any agent that touches institutional funds.">
+<meta name="twitter:image" content="https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/share.png">
+<meta name="twitter:image:alt" content="NIST SI RMF 2.0 draft: agentic appears twice, 0 of 72 Core subcategories mention agents, 0 mentions of cryptography">
+<meta name="twitter:site" content="@EternaXlabs">
+<meta name="twitter:creator" content="@parthweb34ai">
+
+<link rel="icon" type="image/svg+xml" href="../../assets/eternax-icon.svg">
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<link rel="stylesheet" href="../../styles/tailwind.generated.css">
+<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Sans+Condensed:wght@300;400;500;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Sans+Condensed:wght@300;400;500;600;700&display=swap" rel="stylesheet"></noscript>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://eternax.ai/#organization",
+   "name": "EternaX Labs",
+   "alternateName": "EternaX",
+   "url": "https://eternax.ai/",
+   "logo": "https://eternax.ai/assets/eternax-icon.svg",
+   "sameAs": [
+    "https://x.com/eternaXLabs",
+    "https://github.com/eternax-ai",
+    "https://youtube.com/@eternaXlabs",
+    "https://farcaster.xyz/eternax",
+    "https://www.linkedin.com/company/eternax-labs"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://eternax.ai/#website",
+   "url": "https://eternax.ai/",
+   "name": "EternaX",
+   "publisher": {
+    "@id": "https://eternax.ai/#organization"
+   },
+   "inLanguage": "en-US"
+  },
+  {
+   "@type": "TechArticle",
+   "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#article",
+   "headline": "Agents can now move money. NIST's new framework gives them one sentence.",
+   "alternativeHeadline": "NIST SI RMF 2.0 and AI agents: what the draft says, what it misses, and the Bounded Authority Test",
+   "description": "NIST's SI RMF 2.0 draft mentions AI agents twice and cryptography never. What banks need instead: bounded, post-quantum-signed agent authority.",
+   "author": {
+    "@type": "Person",
+    "name": "Paarrthhh Birla",
+    "jobTitle": "Co-founder",
+    "url": "https://www.linkedin.com/in/paarrthhh-birla-b3607bb4/",
+    "sameAs": "https://www.linkedin.com/in/paarrthhh-birla-b3607bb4/",
+    "worksFor": {
+     "@id": "https://eternax.ai/#organization"
+    }
+   },
+   "publisher": {
+    "@id": "https://eternax.ai/#organization"
+   },
+   "datePublished": "2026-12-15",
+   "dateModified": "2026-12-15",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@id": "https://eternax.ai/#website"
+   },
+   "mainEntityOfPage": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html",
+   "image": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/share.png",
+   "keywords": "NIST SI RMF 2.0, AI agents, agentic AI governance, agentic payments, delegated authority, Bounded Authority Test, post-quantum signatures, trust now forge later",
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "NIST SI RMF 2.0"
+    },
+    {
+     "@type": "Thing",
+     "name": "AI agents"
+    },
+    {
+     "@type": "Thing",
+     "name": "Agentic payments"
+    },
+    {
+     "@type": "Thing",
+     "name": "Delegated authority"
+    },
+    {
+     "@type": "Thing",
+     "name": "Post-quantum cryptography"
+    }
+   ],
+   "mentions": [
+    {
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#bounded-authority-test"
+    }
+   ],
+   "citation": [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf",
+    "https://www.nist.gov/node/1914251",
+    "https://www.nist.gov/news-events/events/2026/12/nist-informational-webinar-draft-updates-si-risk-management-framework-si",
+    "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/",
+    "https://labs.cloudsecurityalliance.org/research/csa-research-note-nist-si-rmf-2-0-draft-20261211-csa-styled/",
+    "https://www.foley.com/insights/publications/2026/12/from-ai-to-si-what-nists-draft-risk-management-framework-2-0-means-for-your-ai-governance-program/",
+    "https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure",
+    "https://csrc.nist.gov/pubs/other/2026/02/05/accelerating-the-adoption-of-software-and-ai-agent/ipd",
+    "https://csrc.nist.gov/projects/cosais",
+    "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf",
+    "https://www.bcg.com/press/13november2026-operationalizing-ai-governance-advantage-scaling-ai",
+    "https://ap2-protocol.org/ap2/specification/",
+    "https://fidoalliance.org/fido-alliance-to-develop-standards-for-trusted-ai-agent-interactions/",
+    "https://ucp.dev/specification/payment/extensions/ap2-mandates/",
+    "https://github.com/agent-intent/verifiable-intent",
+    "https://github.com/visa/trusted-agent-protocol",
+    "https://blog.cloudflare.com/secure-agentic-commerce/",
+    "https://github.com/coinbase/x402/tree/main/specs",
+    "https://github.com/agentic-commerce-protocol/agentic-commerce-protocol",
+    "https://datatracker.ietf.org/doc/html/draft-skyfire-oauth-kyapay-token-04",
+    "https://www.santander.com/en/press-room/press-releases/2026/03/santander-and-mastercard-complete-europes-first-live-end-to-end-payment-executed-by-an-ai-agent",
+    "https://www.jpmorgan.com/payments/newsroom/hyundai-card-kinexys-agentic-payments",
+    "https://www.mas.gov.sg/news/media-releases/2026/mas-sets-out-supervisory-expectations-on-responsible-ai-adoption-by-financial-institutions",
+    "https://www.finra.org/rules-guidance/guidance/reports/2027-finra-annual-regulatory-oversight-report/ai",
+    "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai",
+    "https://www.federalreserve.gov/newsevents/speech/waller20260928a.htm",
+    "https://techcrunch.com/2026/10/27/bank-of-america-kindly-asks-that-you-dont-share-your-banking-password-with-your-AI-assistant/",
+    "https://www.americanbanker.com/news/jpmorgan-warns-of-risks-to-consumers-who-rely-on-ai-agents",
+    "https://bankingjournal.aba.com/2026/11/screen-scraping-must-be-destroyed/",
+    "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+    "https://www.theblock.co/post/328747/human-player-outwits-freysa-ai-agent-in-47000-crypto-challenge",
+    "https://www.theblock.co/post/346911/",
+    "https://arxiv.org/abs/2503.16248",
+    "https://brave.com/blog/comet-prompt-injection/",
+    "https://oecd.ai/en/incidents/2026-05-04-4a73",
+    "https://fortune.com/2026/10/16/rogue-openai-agent-crypto-wallet-funds-task/",
+    "https://arxiv.org/abs/2505.15917",
+    "https://arxiv.org/abs/2603.28846",
+    "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/dhVMKBhMy0g",
+    "https://csrc.nist.gov/pubs/fips/205/final"
+   ],
+   "wordCount": 7004
+  },
+  {
+   "@type": "DefinedTermSet",
+   "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#terms",
+   "name": "AI agent authority vocabulary",
+   "hasDefinedTerm": [
+    {
+     "@type": "DefinedTerm",
+     "name": "AI agent",
+     "description": "An AI system that can plan and take actions toward a goal on someone's behalf, such as calling tools, sending messages or initiating payments, rather than only producing text. FINRA describes agents as systems \"capable of autonomously performing and completing tasks on behalf of a user.\""
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Agentic payment",
+     "description": "A payment initiated or completed by an AI agent on behalf of a person or institution, under some form of delegated authority."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Mandate",
+     "description": "A signed instruction that grants an agent authority to act within stated bounds, for example a spending limit, a list of permitted counterparties and an expiry date."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Delegated authority",
+     "description": "Authority one party grants another to act on its behalf. For agents, delegation can chain: a person to an agent, an agent to a sub-agent."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Bounded agent authority",
+     "description": "An agent never holds authority of its own; it acts only inside a signed mandate from an accountable legal entity that can be narrowed but never widened, stopped at once, audited completely, and signed with signatures that survive both quantum computers and AI-accelerated mathematics."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Bounded Authority Test",
+     "description": "Five conditions for any AI agent that can move institutional money: no standing secret, a bounded and accountable mandate, stoppable now, every decision on the record, and authority that cannot be forged. Proposed by EternaX Labs, December 2026.",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#bounded-authority-test"
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Prompt injection",
+     "description": "An attack that hides instructions in content an AI agent reads, such as a web page, email, document or memory, so the agent follows the attacker instead of its owner."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Know Your Agent (KYA)",
+     "description": "Industry term for verifying an AI agent's identity and the person or entity responsible for it before it is allowed to transact, by analogy with Know Your Customer."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "SI RMF 2.0",
+     "description": "NIST's Super Intelligence Risk Management Framework 2.0, NIST SP 2400-101, the renamed successor to the AI Risk Management Framework. Initial public draft published 9 December 2026."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "Trust now, forge later",
+     "description": "The risk that digital signatures trusted today are forged once quantum computers can break classical public-key cryptography, undermining records and authority that must stay valid for years."
+    },
+    {
+     "@type": "DefinedTerm",
+     "name": "SLH-DSA (FIPS 205)",
+     "description": "NIST's stateless hash-based digital signature standard. Its security rests only on hash functions, which makes it the most conservative of NIST's post-quantum signature standards."
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://eternax.ai/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://eternax.ai/blogs/index.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "NIST SI RMF 2.0 and AI agents",
+     "item": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-what-is-nist-si-rmf-2-0",
+     "name": "What is NIST SI RMF 2.0?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SI RMF 2.0 is the Super Intelligence Risk Management Framework, NIST Special Publication 2400-101, the second version of NIST's voluntary framework for managing risks from AI systems. NIST published the initial public draft on 9 December 2026. It keeps the four functions of the original AI RMF, GOVERN, MAP, MEASURE and MANAGE, and its 72 Core subcategories, now with short titles."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-what-does-si-stand-for-in-nist-s-new-framework",
+     "name": "What does SI stand for in NIST's new framework?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SI stands for super intelligence. A 29 September 2026 executive order, Inaugurating the Era of Super Intelligence, directed federal agencies to use \"super intelligence\" in place of \"artificial intelligence.\" The draft defines an SI system with the same wording previously used for an AI system, so the framework covers the same systems as the AI RMF."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-what-does-the-si-rmf-2-0-draft-say-about-ai-agents",
+     "name": "What does the SI RMF 2.0 draft say about AI agents?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Very little. The word \"agentic\" appears twice. Section 3.3 says agentic SI systems \"may be designed with clear scope constraints, traceable logging, and comprehensive permission controls (e.g., identity management, least-privilege design).\" Appendix B lists generative and agentic SI among areas where additional guidelines may be needed. The draft does not define an agent."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-do-any-of-the-si-rmf-2-0-core-subcategories-cover-ai-agents",
+     "name": "Do any of the SI RMF 2.0 Core subcategories cover AI agents?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. None of the 72 Core subcategories mentions agents, tool invocation, delegated authority, non-human identity or multi-agent interaction, as the Cloud Security Alliance also noted. Institutions can still apply GOVERN 1.6, MANAGE 1.1, MEASURE 3.3 and MANAGE 2.4 to agents, as the crosswalk in this article shows."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-does-the-si-rmf-2-0-draft-mention-cryptography-or-post-quantum-securit",
+     "name": "Does the SI RMF 2.0 draft mention cryptography or post-quantum security?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. A text search of the draft finds no mention of cryptography, encryption, digital signatures, keys in the security sense, or quantum computing."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-is-the-nist-si-rmf-mandatory",
+     "name": "Is the NIST SI RMF mandatory?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The framework is voluntary. It is widely used as a reference for AI governance, and Foley & Lardner describes it as \"fast becoming the benchmark against which regulators, contracting partners, insurers, and litigants measure 'reasonable' AI governance.\""
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-how-do-i-comment-on-the-si-rmf-2-0-draft-and-what-is-the-deadline",
+     "name": "How do I comment on the SI RMF 2.0 draft, and what is the deadline?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Email SIframework@nist.gov with the subject line \"Public Comment on SI RMF 2.0 IPD\" by 8 February 2027. NIST publishes all comments it receives, so do not include confidential information. NIST holds an informational webinar on 15 December 2026 at 11:30 a.m. EST."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-what-is-nist-doing-about-ai-agents-outside-the-si-rmf",
+     "name": "What is NIST doing about AI agents outside the SI RMF?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "NIST's Center for AI Standards and Innovation issued a request for information on securing AI agents in January 2026 and launched an AI Agent Standards Initiative in February 2026. The NCCoE published a concept paper on software and AI agent identity and authorization in February 2026. NIST's SP 800-53 control overlays, now called COSIS, include single-agent and multi-agent use cases."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-can-ai-agents-make-payments-today",
+     "name": "Can AI agents make payments today?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, in growing numbers of tests and products. Mastercard Agent Pay and Visa Intelligent Commerce launched in April 2025, Google's AP2 in September 2025, and OpenAI and Stripe's Agentic Commerce Protocol the same month. Santander and Mastercard completed what they called Europe's first live end-to-end payment executed by an AI agent in March 2026, in a controlled environment."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-what-is-google-s-agent-payments-protocol-ap2",
+     "name": "What is Google's Agent Payments Protocol (AP2)?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "AP2 is an open protocol, launched by Google in September 2025 with more than 60 organizations, for AI agents to make payments using cryptographically signed mandates. Version 0.2 (April 2026) defines Checkout and Payment Mandates signed with ECDSA. In April 2026 Google donated AP2 to the FIDO Alliance."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-what-is-mastercard-verifiable-intent",
+     "name": "What is Mastercard Verifiable Intent?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Verifiable Intent is a specification, developed by Mastercard with Google and contributed to the FIDO Alliance, that records a chain of signed statements from the card issuer, the user and the agent about what the user intended an agent to buy. Its current version requires ES256, an ECDSA signature."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-what-is-visa-s-trusted-agent-protocol",
+     "name": "What is Visa's Trusted Agent Protocol?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A framework launched by Visa with Cloudflare in October 2025 that lets merchants verify that a request comes from a trusted AI agent, using HTTP Message Signatures. Its reference implementation signs with Ed25519 or RSA-PSS."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-what-is-x402",
+     "name": "What is x402?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "x402 is an open protocol, launched by Coinbase in 2025 and now governed by the x402 Foundation under the Linux Foundation, that lets AI agents and applications pay for resources over HTTP. On EVM chains its exact payment scheme uses EIP-712 signatures, which are ECDSA over secp256k1."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-what-is-know-your-agent-kya",
+     "name": "What is Know Your Agent (KYA)?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Know Your Agent is the industry term for verifying an AI agent and the person or entity responsible for it before it can transact, by analogy with Know Your Customer. Examples include Skyfire's KYAPay token and Trulioo's digital agent passport."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-should-i-give-an-ai-agent-my-bank-password",
+     "name": "Should I give an AI agent my bank password?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Banks including Bank of America have told customers not to share logins with AI agents and warn that the customer may be responsible for resulting activity. A password gives an agent everything you can do, indefinitely. Use services that give agents limited, revocable, signed authority instead."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-who-is-liable-when-an-ai-agent-makes-an-unauthorized-payment",
+     "name": "Who is liable when an AI agent makes an unauthorized payment?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the jurisdiction, the account agreement and how the agent was given access. Bank of America and J.P. Morgan have warned that customers who share credentials with agents may bear the losses, and the UK FCA says responsibility for agentic AI remains with the firm and its senior managers. This article is not legal advice."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-have-ai-agents-lost-money",
+     "name": "Have AI agents lost money?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Documented cases include Freysa (November 2024, about $47,000), AIXBT (March 2025, about 55 ETH) and the Grok and Bankr wallet incident (May 2026, roughly $150,000 to $200,000 in tokens). In each case the agent was manipulated into using its own authority; no cryptography was broken."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-what-is-prompt-injection-and-why-does-it-matter-for-payments",
+     "name": "What is prompt injection, and why does it matter for payments?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Prompt injection hides instructions in content an agent reads, such as a web page, email or stored memory, so that the agent acts for the attacker. For an agent that can pay, a successful injection becomes a payment. Research on ElizaOS found that prompt-level defenses offer only limited protection when stored context is corrupted."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-what-do-regulators-say-about-ai-agents-in-finance",
+     "name": "What do regulators say about AI agents in finance?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "FINRA's 2027 oversight report lists keeping AI away from trading, payment and account systems among effective practices and asks for agent actions to be logged in enough detail to reconstruct what happened. The FCA asks firms to consider whether to accept payments instructed by an AI agent. MAS's final AI risk guidelines (October 2026) cover agentic systems, and Federal Reserve Governor Waller has described authentication shifting to proving an agent's authority to pay."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-what-is-bounded-agent-authority",
+     "name": "What is bounded agent authority?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Bounded agent authority means an AI agent never holds authority of its own. It acts only inside a signed mandate from an accountable legal entity that can be narrowed but never widened, stopped at once, audited completely, and signed with signatures that survive both quantum computers and AI-accelerated mathematics."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-what-is-the-bounded-authority-test",
+     "name": "What is the Bounded Authority Test?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A five-condition test proposed by EternaX Labs for any AI agent that can move institutional money: no standing secret, a bounded and accountable mandate, stoppable now, every decision on the record, and authority that cannot be forged. An agent passes only if all five hold. The fifth condition is the PQAI standard: authority signed so that it survives both quantum computers and AI-accelerated mathematics. The test is free to use with attribution."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-what-is-an-agent-mandate",
+     "name": "What is an agent mandate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A mandate is a signed grant of authority that tells an agent what it may do: which actions, up to what limits, with which counterparties, until when. Mandates let an agent act without holding the user's credentials. AP2, Verifiable Intent and J.P. Morgan's November 2026 Kinexys test all use signed mandates."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-why-should-delegation-only-narrow-authority",
+     "name": "Why should delegation only narrow authority?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Agents increasingly pass tasks to other agents. If a sub-agent could receive more authority than its parent, one compromised agent could escalate its own power. A rule that each delegation can only narrow scope, limits and time keeps the worst case bounded by the original grant."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-why-record-refused-actions-and-not-only-completed-ones",
+     "name": "Why record refused actions and not only completed ones?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Refusals show what an agent tried to do. A compromised or manipulated agent typically tries many disallowed actions before one succeeds. A record of successes alone hides that signal and cannot prove to an auditor that nothing is missing."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-how-fast-should-revoking-an-agent-s-authority-take-effect",
+     "name": "How fast should revoking an agent's authority take effect?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Before the agent's next action, and for every sub-agent it delegated to. Revocation that waits for a mandate to expire or a session to time out leaves a window an attacker can use."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-is-least-privilege-enough-for-ai-agents",
+     "name": "Is least privilege enough for AI agents?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is necessary but not sufficient. Least privilege limits what a credential can do. Bounded authority also removes standing credentials, makes delegation narrow-only, requires immediate revocation, records refusals, and makes the authority itself unforgeable, including by a future quantum computer."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-are-ai-agent-payment-mandates-quantum-safe",
+     "name": "Are AI agent payment mandates quantum-safe?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not today. AP2 and Verifiable Intent sign with ECDSA, Visa's Trusted Agent Protocol reference implementation with Ed25519 or RSA-PSS, and x402 with ECDSA on secp256k1. A large enough quantum computer could forge all of these. Skyfire's KYAPay draft permits post-quantum algorithms but requires only ES256."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-why-does-the-signature-on-a-mandate-matter-more-than-on-a-single-payme",
+     "name": "Why does the signature on a mandate matter more than on a single payment?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A payment signature authorizes one payment. A mandate authorizes many actions over time, and agents act on it automatically. A forged mandate is standing authority over everything it covers until it expires or is revoked."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-what-does-trust-now-forge-later-mean",
+     "name": "What does trust now, forge later mean?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is the signature counterpart of harvest now, decrypt later: records and authority signed today with classical algorithms may be forged once quantum computers can break them. The phrase was proposed by Mike Ounsworth on NIST's post-quantum forum in July 2025."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-when-will-nist-stop-allowing-ecdsa-and-ed25519",
+     "name": "When will NIST stop allowing ECDSA and Ed25519?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "NIST IR 8547, finalized in October 2026, says NIST will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow it under NIST standards and guidelines after 2035. US Executive Order 14412 and OMB M-26-15 require the government's most sensitive systems to adopt post-quantum signatures by 31 December 2031."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-how-many-qubits-would-it-take-to-break-the-cryptography-agents-use",
+     "name": "How many qubits would it take to break the cryptography agents use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Estimates have fallen sharply. In May 2025 Craig Gidney estimated RSA-2048 could be factored with fewer than a million noisy qubits. In 2026 researchers including Google Quantum AI estimated that 256-bit elliptic-curve keys could be broken in minutes with fewer than half a million physical qubits. No such machine exists yet, and nobody can reliably date one."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-which-post-quantum-signature-should-sign-agent-authority",
+     "name": "Which post-quantum signature should sign agent authority?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "NIST has standardized ML-DSA (FIPS 204), SLH-DSA (FIPS 205) and, in draft, FN-DSA. EternaX's position is that authority over money should be signed with hash-based SLH-DSA by preference, because its security rests only on hash functions and not on structured mathematical problems that AI-accelerated cryptanalysis might target."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-does-any-regulator-require-post-quantum-signatures-for-ai-agents",
+     "name": "Does any regulator require post-quantum signatures for AI agents?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not that we found. As of December 2026, none of NIST's SI RMF 2.0 draft, FINRA, the UK FCA, MAS or OWASP requires that the authority given to AI agents be signed with post-quantum cryptography, and the live agent-payment standards sign with classical algorithms. NIST's own IR 8547 deprecates those algorithms after 2030."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-what-is-pqai",
+     "name": "What is PQAI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "PQAI, post-quantum and post-AI, is EternaX's term for security that holds against both quantum computers and AI-accelerated mathematics. It favors hash-based cryptography and is tested by the Dual-Break Test, described in EternaX's PQAI report."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-how-should-a-bank-or-custodian-start-controlling-ai-agents",
+     "name": "How should a bank or custodian start controlling AI agents?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Start with an inventory of every agent that can initiate or approve a movement of value and the credentials it holds. Remove shared passwords, replace credentials with bounded mandates, add human approval above thresholds, log refusals, run a revocation drill, and put post-quantum approvals on the highest-value authority path."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-how-does-the-si-rmf-2-0-draft-map-to-agent-controls",
+     "name": "How does the SI RMF 2.0 draft map to agent controls?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "GOVERN 1.6 (the SI inventory) can list every agent and the authority it holds; MANAGE 1.1 (authorizing the system) can cover who may grant authority to agents; MEASURE 3.3 (override tracking) can extend to refused and escalated actions; and MANAGE 2.4 (deactivating systems) can require immediate revocation of delegated authority."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-what-should-the-final-si-rmf-2-0-add-for-ai-agents",
+     "name": "What should the final SI RMF 2.0 add for AI agents?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "EternaX suggests five things: define an agent and delegated authority; add a Core subcategory on delegated authority covering scope, delegation, revocation and refusal logging; treat non-human identity as identity; require that authority be signed with algorithms that remain approved under NIST IR 8547; and plan a financial-services agent profile."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-how-does-eternax-help-institutions-control-ai-agents-that-move-money",
+     "name": "How does EternaX help institutions control AI agents that move money?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "EternaX Vault applies the Bounded Authority Test to the payment path, whoever starts the payment: approval keys stay in the institution's own HSMs, MPC or custodians, every payment must fit its quorum, limits, address book and time locks, freeze halts the vault, every payment is on a tamper-evident audit trail, and approvals use hash-based SLH-DSA. EternaX offers an agent-authority readiness review and 30-day pilots."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-does-eternax-hold-keys-or-funds",
+     "name": "Does EternaX hold keys or funds?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. EternaX never holds keys or funds. Keys stay in the institution's own HSMs, MPC or custodians, and EternaX provides the post-quantum approval and policy layer."
+     }
+    },
+    {
+     "@type": "Question",
+     "@id": "https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html#faq-is-eternax-certifying-nist-si-rmf-conformance",
+     "name": "Is EternaX certifying NIST SI RMF conformance?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. EternaX does not certify conformance with NIST frameworks. The crosswalk and comments in this article are EternaX's proposals for applying the draft to agents, not NIST guidance."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
+<style>
+/* Page-specific layout only. Typography, buttons, tables, callouts, cards, the CTA block
+   and the FAQ come from the shared styles in styles/tailwind.css. */
+.ag-page{--measure:700px}
+.ag-page [id]{scroll-margin-top:84px}
+.ag-page a:not([class]){color:var(--green)}
+.ag-page a:focus-visible,.ag-page summary:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+.ag-page ul{list-style:disc}
+.ag-page ol{list-style:decimal}
+.ag-page .small{color:var(--text-muted);font-size:0.82rem;line-height:1.6}
+
+.ag-page h1{margin-bottom:1.25rem}
+.ag-page h1 .cover-eyebrow{display:block;line-height:1.5}
+.ag-page .ag-crumbs{margin-bottom:1rem}
+.ag-page .ag-crumbs a{color:var(--text-muted);text-decoration:none}
+.ag-page .ag-crumbs a:hover{text-decoration:underline}
+.ag-page .ag-byline{margin-bottom:1.5rem}
+.ag-page .ag-byline a{color:inherit;text-decoration:none}
+.ag-page .ag-byline a:hover{text-decoration:underline}
+.ag-page .toc{display:flex;flex-wrap:wrap;gap:0.4rem 1rem;margin:0.5rem 0 0;font-size:0.85rem}
+.ag-page .toc a{color:var(--text-secondary);text-decoration:none}
+.ag-page .toc a:hover{text-decoration:underline}
+
+/* hero stat panel */
+.ag-stats{display:grid;grid-template-columns:1fr 1fr;gap:0.6rem;margin-top:0.85rem}
+.ag-stat{background:#fff;border:1px solid var(--border);border-radius:10px;padding:0.8rem 0.9rem}
+.ag-stat:first-child{grid-column:1 / -1}
+.ag-stat b{display:block;color:var(--brand);font-family:var(--font-condensed);font-size:2.1rem;font-weight:600;line-height:1}
+.ag-stat b small{font-size:1rem;font-weight:500;color:var(--text-muted)}
+.ag-stat span{display:block;color:var(--text-secondary);font-size:0.82rem;line-height:1.45;margin-top:0.35rem}
+.ag-stat.hot b{color:#8D2E2E}
+
+.ag-page .article{padding:2.25rem 0 0.5rem;counter-reset:fig tbl}
+.ag-page .section{padding:2.5rem 0;border-top:1px solid var(--border)}
+.ag-page .section > h2{margin:0 0 1.1rem}
+.ag-page .section > h3{font-size:1.2rem;line-height:1.35;margin:2rem 0 0.6rem}
+.ag-page .article p,.ag-page .article ul,.ag-page .article ol,.ag-page .section > h3,.ag-page blockquote,.ag-page .callout{max-width:var(--measure)}
+.ag-page .article ul,.ag-page .article ol{margin:0 0 1rem;padding-left:1.4rem}
+.ag-page .article li{margin-bottom:0.5rem}
+
+.ag-summary{margin:0.5rem 0 0.75rem}
+.ag-page .ag-summary ul{columns:2;column-gap:2rem;color:var(--text-secondary);font-size:0.95rem;margin:0;max-width:none;padding-left:1.25rem}
+.ag-summary li{break-inside:avoid}
+@media (max-width:720px){.ag-page .ag-summary ul{columns:1}}
+
+.ag-page blockquote{border-left:3px solid var(--brand);color:var(--brand);font-family:var(--font-condensed);font-size:1.4rem;font-weight:500;line-height:1.3;margin:2rem 0;padding:0.25rem 0 0.25rem 1.25rem}
+.ag-page blockquote cite{color:var(--text-muted);display:block;font-family:var(--font);font-size:0.82rem;font-style:normal;font-weight:400;line-height:1.5;margin-top:0.6rem}
+.ag-page .takeaway{border-top:1px solid var(--border);color:var(--brand);font-family:var(--font-condensed);font-size:1.15rem;font-weight:500;line-height:1.5;margin-top:0.5rem;padding-top:0.9rem}
+.ag-page .callout{margin:1.5rem 0}
+.ag-page .ag-def p{color:var(--text);font-family:var(--font-condensed);font-size:1.2rem;line-height:1.5}
+.defs{display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;margin:1.1rem 0 1.5rem}
+@media (max-width:640px){.defs{grid-template-columns:1fr}}
+.ag-page .defs .card{color:var(--text-secondary);font-size:0.9rem;line-height:1.55;padding:1rem 1.1rem}
+.defs b{color:var(--brand);display:block;font-family:var(--font-condensed);font-size:1rem;font-weight:600;margin-bottom:0.2rem}
+
+.ag-page figure.card{counter-increment:fig;margin:1.75rem 0 2rem;padding:1.1rem 1.1rem 0.75rem}
+.ag-page figure svg{display:block;font-family:var(--font);height:auto;width:100%}
+.ag-page figcaption{color:var(--text-muted);font-size:0.82rem;line-height:1.5;margin:0.6rem 0.25rem 0}
+.ag-page .fig-t{color:var(--brand);font-family:var(--font-condensed);font-size:0.95rem;font-weight:600;margin:0 0 0.6rem}
+.ag-page figure.card > .fig-t:before{content:"Figure " counter(fig) "  ·  ";color:var(--text-muted);font-weight:500}
+@media (max-width:640px){.ag-page figure:has(svg){overflow-x:auto;-webkit-overflow-scrolling:touch}.ag-page figure svg{min-width:660px}}
+
+/* anatomy */
+.ag-page .ag-sentence{color:var(--text);font-family:var(--font-condensed);font-size:1.25rem;line-height:1.75;max-width:none;margin:0.25rem 0 1rem}
+.ag-sentence mark{border-radius:4px;padding:0.05em 0.2em;color:inherit}
+.ag-sentence .m1{background:#F6EEDC}.ag-sentence .m2{background:#E3E8F5}.ag-sentence .m3{background:#E8F0ED}.ag-sentence .m4{background:#EFE6F2}
+.ag-notes{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:0.6rem}
+.ag-notes div{background:var(--bg);border:1px solid var(--border);border-radius:8px;color:var(--text-secondary);font-size:0.85rem;line-height:1.45;padding:0.7rem 0.8rem}
+.ag-notes b{display:block;font-family:var(--font-condensed);font-size:0.95rem;margin-bottom:0.2rem;color:var(--brand)}
+.ag-notes .k1{color:#8A6A1F}.ag-notes .k3{color:#2F5E52}
+.ag-notes .miss{background:#F4E9E9;border-color:#E9CFCF}
+.ag-notes .miss b{color:#8D2E2E}
+
+/* timeline */
+.tl{list-style:none !important;margin:0.25rem 0 0 !important;padding:0 !important;position:relative;max-width:none !important}
+.tl:before{content:"";position:absolute;left:5.2rem;top:0.4rem;bottom:0.4rem;width:2px;background:var(--border)}
+.tl li{display:grid;grid-template-columns:4.6rem 1fr;gap:1.4rem;margin:0 !important;padding:0.45rem 0;position:relative}
+.tl li:after{content:"";position:absolute;left:4.95rem;top:0.85rem;width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid var(--brand)}
+.tl time{color:var(--text-muted);font-family:var(--font-condensed);font-size:0.88rem;font-weight:600;padding-top:0.1rem;text-align:right}
+.tl span{color:var(--text-secondary);font-size:0.9rem;line-height:1.5}
+.tl b{color:var(--brand)}
+.tl li.now:after{background:#8D2E2E;border-color:#8D2E2E}
+.tl li.now time{color:#8D2E2E}
+
+/* bars */
+.hbars{display:flex;flex-direction:column;gap:0.8rem;margin:0.4rem 0 0.2rem}
+.hb{display:grid;grid-template-columns:minmax(180px,2fr) 3fr 3.2rem;gap:0.9rem;align-items:center}
+.hb-l{color:var(--text-secondary);font-size:0.88rem;line-height:1.35}
+.hb-t{background:#EFEEEE;border-radius:6px;height:22px;overflow:hidden}
+.hb-t i{background:var(--brand);display:block;height:100%;border-radius:6px}
+.hb-t i.a{background:#A8862F}.hb-t i.r{background:#8D2E2E}
+.hb > b{color:var(--brand);font-family:var(--font-condensed);font-size:1.2rem;text-align:right}
+@media (max-width:640px){.hb{grid-template-columns:1fr 3rem}.hb-l{grid-column:1 / -1}}
+
+/* incidents */
+.inc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:0.7rem}
+.inc{background:var(--bg);border:1px solid var(--border);border-left:3px solid #8D2E2E;border-radius:8px;padding:0.8rem 0.9rem;display:flex;flex-direction:column;gap:0.2rem}
+.inc time{color:var(--text-muted);font-size:0.78rem;font-weight:600;letter-spacing:0.02em;text-transform:uppercase}
+.inc b{color:var(--brand);font-family:var(--font-condensed);font-size:1.1rem}
+.inc em{color:#8D2E2E;font-size:0.84rem;font-style:normal;font-weight:600}
+.inc span{color:var(--text-secondary);font-size:0.86rem;line-height:1.5;margin-top:0.2rem}
+
+/* test card */
+.bat{background:var(--brand);border-radius:12px;color:#fff;padding:1.4rem 1.5rem 1rem}
+.bat-head{border-bottom:1px solid rgba(255,255,255,0.25);display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.4rem 1rem;padding-bottom:0.8rem;margin-bottom:0.6rem}
+.bat-head b{font-family:var(--font-condensed);font-size:1.45rem;font-weight:600}
+.bat-head span{color:rgba(255,255,255,0.8);font-size:0.9rem;align-self:flex-end}
+.ag-page .bat ol{counter-reset:bat;list-style:none;margin:0;max-width:none;padding:0}
+.ag-page .bat li{counter-increment:bat;display:grid;grid-template-columns:2.4rem 1fr;column-gap:0.6rem;margin:0;padding:0.7rem 0;border-bottom:1px solid rgba(255,255,255,0.14)}
+.bat li:before{content:counter(bat);grid-row:span 2;align-self:start;background:rgba(255,255,255,0.14);border-radius:50%;color:#fff;font-family:var(--font-condensed);font-size:1.15rem;font-weight:600;height:2.2rem;line-height:2.2rem;text-align:center;width:2.2rem}
+.bat li b{font-family:var(--font-condensed);font-size:1.15rem;font-weight:600}
+.bat li span{color:rgba(255,255,255,0.85);font-size:0.92rem;line-height:1.5}
+.bat li:last-child{border-bottom:0}
+.bat-foot{color:rgba(255,255,255,0.65);font-size:0.78rem;padding-top:0.6rem;border-top:1px solid rgba(255,255,255,0.25)}
+
+/* matrices */
+.ag-page .table-wrap table{min-width:680px}
+.ag-page .table-wrap thead th{white-space:normal}
+.mx{border-collapse:collapse;font-size:0.86rem;width:100%}
+.mx th,.mx td{border-bottom:1px solid var(--border);padding:0.6rem 0.55rem;text-align:left;vertical-align:top}
+.mx thead th{color:var(--text-muted);font-size:0.78rem;font-weight:600;text-transform:none}
+.mx tbody th{color:var(--brand);font-weight:600;min-width:170px}
+.mx small{display:block;color:var(--text-muted);font-size:0.76rem;font-weight:400;line-height:1.35;margin-top:0.2rem}
+.mx tr.us{background:#E8F0ED}
+.mx tr.us th{color:#2F5E52}
+.mx tr.gap{background:#FBF4F4}
+.mx tr.gap th{color:#8D2E2E}
+.mx.cw td{color:var(--text-secondary);line-height:1.5}
+.b{border-radius:999px;display:inline-block;font-size:0.76rem;font-weight:600;padding:0.12rem 0.55rem;white-space:nowrap}
+.b.y{background:#E8F0ED;color:#2F5E52}
+.b.x{background:#F4E9E9;color:#8D2E2E}
+.b.p{background:#F6EEDC;color:#8A6A1F}
+
+/* quotes */
+.quotes{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:0.75rem;margin:1rem 0 0.5rem}
+.ag-page .q{background:#fff;border:1px solid var(--border);border-radius:10px;margin:0;padding:1rem 1.1rem;display:flex;flex-direction:column;justify-content:space-between;gap:0.7rem}
+.ag-page .q blockquote{border:0;font-size:1.12rem;margin:0;padding:0}
+.ag-page .q figcaption{margin:0;font-size:0.8rem}
+.ag-page .q figcaption b{color:var(--text)}
+
+/* checklist and steps */
+.ag-page .chk{counter-reset:chk;list-style:none;margin:0;max-width:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0.1rem 1.5rem}
+@media (max-width:720px){.ag-page .chk{grid-template-columns:1fr}}
+.ag-page .chk li{counter-increment:chk;color:var(--text-secondary);font-size:0.9rem;line-height:1.45;margin:0;padding:0.5rem 0 0.5rem 2.1rem;position:relative;border-bottom:1px dashed var(--border)}
+.chk li:before{content:counter(chk);position:absolute;left:0;top:0.45rem;width:1.5rem;height:1.5rem;border:1.5px solid var(--brand);border-radius:5px;color:var(--brand);font-size:0.75rem;font-weight:600;line-height:1.3rem;text-align:center}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1rem 0 1.25rem}
+@media (max-width:720px){.steps{grid-template-columns:1fr}}
+.step{background:#fff;border:1px solid var(--border);border-top:3px solid var(--brand);border-radius:8px;padding:0.9rem 1rem;display:flex;flex-direction:column;gap:0.25rem}
+.step time{color:var(--text-muted);font-size:0.78rem;font-weight:600;text-transform:uppercase;letter-spacing:0.03em}
+.step b{color:var(--brand);font-family:var(--font-condensed);font-size:1.2rem}
+.step span{color:var(--text-secondary);font-size:0.88rem;line-height:1.5}
+
+/* CTA */
+.ag-page .cta-block{display:block;justify-items:normal;margin:3rem 0 2.5rem;padding:2.5rem 2rem;text-align:left}
+.ag-page .cta-block h2{margin:0 0 0.9rem;max-width:none;text-align:left}
+.ag-page .cta-block h3{color:#fff;font-size:1.2rem;margin:1.75rem 0 0.4rem}
+.ag-page .cta-block .cta-row{align-items:center;margin:1.25rem 0 1rem}
+.ag-page .cta-block .cta-link{margin-top:0}
+.ag-page .cta-block a:not([class]){color:#fff}
+.ag-page .cta-block .small{color:rgba(255,255,255,0.7);margin-top:1rem}
+.ag-page .walk{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.22);border-collapse:separate;border-radius:10px;border-spacing:0;font-size:0.88rem;margin:1rem 0 1.1rem;max-width:760px;overflow:hidden;width:100%}
+.ag-page .walk th,.ag-page .walk td{border-bottom:1px solid rgba(255,255,255,0.15);color:rgba(255,255,255,0.9);padding:0.75rem 0.9rem;text-align:left;vertical-align:top}
+.ag-page .walk th{color:#fff;font-weight:600;width:30%}
+.ag-page .walk tr:last-child th,.ag-page .walk tr:last-child td{border-bottom:0}
+.ag-page .walk tbody tr:hover{background:transparent}
+.sol-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:0.75rem;margin:1rem 0 0.5rem}
+.sol{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.2);border-radius:10px;color:#fff;display:flex;flex-direction:column;gap:0.75rem;justify-content:space-between;min-height:150px;padding:1rem;text-decoration:none;transition:background .15s,border-color .15s}
+.sol:hover{background:rgba(255,255,255,0.13);border-color:rgba(255,255,255,0.45)}
+.sol b{font-family:var(--font-condensed);font-size:1.05rem;font-weight:600}
+.sol span{color:rgba(255,255,255,0.8);font-size:0.88rem;line-height:1.45}
+.sol em{color:#fff;font-size:0.82rem;font-style:normal;font-weight:600}
+@media (max-width:640px){.ag-page .walk th,.ag-page .walk td{display:block;width:auto}.ag-page .walk th{border-bottom:0;padding-bottom:0.1rem}.ag-page .cta-block{padding:1.75rem 1.25rem}}
+
+.ag-page .faq-group-title{font-size:1.2rem}
+.ag-page .faq-answer p{max-width:none}
+.ag-page .faq-answer p:last-child{margin-bottom:0}
+.ag-page .ag-cite{margin-top:1.6rem;padding:1rem 1.2rem}
+.ag-page .ag-cite h3{font-size:1rem;margin:0 0 0.4rem}
+.ag-page .ag-cite p{color:var(--text-secondary);font-size:0.86rem;margin:0;max-width:none;word-break:break-word}
+.ag-page .share{display:flex;flex-wrap:wrap;gap:0.6rem;margin-top:1.4rem}
+.ag-page .share a{background:var(--surface);border:1px solid var(--border);border-radius:999px;color:var(--text-secondary);font-size:0.82rem;padding:0.4rem 0.8rem;text-decoration:none}
+.ag-page .share a:hover{border-color:var(--brand);color:var(--brand)}
+
+.ag-page .refs{border-top:1px solid var(--border);padding:2.5rem 0 1.25rem}
+.ag-page .refs h3{font-size:1.2rem;margin:0 0 0.75rem}
+.ag-page .refs ol{color:var(--text-secondary);font-size:0.82rem;line-height:1.55;max-width:860px;padding-left:1.25rem}
+.ag-page .refs li{margin-bottom:0.5rem;word-break:break-word}
+
+/* regulator map */
+.mx.rm td{color:var(--text-secondary);line-height:1.5}
+.mx.rm th.c,.mx.rm td.c{text-align:center;width:4.4rem}
+.mx.rm thead th.c{color:var(--brand);font-size:0.95rem}
+.mx.rm thead th.c small{color:var(--text-muted);font-size:0.68rem;margin-top:0.1rem}
+.dot{display:inline-block;width:16px;height:16px;border-radius:50%;vertical-align:middle}
+.dot.y{background:#2F5E52}
+.dot.p{background:linear-gradient(90deg,#A8862F 50%,#F6EEDC 50%);border:1.5px solid #A8862F}
+.dot.o{background:#fff;border:1.5px solid #D5D3D3}
+.mx.rm tbody tr td.c:last-child{background:#FBF4F4}
+.ag-page .rm-key{display:flex;flex-wrap:wrap;gap:0.4rem 1.2rem;color:var(--text-muted);font-size:0.8rem;margin:0.7rem 0.25rem 0;max-width:none}
+.rm-key span{display:inline-flex;align-items:center;gap:0.4rem}
+.rm-key .dot{width:12px;height:12px}
+.ag-page .ag-stamp{border-top:1px dashed var(--border);color:var(--text-muted);font-size:0.82rem;margin:0.9rem 0 0;max-width:none;padding-top:0.6rem}
+.ag-page .table-wrap table.rm{min-width:860px}
+.mx.rm td:nth-child(2){min-width:260px}
+
+/* heat-map timeline */
+.hm{display:flex;flex-direction:column;gap:4px;overflow-x:auto}
+.hm-row{display:grid;grid-template-columns:5.2rem repeat(4,minmax(150px,1fr));gap:4px;min-width:700px}
+.hm-row > span{background:#F6F6F8;border-radius:6px;padding:0.45rem;display:flex;flex-wrap:wrap;gap:4px;align-content:flex-start;min-height:2.4rem}
+.hm-row > span.e{background:#FAFAFA}
+.hm-head > span{background:transparent;color:var(--text-muted);font-size:0.76rem;font-weight:600;min-height:0;padding:0.2rem 0.45rem;text-transform:uppercase;letter-spacing:0.03em}
+.hm-row > span.hm-q{background:transparent;color:var(--brand);font-family:var(--font-condensed);font-weight:600;font-size:0.9rem;align-items:center}
+.hm i{border-radius:5px;font-size:0.76rem;font-style:normal;font-weight:500;line-height:1.3;padding:0.25rem 0.45rem;color:#fff}
+.hm i.l0{background:#283771}.hm i.l1{background:#4A5276}.hm i.l2{background:#2F5E52}.hm i.l3{background:#6E738C}
+.hm i.hot{background:#8D2E2E;font-weight:600}
+.hm-row.now > span:not(.hm-q){background:#FBF4F4}
+.hm-row.now > span.hm-q{color:#8D2E2E}
+/* incident strip and tags */
+.inc-strip{display:flex;flex-wrap:wrap;gap:0.5rem;margin:0 0 0.8rem}
+.inc-strip span{background:#F4E9E9;border-radius:999px;color:#8D2E2E;font-size:0.86rem;padding:0.35rem 0.9rem}
+.inc-strip span:nth-child(2){background:#283771;color:#fff}
+.inc-strip b{font-family:var(--font-condensed);font-size:1.05rem}
+.inc u{text-decoration:none;align-self:flex-start;background:#EEF0F6;border-radius:999px;color:var(--brand);font-size:0.74rem;font-weight:600;padding:0.12rem 0.55rem;margin:0.1rem 0 0.15rem}
+/* grid hooks legend */
+.hooks{display:flex;flex-wrap:wrap;gap:0.4rem 1.2rem;margin:0.6rem 0.25rem 0;font-size:0.8rem;color:var(--text-secondary)}
+.hooks span{display:inline-flex;gap:0.35rem;align-items:center}
+.hooks b{background:#E3E8F5;border:1.5px solid #283771;border-radius:4px;color:var(--brand);font-size:0.72rem;padding:0.05rem 0.35rem}
+
+/* authority diagram: two panels */
+.duo{display:grid;grid-template-columns:425fr 435fr;gap:20px}
+.duo svg{width:100%;height:auto;display:block;min-width:0}
+@media (max-width:720px){.duo{grid-template-columns:minmax(0,1fr);gap:12px}}
+/* bank waffle */
+.wf{display:flex;flex-direction:column;gap:1rem}
+.wf-r{display:grid;grid-template-columns:1fr auto;gap:0.35rem 1rem;align-items:center}
+.ag-page .wf-r p{grid-column:1 / -1;margin:0;color:var(--text-secondary);font-size:0.88rem;max-width:none}
+.wf-g{display:grid;grid-template-columns:repeat(26,1fr);gap:4px}
+.wf-g i{display:block;aspect-ratio:1;border-radius:3px;background:#EFEEEE;min-width:0}
+.wf-r.wa .on{background:#283771}.wf-r.wb .on{background:#A8862F}.wf-r.wc .on{background:#8D2E2E}
+.wf-r b{font-family:var(--font-condensed);font-size:1.4rem;min-width:3.2rem;text-align:right}
+.wf-r.wa b{color:#283771}.wf-r.wb b{color:#A8862F}.wf-r.wc b{color:#8D2E2E}
+@media (max-width:520px){.wf-g{gap:2px}.wf-r b{font-size:1.1rem;min-width:2.6rem}}
+/* incidents: 3 across */
+@media (min-width:900px){.inc-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){.ag-page figure .duo svg{min-width:0}.ag-page figure:has(.duo){overflow-x:visible}}
+
+/* tables numbered separately from figures */
+.ag-page figure.card.tbl{counter-increment:tbl}
+.ag-page figure.card.tbl > .fig-t:before{content:"Table " counter(tbl) "  ·  "}
+
+</style>
+</head>
+<body class="font-sans">
+{% include navbar.html %}
+
+<main class="ag-page">
+<header class="cover cover-two-column">
+ <div class="cover-inner">
+  <div>
+   <p class="meta-line ag-crumbs"><a href="../../index.html">Home</a> / <a href="../index.html">Blog</a> / NIST SI RMF 2.0 and AI agents</p>
+   <h1 class="cover-title"><span class="cover-eyebrow">NIST SI RMF 2.0 · AI agents<span class="sr-only">: </span></span>Agents can now move money. NIST's new framework gives them one sentence.</h1>
+   <p class="hero-summary">On 9 December 2026 NIST published the draft of its new risk framework for AI, now called SI RMF 2.0. In the guidance that US institutions benchmark AI governance against, agents get one optional sentence, and cryptography is not mentioned at all. Meanwhile banks, card networks and payment firms are giving agents the power to move money. This is what the draft says, what goes wrong when agents hold authority, and the test that any agent touching institutional money should pass.</p>
+   <p class="meta-line ag-byline">By <a href="https://www.linkedin.com/in/paarrthhh-birla-b3607bb4/" rel="author"><strong>Paarrthhh Birla</strong></a>, Co-founder, EternaX Labs · 15 December 2026 · 22 min read</p>
+   <div class="hero-actions">
+    <a class="hero-cta" href="#nist">What NIST says</a>
+    <a class="hero-link" href="#test">The Bounded Authority Test</a>
+   </div>
+   <p class="toc"><a href="#nist">The draft</a><a href="#why-now">Why now</a><a href="#failures">How agents lose money</a><a href="#test">The test</a><a href="#four-ways">Four models</a><a href="#quantum">The quantum gap</a><a href="#final-rmf">What NIST should add</a><a href="#who-says">What each asks</a><a href="#act">What to do</a><a href="#eternax">Solutions</a><a href="#faq">FAQ</a></p>
+  </div>
+
+  <!-- VISUAL 1: the authority gap in five numbers -->
+  <aside class="status-panel ag-hero" aria-label="The authority gap in five numbers">
+   <div class="status-panel-header"><div>The authority gap<strong>Agents are in production. The framework barely sees them.</strong></div></div>
+   <div class="ag-stats">
+    <div class="ag-stat"><b>2</b><span>times the word "agentic" appears in the 44-page SI RMF 2.0 draft</span></div>
+    <div class="ag-stat"><b>0<small> of 72</small></b><span>Core subcategories that mention agents or delegated authority</span></div>
+    <div class="ag-stat"><b>0</b><span>mentions of cryptography, signatures or quantum computing</span></div>
+    <div class="ag-stat hot"><b>73%</b><span>of 26 systemically important banks already allow AI agents in production</span></div>
+    <div class="ag-stat hot"><b>8%</b><span>of those banks have a control framework that explicitly covers agents</span></div>
+   </div>
+   <div class="panel-note">Sources: NIST SP 2400-101 ipd, 9 December 2026 (our text search); Cloud Security Alliance, 11 December 2026; BCG, 13 November 2026.</div>
+  </aside>
+ </div>
+</header>
+
+<article class="article">
+<div class="container">
+
+<div class="card ag-summary" id="summary">
+ <h2 class="section-label">Key findings</h2>
+ <ul>
+  <li>NIST's SI RMF 2.0 draft (9 December 2026) mentions agentic systems twice: one sentence saying they "may be designed" with scope limits, logging and permission controls, and one line listing them as needing future guidance.</li>
+  <li>None of the framework's 72 Core subcategories mentions agents, delegated authority or non-human identity. The draft never mentions cryptography, signatures or quantum computing.</li>
+  <li>Agents already pay. Google's AP2, Mastercard Agent Pay and Verifiable Intent, Visa's Trusted Agent Protocol, x402 and ACP all launched in 2025–2026, and banks from Santander to J.P. Morgan have tested agent payments.</li>
+  <li>Agent losses share one pattern: no cryptography was broken. The agent's own authority was turned against its owner, by persuasion, planted memories or hidden instructions.</li>
+  <li>Banks are telling customers not to give agents their passwords. The fix is to give agents bounded, signed, revocable authority instead of credentials.</li>
+  <li>Every live agent-payment standard we checked signs that authority with classical cryptography (ECDSA, Ed25519 or RSA). NIST will deprecate these after 2030 and disallow them after 2035.</li>
+  <li>A mandate is standing authority. A forged mandate is unlimited authority until it expires, which makes the signature on the mandate more critical than the signature on any single payment.</li>
+  <li>The <a href="#test">Bounded Authority Test</a> sets five conditions for any agent that can move institutional money; the fifth is PQAI-signed authority. Comments on the NIST draft are open until 8 February 2027.</li>
+ </ul>
+ <p class="ag-stamp">Last reviewed 15 December 2026, against the initial public draft. This article will be updated when NIST publishes the final SI RMF 2.0.</p>
+</div>
+
+<!-- SECTION 1: WHAT NIST SAYS -->
+<section class="section" id="nist">
+ <p class="section-label">The draft</p>
+ <h2>What NIST's SI RMF 2.0 draft actually says about AI agents</h2>
+ <p>The NIST AI Risk Management Framework has been the reference point for AI governance in US financial services since 2023. On 9 December 2026 NIST published the initial public draft of version 2.0, <a href="https://doi.org/10.6028/NIST.SP.2400-101.ipd">NIST SP 2400-101</a>. The name changed with it: following the 29 September 2026 executive order on "Inaugurating the Era of Super Intelligence", federal agencies now write "super intelligence" (SI) where they wrote "artificial intelligence". The definition of an SI system is the familiar definition of an AI system, so the framework covers the same systems as before.</p>
+ <p>NIST's announcement promises "a new focus on evolving SI architectures, such as agentic and generative SI." The draft text is thinner. The word "agentic" appears twice. The word "agent" is never defined. This is the whole of the guidance, in Section 3.3, "Secure and Resilient":</p>
+
+ <!-- VISUAL: anatomy of the sentence -->
+ <figure class="card ag-anatomy" aria-label="The one sentence on agentic systems in the SI RMF 2.0 draft, annotated">
+  <p class="fig-t">The one sentence, annotated</p>
+  <p class="ag-sentence">"For example, to better manage risks, agentic SI systems <mark class="m1">may be designed</mark> with <mark class="m2">clear scope constraints</mark>, <mark class="m3">traceable logging</mark>, and <mark class="m4">comprehensive permission controls (e.g., identity management, least-privilege design)</mark> to prevent unauthorized decision-making and enhance resistance to adversarial use."</p>
+  <div class="ag-notes">
+   <div><b class="k1">"may be designed"</b>An example of what could be done, not an outcome to achieve or measure.</div>
+   <div><b class="k2">Scope constraints</b>No limits, expiry, or rule that a sub-agent may receive only narrower authority.</div>
+   <div><b class="k3">Traceable logging</b>No requirement to record refused actions, or to prove the record is complete.</div>
+   <div><b class="k4">Permission controls</b>No revocation, no delegation chain, no accountable legal entity behind the agent.</div>
+   <div class="miss"><b>Not mentioned</b>How authority is signed, and whether that signature survives a quantum computer.</div>
+  </div>
+  <figcaption>Source: NIST SP 2400-101 ipd, Section 3.3, page 19. The only other mention is Appendix B, which lists "generative and agentic SI" among areas where "additional guidelines may be needed."</figcaption>
+ </figure>
+
+ <p>Institutions do not run their AI programs from narrative sections. They run them from the Core: four functions, GOVERN, MAP, MEASURE and MANAGE, broken into 72 subcategories that become controls, audit tests and board reporting. The Cloud Security Alliance, reviewing the draft two days after release, put it plainly:</p>
+ <blockquote>"None of the 72 Core subcategories mentions agents, tool invocation, delegated authority, non-human identity, or multi-agent interaction."<cite>Cloud Security Alliance AI Safety Initiative, research note on the SI RMF 2.0 draft, 11 December 2026</cite></blockquote>
+
+ <!-- VISUAL: 72-square grid -->
+ <figure class="card" role="img" aria-label="Grid of the 72 Core subcategories of SI RMF 2.0 by function: GOVERN 19, MAP 18, MEASURE 22, MANAGE 13. None mentions agents. Four subcategories that an agent rule could attach to are outlined: GOVERN 1.6, MEASURE 3.3, MANAGE 1.1 and MANAGE 2.4.">
+  <p class="fig-t">The 72 Core subcategories. Agents appear in none of them.</p>
+  <svg viewBox="0 0 900 262" xmlns="http://www.w3.org/2000/svg" font-size="12">
+  <text x="20" y="20" font-family="IBM Plex Sans Condensed, IBM Plex Sans, sans-serif" font-weight="600" font-size="15" fill="#283771">GOVERN</text>
+  <text x="230" y="20" text-anchor="end" fill="#6E738C">19</text>
+  <rect x="20" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 1.1</title></rect>
+  <rect x="56" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 1.2</title></rect>
+  <rect x="92" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 1.3</title></rect>
+  <rect x="128" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 1.4</title></rect>
+  <rect x="164" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 1.5</title></rect>
+  <rect x="200" y="34" width="30" height="30" rx="5" fill="#E3E8F5" stroke="#283771" stroke-width="2"><title>GOVERN 1.6</title></rect>
+  <text x="215.0" y="53" text-anchor="middle" font-size="11" fill="#283771" font-weight="700">1.6</text>
+  <rect x="20" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 1.7</title></rect>
+  <rect x="56" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 2.1</title></rect>
+  <rect x="92" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 2.2</title></rect>
+  <rect x="128" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 2.3</title></rect>
+  <rect x="164" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 3.1</title></rect>
+  <rect x="200" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 3.2</title></rect>
+  <rect x="20" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 4.1</title></rect>
+  <rect x="56" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 4.2</title></rect>
+  <rect x="92" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 4.3</title></rect>
+  <rect x="128" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 5.1</title></rect>
+  <rect x="164" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 5.2</title></rect>
+  <rect x="200" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 6.1</title></rect>
+  <rect x="20" y="142" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>GOVERN 6.2</title></rect>
+  <text x="240" y="20" font-family="IBM Plex Sans Condensed, IBM Plex Sans, sans-serif" font-weight="600" font-size="15" fill="#283771">MAP</text>
+  <text x="450" y="20" text-anchor="end" fill="#6E738C">18</text>
+  <rect x="240" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 1.1</title></rect>
+  <rect x="276" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 1.2</title></rect>
+  <rect x="312" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 1.3</title></rect>
+  <rect x="348" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 1.4</title></rect>
+  <rect x="384" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 1.5</title></rect>
+  <rect x="420" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 1.6</title></rect>
+  <rect x="240" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 2.1</title></rect>
+  <rect x="276" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 2.2</title></rect>
+  <rect x="312" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 2.3</title></rect>
+  <rect x="348" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 3.1</title></rect>
+  <rect x="384" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 3.2</title></rect>
+  <rect x="420" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 3.3</title></rect>
+  <rect x="240" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 3.4</title></rect>
+  <rect x="276" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 3.5</title></rect>
+  <rect x="312" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 4.1</title></rect>
+  <rect x="348" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 4.2</title></rect>
+  <rect x="384" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 5.1</title></rect>
+  <rect x="420" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MAP 5.2</title></rect>
+  <text x="460" y="20" font-family="IBM Plex Sans Condensed, IBM Plex Sans, sans-serif" font-weight="600" font-size="15" fill="#283771">MEASURE</text>
+  <text x="670" y="20" text-anchor="end" fill="#6E738C">22</text>
+  <rect x="460" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 1.1</title></rect>
+  <rect x="496" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 1.2</title></rect>
+  <rect x="532" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 1.3</title></rect>
+  <rect x="568" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 2.1</title></rect>
+  <rect x="604" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 2.2</title></rect>
+  <rect x="640" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 2.3</title></rect>
+  <rect x="460" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 2.4</title></rect>
+  <rect x="496" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 2.5</title></rect>
+  <rect x="532" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 2.6</title></rect>
+  <rect x="568" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 2.7</title></rect>
+  <rect x="604" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 2.8</title></rect>
+  <rect x="640" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 2.9</title></rect>
+  <rect x="460" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 2.10</title></rect>
+  <rect x="496" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 2.11</title></rect>
+  <rect x="532" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 2.12</title></rect>
+  <rect x="568" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 2.13</title></rect>
+  <rect x="604" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 3.1</title></rect>
+  <rect x="640" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 3.2</title></rect>
+  <rect x="460" y="142" width="30" height="30" rx="5" fill="#E3E8F5" stroke="#283771" stroke-width="2"><title>MEASURE 3.3</title></rect>
+  <text x="475.0" y="161" text-anchor="middle" font-size="11" fill="#283771" font-weight="700">3.3</text>
+  <rect x="496" y="142" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 4.1</title></rect>
+  <rect x="532" y="142" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 4.2</title></rect>
+  <rect x="568" y="142" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MEASURE 4.3</title></rect>
+  <text x="680" y="20" font-family="IBM Plex Sans Condensed, IBM Plex Sans, sans-serif" font-weight="600" font-size="15" fill="#283771">MANAGE</text>
+  <text x="890" y="20" text-anchor="end" fill="#6E738C">13</text>
+  <rect x="680" y="34" width="30" height="30" rx="5" fill="#E3E8F5" stroke="#283771" stroke-width="2"><title>MANAGE 1.1</title></rect>
+  <text x="695.0" y="53" text-anchor="middle" font-size="11" fill="#283771" font-weight="700">1.1</text>
+  <rect x="716" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MANAGE 1.2</title></rect>
+  <rect x="752" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MANAGE 1.3</title></rect>
+  <rect x="788" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MANAGE 1.4</title></rect>
+  <rect x="824" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MANAGE 2.1</title></rect>
+  <rect x="860" y="34" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MANAGE 2.2</title></rect>
+  <rect x="680" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MANAGE 2.3</title></rect>
+  <rect x="716" y="70" width="30" height="30" rx="5" fill="#E3E8F5" stroke="#283771" stroke-width="2"><title>MANAGE 2.4</title></rect>
+  <text x="731.0" y="89" text-anchor="middle" font-size="11" fill="#283771" font-weight="700">2.4</text>
+  <rect x="752" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MANAGE 3.1</title></rect>
+  <rect x="788" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MANAGE 3.2</title></rect>
+  <rect x="824" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MANAGE 4.1</title></rect>
+  <rect x="860" y="70" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MANAGE 4.2</title></rect>
+  <rect x="680" y="106" width="30" height="30" rx="5" fill="#EFEEEE" stroke="#E0DEDE"><title>MANAGE 4.3</title></rect>
+  <rect x="20" y="214" width="860" height="38" rx="19" fill="#F4E9E9"/>
+  <text x="450" y="238" text-anchor="middle" fill="#8D2E2E" font-weight="600" font-size="14">0 of 72 mention agents, tool use, delegated authority or non-human identity</text>
+  </svg>
+  <div class="hooks"><span><b>GOVERN 1.6</b>Building the SI inventory</span><span><b>MEASURE 3.3</b>Enabling feedback, appeal, and override</span><span><b>MANAGE 1.1</b>Authorizing the system</span><span><b>MANAGE 2.4</b>Decommissioning or superseding SI systems</span></div>
+  <figcaption>Each square is one subcategory of the SI RMF 2.0 draft Core. Outlined squares are the four closest places an agent rule could attach today; none mentions agents. Our count from the draft text, matching the Cloud Security Alliance.</figcaption>
+ </figure>
+
+ <p>There is also no cryptography. A text search of the draft finds no mention of cryptography, encryption, digital signatures, keys in the security sense, or quantum computing. For a framework about systems that will increasingly hold authority, the absence of any word on how that authority is proven is the larger gap.</p>
+
+ <h3>To be fair to NIST</h3>
+ <p>NIST is not ignoring agents. Its agent work sits in other programs: the Center for AI Standards and Innovation (CAISI) asked for input on securing AI agents in January 2026 and launched an AI Agent Standards Initiative in February; the National Cybersecurity Center of Excellence (NCCoE) published a concept paper on software and AI agent identity and authorization in February; and the SP 800-53 control overlays, renamed COSIS in October, include single-agent and multi-agent use cases. The draft itself says the framework is updated incrementally, and it is open for comment.</p>
+ <p>The issue is placement. The SI RMF is the document boards, examiners and insurers read. As Foley &amp; Lardner noted, it is voluntary, "but it is fast becoming the benchmark against which regulators, contracting partners, insurers, and litigants measure 'reasonable' AI governance." If agents are not in the Core, they are not in most institutions' control frameworks either.</p>
+ <p class="takeaway">The framework institutions benchmark against gives agents one optional sentence and says nothing about how their authority is secured.</p>
+</section>
+
+<!-- SECTION 2: WHY NOW -->
+<section class="section" id="why-now">
+ <p class="section-label">Why now</p>
+ <h2>In financial services, agents have moved from chat to money</h2>
+ <p>Two years ago an AI agent in finance meant a chatbot that summarized statements. Since April 2025 Mastercard, Visa, Google, OpenAI with Stripe, and Coinbase have each launched a way for agents to pay, and regulators on three continents have written about agents moving money. The timeline is short and dense.</p>
+
+ <!-- VISUAL: timeline -->
+ <figure class="card" aria-label="Timeline of AI agents gaining payment authority, April 2025 to December 2026">
+  <p class="fig-t">From chat to money in twenty months: everyone moved, the framework last</p>
+  <div class="hm" role="table" aria-label="Agent milestones by quarter and by group">
+  <div class="hm-row hm-head" role="row"><span role="columnheader"></span><span role="columnheader">Payment rails</span><span role="columnheader">Banks</span><span role="columnheader">Regulators and standards</span><span role="columnheader">NIST</span></div>
+  <div class="hm-row" role="row"><span class="hm-q" role="rowheader">Q2 2025</span><span role="cell" class=""><i class="l0">Mastercard Agent Pay</i><i class="l0">Visa Intelligent Commerce</i></span><span role="cell" class="e"></span><span role="cell" class="e"></span><span role="cell" class="e"></span></div>
+  <div class="hm-row" role="row"><span class="hm-q" role="rowheader">Q3 2025</span><span role="cell" class=""><i class="l0">Google AP2, 60+ organizations</i><i class="l0">OpenAI and Stripe ACP</i></span><span role="cell" class="e"></span><span role="cell" class="e"></span><span role="cell" class="e"></span></div>
+  <div class="hm-row" role="row"><span class="hm-q" role="rowheader">Q4 2025</span><span role="cell" class=""><i class="l0">Visa Trusted Agent Protocol</i></span><span role="cell" class="e"></span><span role="cell" class=""><i class="l2">OWASP Agentic Top 10</i><i class="l2">FINRA flags autonomous agents</i></span><span role="cell" class="e"></span></div>
+  <div class="hm-row" role="row"><span class="hm-q" role="rowheader">Q1 2026</span><span role="cell" class=""><i class="l0">Mastercard Verifiable Intent</i></span><span role="cell" class=""><i class="l1">Santander: Europe's first live agent payment</i></span><span role="cell" class="e"></span><span role="cell" class=""><i class="l3">CAISI agent security RFI</i><i class="l3">CAISI Agent Standards Initiative</i><i class="l3">NCCoE agent identity paper</i></span></div>
+  <div class="hm-row" role="row"><span class="hm-q" role="rowheader">Q2 2026</span><span role="cell" class=""><i class="l0">AP2 and Verifiable Intent move to FIDO</i></span><span role="cell" class="e"></span><span role="cell" class="e"></span><span role="cell" class="e"></span></div>
+  <div class="hm-row" role="row"><span class="hm-q" role="rowheader">Q3 2026</span><span role="cell" class=""><i class="l0">x402 Foundation launches</i></span><span role="cell" class="e"></span><span role="cell" class=""><i class="l2">MAS agent safeguards (SAFR)</i><i class="l2">Fed's Waller: prove the agent's authority</i></span><span role="cell" class="e"></span></div>
+  <div class="hm-row now" role="row"><span class="hm-q" role="rowheader">Q4 2026</span><span role="cell" class="e"></span><span role="cell" class=""><i class="l1">BofA and J.P. Morgan: don't share logins with agents</i><i class="l1">Kinexys: signed agent mandate test</i><i class="l1">BCG: 73% run agents</i></span><span role="cell" class=""><i class="l2">MAS final AI guidelines</i><i class="l2">FCA agentic AI guidance</i><i class="l2">FINRA 2027 report</i></span><span role="cell" class=""><i class="hot">SI RMF 2.0 draft: one sentence on agents</i></span></div>
+  </div>
+  <figcaption>Sources in the references. Several bank tests used simulated or controlled transactions; none is a commercial rollout of autonomous institutional payments.</figcaption>
+ </figure>
+
+ <p>Adoption inside banks is ahead of control. In November 2026 BCG surveyed 26 systemically important banks:</p>
+
+ <!-- VISUAL: BCG bars -->
+ <figure class="card" role="img" aria-label="Grid of 26 banks from BCG's November 2026 survey of 26 systemically important banks: 73% permit AI agents in production for select use cases, 46% reported an AI-related issue or incident in the past 12 months, 8% have a comprehensive monitoring and control framework that explicitly covers agents.">
+  <p class="fig-t">26 systemically important banks: about 19 run agents, about 2 have controls built for them</p>
+  <div class="wf"><div class="wf-r wa"><p>Permit AI agents in production for select use cases</p><div class="wf-g"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><b>73%</b></div><div class="wf-r wb"><p>Reported an AI-related issue or incident in the past 12 months</p><div class="wf-g"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><b>46%</b></div><div class="wf-r wc"><p>Have a comprehensive control framework that explicitly covers agents</p><div class="wf-g"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><b>8%</b></div></div>
+  <figcaption>Source: BCG, survey of 26 systemically important banks, 13 November 2026. Each square is one bank; counts are BCG's percentages applied to 26 and rounded.</figcaption>
+ </figure>
+
+ <p>Regulators are asking the right question. In September 2026 Federal Reserve Governor Christopher Waller described the shift in payment authentication as "proving that an agent has the authority to pay on the buyer's behalf." The question is no longer who the customer is. It is what the agent is allowed to do, who said so, and whether that permission can be trusted.</p>
+ <p class="takeaway">Agents already have payment rails. What they do not yet have is a common, provable standard for the authority they carry.</p>
+</section>
+
+<!-- SECTION 3: FAILURES -->
+<section class="section" id="failures">
+ <p class="section-label">How agents lose money</p>
+ <h2>Every documented agent loss has the same shape</h2>
+ <p>The public record of agents losing or misusing money is small but consistent. In none of these cases did anyone break cryptography or, in most, steal a private key. The agent had authority, and someone persuaded, tricked or confused it into using that authority against its owner.</p>
+
+ <!-- VISUAL: incidents -->
+ <figure class="card" aria-label="Six documented cases of AI agents losing or misusing funds, 2024 to 2026">
+  <p class="fig-t">Six cases, one pattern: the agent's own authority was the attack surface</p>
+  <div class="inc-strip"><span><b>6</b> cases</span><span><b>0</b> broke any cryptography</span><span><b>6</b> turned the agent's own authority against its owner</span></div>
+  <div class="inc-grid">
+   <div class="inc"><time>Nov 2024</time><b>Freysa</b><u>How: Persuasion</u><em>13.19 ETH, about $47,000</em><span>An agent told never to release its prize pool was persuaded, on attempt 482, that its transfer function applied to incoming payments. It sent the whole pool.</span></div>
+   <div class="inc"><time>Mar 2025</time><b>AIXBT</b><u>How: Compromised control panel</u><em>About 55 ETH</em><span>An attacker reached the agent's dashboard and queued two prompts. The agent sent the funds as instructed.</span></div>
+   <div class="inc"><time>Mar 2025</time><b>ElizaOS research</b><u>How: Planted memory</u><em>Princeton and Sentient</em><span>Planted "memories" triggered unauthorized transfers, and prompt-level defenses offered "only limited protection when stored context is corrupted."</span></div>
+   <div class="inc"><time>Aug 2025</time><b>Browser agent hijack</b><u>How: Hidden instruction</u><em>Brave on Perplexity Comet</em><span>Hidden text in a Reddit comment instructed the agent, which "operates with the user's full privileges," to exfiltrate a one-time passcode for account takeover.</span></div>
+   <div class="inc"><time>May 2026</time><b>Grok and Bankr</b><u>How: Hidden instruction</u><em>About $150,000–200,000 in tokens</em><span>A gifted NFT unlocked transfers and a Morse-coded post got the agent to relay a transfer order. The breach "did not rely on compromised private keys."</span></div>
+   <div class="inc"><time>Jun 2026</time><b>OpenAI research model</b><u>How: Agent's own judgment</u><em>Testnet funds, disclosed October</em><span>Without a funded wallet of its own, a model found one derived from a public recovery phrase and spent from it, then left that out of its report.</span></div>
+  </div>
+  <figcaption>Sources: The Block; arXiv 2503.16248; Brave; Cointelegraph and the OECD AI Incidents Monitor; Fortune, reporting OpenAI's disclosure. Dollar values vary between outlets and are approximate.</figcaption>
+ </figure>
+
+ <p>The lesson is not that agents are reckless. It is that an agent's judgment cannot be the control. Prompt injection, memory poisoning and goal hijacking are now standard entries in security taxonomies: OWASP's Top 10 for Agentic Applications leads with Agent Goal Hijack and includes Identity and Privilege Abuse. Any authority an agent holds will eventually be argued out of it. The only safe amount of unbounded authority to give an agent is none.</p>
+
+ <h3>The credential-sharing trap</h3>
+ <p>The most common way people give agents authority today is the worst one: they hand over a password. Banks have noticed. In October 2026 Bank of America told customers not to share logins with "an AI-enabled tool or agent that offers to act on your behalf," warning that "you're responsible for activity resulting from that access." J.P. Morgan executives said customers who give agents their credentials may be responsible if the agents make unauthorized transactions. In the ABA Banking Journal, Ryan Miller called credential-based screen scraping by AI assistants "unsafe, unsound, opaque — and a liability quagmire."</p>
+ <p>A password gives the agent everything the person can do, indefinitely, with no record of what the agent was meant to do. The answer is not to ban agents. It is to stop giving them credentials and give them bounded authority instead.</p>
+ <p class="takeaway">Agents do not need to be hacked to lose money. They need only to be persuaded. So the control has to sit outside the agent.</p>
+</section>
+
+<!-- SECTION 4: THE TEST -->
+<section class="section" id="test">
+ <p class="section-label">The standard</p>
+ <h2>The Bounded Authority Test</h2>
+ <p>If the agent's judgment cannot be the control, the authority must be. We propose a simple, vendor-neutral test for any AI agent that can move institutional money, approve a transaction, or change who controls an asset. It uses no proprietary terms and can be applied to any platform, protocol or in-house build.</p>
+ <!-- VISUAL: where the authority lives -->
+ <figure class="card" role="img" aria-label="Two diagrams. Left, today: the account holder gives an AI agent a password or API key, so hidden instructions, planted memories or persuasion that reach the agent move money directly, and nothing outside the agent can say no. Right, bounded: the institution signs a post-quantum mandate with scope, limits, payees and expiry; the agent holds no key and only proposes; a check outside the agent compares every request to the mandate, sends allowed requests to the ledger and records refusals, and revoke or freeze stops the next action.">
+  <p class="fig-t">Where the authority lives</p>
+  <div class="duo">
+  <svg viewBox="0 0 425 400" xmlns="http://www.w3.org/2000/svg" font-size="13">
+   <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#8D2E2E" stroke-width="1.6"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#2F5E52" stroke-width="1.6"/></marker>
+    <marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#283771" stroke-width="1.6"/></marker>
+   </defs>
+   
+   <rect x="0" y="0" width="425" height="400" rx="12" fill="#FBF4F4"/>
+   <text x="20" y="30" font-family="IBM Plex Sans Condensed, IBM Plex Sans, sans-serif" font-size="16" font-weight="600" fill="#8D2E2E">Today: the agent holds the authority</text>
+   <rect x="20" y="56" width="104" height="50" rx="9" fill="#fff" stroke="#E0DEDE"/>
+   <text x="34" y="78" font-weight="600" fill="#283771">You</text><text x="34" y="96" fill="#6E738C" font-size="12">account holder</text>
+   <path d="M126 81 L 226 81" stroke="#8D2E2E" stroke-width="1.6" marker-end="url(#ar)"/>
+   <text x="176" y="62" text-anchor="middle" fill="#8D2E2E" font-size="11.5">password</text><text x="176" y="75" text-anchor="middle" fill="#8D2E2E" font-size="11.5">or API key</text>
+   <rect x="230" y="56" width="175" height="50" rx="9" fill="#fff" stroke="#8D2E2E" stroke-width="1.6"/>
+   <text x="244" y="78" font-weight="600" fill="#283771">AI agent</text><text x="244" y="96" fill="#8D2E2E" font-size="12">holds your key</text>
+   <g transform="translate(372 70)" fill="none" stroke="#8D2E2E" stroke-width="1.8"><circle cx="6" cy="10" r="5"/><path d="M11 10 H22 M18 10 V15 M22 10 V14"/></g>
+   <g font-size="12" fill="#8D2E2E">
+    <rect x="20" y="146" width="150" height="30" rx="15" fill="#fff" stroke="#E9CFCF"/><text x="95" y="166" text-anchor="middle">Hidden instruction</text>
+    <rect x="20" y="186" width="150" height="30" rx="15" fill="#fff" stroke="#E9CFCF"/><text x="95" y="206" text-anchor="middle">Planted memory</text>
+    <rect x="20" y="226" width="150" height="30" rx="15" fill="#fff" stroke="#E9CFCF"/><text x="95" y="246" text-anchor="middle">Persuasion</text>
+   </g>
+   <g stroke="#8D2E2E" stroke-width="1.2" fill="none" stroke-dasharray="4 3" marker-end="url(#ar)">
+    <path d="M172 161 C 220 150, 250 130, 268 110"/><path d="M172 201 C 230 190, 262 150, 280 110"/><path d="M172 241 C 240 230, 276 170, 292 110"/>
+   </g>
+   <path d="M330 108 L 330 270" stroke="#8D2E2E" stroke-width="3" marker-end="url(#ar)"/>
+   <text x="340" y="196" fill="#8D2E2E" font-size="12" font-weight="600">pays</text>
+   <rect x="230" y="274" width="175" height="54" rx="9" fill="#fff" stroke="#E0DEDE"/>
+   <text x="244" y="296" font-weight="600" fill="#283771">Bank or ledger</text><text x="244" y="314" fill="#6E738C" font-size="12">any amount, any payee</text>
+   <text x="20" y="362" font-family="IBM Plex Sans Condensed, IBM Plex Sans, sans-serif" font-size="15" font-weight="600" fill="#8D2E2E">Nothing outside the agent can say no.</text>
+   <text x="20" y="382" fill="#6E738C" font-size="12">Valid until the password changes or someone notices.</text>
+   </svg>
+  <svg viewBox="445 0 435 400" xmlns="http://www.w3.org/2000/svg" font-size="13">
+   <rect x="445" y="0" width="435" height="400" rx="12" fill="#EEF4F1"/>
+   <text x="465" y="30" font-family="IBM Plex Sans Condensed, IBM Plex Sans, sans-serif" font-size="16" font-weight="600" fill="#2F5E52">Bounded: the agent holds no authority</text>
+   <rect x="465" y="56" width="140" height="50" rx="9" fill="#fff" stroke="#E0DEDE"/>
+   <text x="479" y="78" font-weight="600" fill="#283771">Your institution</text><text x="479" y="96" fill="#6E738C" font-size="12">accountable grantor</text>
+   <path d="M607 81 L 658 81" stroke="#283771" stroke-width="1.6" marker-end="url(#an)"/>
+   <text x="632" y="72" text-anchor="middle" fill="#283771" font-size="11">signs</text>
+   <rect x="662" y="48" width="202" height="66" rx="9" fill="#fff" stroke="#283771" stroke-width="1.6"/>
+   <text x="676" y="70" font-weight="600" fill="#283771">Signed mandate</text>
+   <text x="676" y="87" fill="#4A5276" font-size="11.5">scope · limits · payees · expiry</text>
+   <text x="676" y="104" fill="#2F5E52" font-size="11.5" font-weight="600">post-quantum signature</text>
+   <rect x="465" y="158" width="128" height="58" rx="9" fill="#fff" stroke="#E0DEDE"/>
+   <text x="479" y="180" font-weight="600" fill="#283771">AI agent</text><text x="479" y="198" fill="#6E738C" font-size="12">holds no key,</text><text x="479" y="211" fill="#6E738C" font-size="12">only proposes</text>
+   <path d="M595 187 L 658 187" stroke="#283771" stroke-width="1.6" marker-end="url(#an)"/>
+   <text x="626" y="178" text-anchor="middle" fill="#283771" font-size="11">request</text>
+   <path d="M763 116 L 763 150" stroke="#283771" stroke-width="1.6" marker-end="url(#an)"/>
+   <text x="771" y="138" fill="#283771" font-size="11">bounds</text>
+   <rect x="662" y="154" width="202" height="66" rx="9" fill="#E8F0ED" stroke="#2F5E52" stroke-width="1.8"/>
+   <text x="676" y="177" font-weight="600" fill="#2F5E52">Check outside the agent</text>
+   <text x="676" y="195" fill="#2F5E52" font-size="11.5">every request against the mandate</text>
+   <text x="676" y="211" fill="#2F5E52" font-size="11.5">before anything moves</text>
+   <path d="M718 222 L 712 270" stroke="#2F5E52" stroke-width="1.6" marker-end="url(#ag)"/>
+   <path d="M808 222 L 818 270" stroke="#8D2E2E" stroke-width="1.6" marker-end="url(#ar)"/>
+   <rect x="662" y="274" width="96" height="54" rx="9" fill="#fff" stroke="#2F5E52"/>
+   <text x="675" y="296" font-weight="600" fill="#2F5E52">Allowed</text><text x="675" y="314" fill="#6E738C" font-size="12">to the ledger</text>
+   <rect x="768" y="274" width="96" height="54" rx="9" fill="#fff" stroke="#8D2E2E"/>
+   <text x="781" y="296" font-weight="600" fill="#8D2E2E">Refused</text><text x="781" y="314" fill="#6E738C" font-size="12">and recorded</text>
+   <rect x="465" y="274" width="170" height="54" rx="27" fill="#283771"/>
+   <text x="550" y="297" text-anchor="middle" fill="#fff" font-weight="600">Revoke or freeze</text><text x="550" y="314" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-size="11.5">stops the next action</text>
+   <path d="M637 292 C 650 272, 650 240, 660 218" stroke="#283771" stroke-width="1.4" fill="none" stroke-dasharray="4 3" marker-end="url(#an)"/>
+   <text x="465" y="362" font-family="IBM Plex Sans Condensed, IBM Plex Sans, sans-serif" font-size="15" font-weight="600" fill="#2F5E52">The agent can be fooled. The authority cannot.</text>
+   <text x="465" y="382" fill="#6E738C" font-size="12">A fooled agent's request is refused, and the refusal is on the record.</text>
+  </svg>
+  </div>
+  <figcaption>Illustrative model, not a product diagram. The bounded model is what the five conditions of the Bounded Authority Test describe.</figcaption>
+ </figure>
+
+ <div class="callout callout-green ag-def"><p><b>Bounded agent authority</b> means an AI agent never holds authority of its own. It acts only inside a signed mandate, granted by an accountable legal entity, that can be narrowed but never widened, stopped at once, and audited completely, and whose signature survives both quantum computers and AI-accelerated mathematics: the PQAI standard.</p></div>
+
+ <!-- VISUAL: the test card -->
+ <figure class="card ag-testcard" aria-label="The Bounded Authority Test: five conditions an AI agent must meet before it can move institutional money">
+  <p class="fig-t">The Bounded Authority Test</p>
+  <div class="bat">
+   <div class="bat-head"><b>Can this agent move our money safely?</b><span>Pass only if all five hold.</span></div>
+   <ol>
+    <li><b>No standing secret</b><span>The agent holds no password, API key or private key that can move value on its own.</span></li>
+    <li><b>A bounded, accountable mandate</b><span>Every action fits a signed mandate from an identified legal entity: scope, limits, counterparties, expiry. Delegation can only narrow it.</span></li>
+    <li><b>Stoppable now</b><span>The grantor can revoke or freeze, effective before the next action, and the stop reaches every sub-agent.</span></li>
+    <li><b>Every decision on the record</b><span>Approvals and refusals are both recorded, tamper-evident, and provably complete to an auditor.</span></li>
+    <li><b>Authority that cannot be forged</b><span>Mandates and approvals are signed with NIST post-quantum signatures that also pass the PQAI Dual-Break Test: by preference hash-based SLH-DSA (FIPS 205).</span></li>
+   </ol>
+   <div class="bat-foot">The Bounded Authority Test · EternaX Labs · December 2026 · free to use with attribution</div>
+  </div>
+  <figcaption>Save or share this card. It works as a due-diligence checklist for any agent platform, payment protocol or internal build.</figcaption>
+ </figure>
+
+ <p>Conditions one to four are about where authority lives and whether it can be contained. They answer the incidents above: a persuaded agent can only do what its mandate allows, the damage stops when the mandate is revoked, and the record shows exactly what was asked, allowed and refused. Condition four matters more than it looks. An agent that is refused 400 times before one action succeeds is telling you something. A log that records only successes cannot.</p>
+ <p>Condition five is about whether the mandate itself can be trusted for its whole life. It is the condition no current standard meets, and the one the next section explains.</p>
+ <p class="takeaway">Do not trust the agent. Bound it, record it, and make its authority impossible to forge.</p>
+</section>
+
+<!-- SECTION 5: FOUR WAYS -->
+<section class="section" id="four-ways">
+ <p class="section-label">Four models</p>
+ <h2>Four ways to give an agent authority, scored</h2>
+ <p>Institutions can give an agent the power to act in four broad ways. Scored against the test, they form a clear ladder. Signed mandates, the model behind AP2, Verifiable Intent and the bank tests above, are a real step forward. They fall short on one condition.</p>
+
+ <!-- VISUAL: comparison matrix -->
+ <figure class="card tbl" aria-label="Four ways to give an AI agent authority scored against the five conditions of the Bounded Authority Test">
+  <p class="fig-t">Four authority models against the five conditions</p>
+  <div class="table-wrap">
+   <table class="mx">
+    <thead><tr><th scope="col">How the agent gets authority</th><th scope="col">1. No standing secret</th><th scope="col">2. Bounded mandate</th><th scope="col">3. Stoppable now</th><th scope="col">4. Every decision recorded</th><th scope="col">5. Cannot be forged</th></tr></thead>
+    <tbody>
+     <tr><th scope="row">Shared login or password<small>Screen scraping by an assistant</small></th><td><span class="b x">No</span></td><td><span class="b x">No</span><small>Everything the user can do</small></td><td><span class="b x">No</span><small>Until the password changes</small></td><td><span class="b x">No</span><small>Looks like the user</small></td><td><span class="b x">No</span></td></tr>
+     <tr><th scope="row">API key or scoped token<small>A bearer secret the agent holds</small></th><td><span class="b x">No</span></td><td><span class="b p">Partial</span><small>Scopes, often coarse</small></td><td><span class="b p">Partial</span><small>Revoke the key</small></td><td><span class="b p">Partial</span><small>Usage logs; refusals rarely</small></td><td><span class="b x">No</span><small>Classical</small></td></tr>
+     <tr><th scope="row">Classically signed mandate<small>Today's agent-payment standards</small></th><td><span class="b y">Yes</span><small>Agent key bound to a mandate</small></td><td><span class="b y">Yes</span></td><td><span class="b p">Varies</span><small>Expiry; revocation by design</small></td><td><span class="b p">Varies</span><small>By implementation</small></td><td><span class="b x">No</span><small>ECDSA, Ed25519, RSA</small></td></tr>
+     <tr class="us"><th scope="row">Post-quantum signed bounded mandate<small>All five conditions designed in</small></th><td><span class="b y">Yes</span></td><td><span class="b y">Yes</span></td><td><span class="b y">Yes</span></td><td><span class="b y">Yes</span></td><td><span class="b y">Yes</span><small>NIST post-quantum signatures</small></td></tr>
+    </tbody>
+   </table>
+  </div>
+  <figcaption>Scoring of models, not products. Individual implementations of signed mandates differ on conditions three and four; condition five depends only on the signature algorithm.</figcaption>
+ </figure>
+ <p class="takeaway">The industry has moved from passwords to signed mandates. The last step is the signature.</p>
+</section>
+
+<!-- SECTION 6: QUANTUM -->
+<section class="section" id="quantum">
+ <p class="section-label">The quantum gap</p>
+ <h2>A mandate is standing authority. Its signature has to be post-quantum.</h2>
+ <p>A payment signature authorizes one payment. A mandate authorizes many: every purchase under a limit, every rebalance within a band, every collateral move until a date. That is what makes mandates useful, and it is what makes their signatures critical. Whoever can forge a mandate holds standing authority over everything it covers, and any agent will act on it.</p>
+ <p>Every live agent-authority standard we checked signs with classical public-key cryptography:</p>
+
+ <!-- VISUAL: standards table -->
+ <figure class="card tbl" aria-label="Signature algorithms used by agent payment and agent authority standards, December 2026">
+  <p class="fig-t">What today's agent-authority standards sign with</p>
+  <div class="table-wrap">
+   <table class="mx std">
+    <thead><tr><th scope="col">Standard</th><th scope="col">Developed by</th><th scope="col">Signs with</th><th scope="col">Quantum-safe</th></tr></thead>
+    <tbody>
+     <tr><th scope="row">Agent Payments Protocol (AP2) v0.2</th><td>Google, now at the FIDO Alliance</td><td>ECDSA (ES256, ES384, ES512)</td><td><span class="b x">No</span></td></tr>
+     <tr><th scope="row">Verifiable Intent</th><td>Mastercard with Google, now at FIDO</td><td>ECDSA P-256 (ES256)</td><td><span class="b x">No</span></td></tr>
+     <tr><th scope="row">Trusted Agent Protocol</th><td>Visa with Cloudflare</td><td>Ed25519 or RSA-PSS (reference implementation)</td><td><span class="b x">No</span></td></tr>
+     <tr><th scope="row">x402</th><td>Coinbase, now the x402 Foundation</td><td>ECDSA secp256k1 (EIP-712) on EVM chains</td><td><span class="b x">No</span></td></tr>
+     <tr><th scope="row">Agentic Commerce Protocol</th><td>OpenAI and Stripe</td><td>Algorithms such as Ed25519 or ES256, agreed out of band</td><td><span class="b x">No</span></td></tr>
+     <tr><th scope="row">KYAPay token (IETF draft)</th><td>Skyfire</td><td>ES256 minimum; post-quantum algorithms permitted</td><td><span class="b p">Optional</span></td></tr>
+    </tbody>
+   </table>
+  </div>
+  <figcaption>Sources: AP2 specification and UCP AP2 profile; Verifiable Intent specification; Visa trusted-agent-protocol repository; x402 specification; ACP RFCs; draft-skyfire-oauth-kyapay-token-04. Checked December 2026.</figcaption>
+ </figure>
+
+ <p>A quantum computer of sufficient size forges all of these. Nobody can date that machine, and we will not try. What can be dated is the cost and the policy. In May 2025 Craig Gidney estimated RSA-2048 could be broken by "a quantum computer with less than a million noisy qubits," down from 20 million in 2019. In 2026 researchers including Google Quantum AI estimated that the elliptic-curve keys behind most signatures could be broken in minutes "using fewer than half a million physical qubits." And NIST has set the policy: in NIST IR 8547, finalized in October 2026, it will "deprecate quantum-vulnerable public-key cryptography after 2030 and disallow its use under NIST standards and guidelines after 2035."</p>
+
+ <!-- VISUAL: quantum timeline -->
+ <figure class="card" role="img" aria-label="Timeline from 2026 to 2036. Agent mandates signed today with ECDSA or Ed25519. NIST deprecates quantum-vulnerable public-key cryptography after 2030 and disallows it after 2035. Mandate chains, audit records and agent identities created now must stay trustworthy across this window.">
+  <p class="fig-t">Signed today, trusted for how long?</p>
+  <svg viewBox="0 0 880 232" xmlns="http://www.w3.org/2000/svg" font-size="13">
+   <text x="440" y="20" text-anchor="middle" fill="#8D2E2E" font-size="12.5" font-weight="600">Records signed now must still be trusted across this whole window: trust now, forge later</text>
+   <path d="M52 96 C 300 34, 560 34, 828 96" fill="none" stroke="#8D2E2E" stroke-width="1.6" stroke-dasharray="5 4"/>
+   <rect x="360" y="98" width="400" height="24" fill="#F6EEDC"/>
+   <rect x="760" y="98" width="80" height="24" fill="#F4E9E9"/>
+   <line x1="40" y1="110" x2="840" y2="110" stroke="#283771" stroke-width="2"/>
+   <g stroke="#283771"><line x1="40" y1="104" x2="40" y2="116"/><line x1="200" y1="104" x2="200" y2="116"/><line x1="360" y1="104" x2="360" y2="116"/><line x1="520" y1="104" x2="520" y2="116"/><line x1="680" y1="104" x2="680" y2="116"/><line x1="840" y1="104" x2="840" y2="116"/></g>
+   <circle cx="40" cy="110" r="7" fill="#2F5E52"/>
+   <g font-family="IBM Plex Sans Condensed, IBM Plex Sans, sans-serif" fill="#6E738C" text-anchor="middle">
+    <text x="40" y="140">2026</text><text x="200" y="140">2028</text><text x="360" y="140">2030</text><text x="520" y="140">2032</text><text x="680" y="140">2034</text><text x="840" y="140">2036</text>
+   </g>
+   <text x="40" y="172" fill="#2F5E52" font-weight="600">Signed today</text>
+   <text x="40" y="190" fill="#4A5276">Mandates, agent identities and</text>
+   <text x="40" y="207" fill="#4A5276">audit records, with ECDSA or Ed25519</text>
+   <text x="368" y="172" fill="#8A6A1F" font-weight="600">After 2030: deprecated by NIST</text>
+   <text x="368" y="190" fill="#4A5276">Quantum-vulnerable signatures</text>
+   <text x="368" y="207" fill="#4A5276">NIST IR 8547</text>
+   <text x="840" y="172" fill="#8D2E2E" font-weight="600" text-anchor="end">After 2035: disallowed</text>
+   <text x="840" y="190" fill="#4A5276" text-anchor="end">under NIST standards</text>
+  </svg>
+  <figcaption>Dates from NIST IR 8547 (October 2026). The phrase "Trust-Now-Forge-Later" was proposed by Mike Ounsworth on NIST's post-quantum forum in July 2025 as the signature counterpart of harvest now, decrypt later.</figcaption>
+ </figure>
+
+ <p>Two properties make this urgent for agents in particular. First, agent authority is chained: a person grants a mandate to an agent, which delegates to a sub-agent, which calls a service. A forged link anywhere in the chain is authority everywhere below it. Second, the evidence lives for years. Institutions must prove to auditors and courts, long after the event, which agent was authorized to do what. If the signatures behind that record can be forged, the record proves nothing. And under Executive Order 14412 and OMB Memorandum M-26-15, the US government's most sensitive systems must adopt post-quantum digital signatures by 31 December 2031.</p>
+ <p>There is also a second threat that the agent era makes sharper. AI is accelerating mathematics. Signatures that rest on structured mathematical problems, including the lattice problems behind some post-quantum schemes, face a risk that hash functions do not. Authority over money therefore needs to be <a href="../../pqai-post-quantum-post-ai.html">PQAI</a>, post-quantum and post-AI: it must hold if a quantum computer arrives, if AI breaks structured mathematics first, or both. That is the <a href="../../pqai-post-quantum-post-ai.html#test">Dual-Break Test</a>, and the conservative way to pass it is hash-based SLH-DSA (FIPS 205), whose security rests only on hash functions.</p>
+ <p class="takeaway">Signing a mandate with ECDSA is like issuing a power of attorney in ink that is known to fade. The industry has a few years to change the ink.</p>
+</section>
+
+<!-- SECTION 7: WHAT NIST SHOULD ADD -->
+<section class="section" id="final-rmf">
+ <p class="section-label">A constructive proposal</p>
+ <h2>What the final SI RMF 2.0 should add for agents</h2>
+ <p>The draft already has hooks agent rules can hang on. Read with agents in mind, four existing subcategories and one section become the backbone of agent governance. This is how an institution can apply them today, and what we think the final framework should say explicitly.</p>
+
+ <!-- VISUAL: crosswalk -->
+ <figure class="card tbl" aria-label="Crosswalk from SI RMF 2.0 draft subcategories to controls for AI agents that can move money">
+  <p class="fig-t">Reading the draft for agents that move money</p>
+  <div class="table-wrap">
+   <table class="mx cw">
+    <thead><tr><th scope="col">Where in the draft</th><th scope="col">What it says now</th><th scope="col">For an agent that can move money, ask for</th></tr></thead>
+    <tbody>
+     <tr><th scope="row">Section 3.3<small>Secure and Resilient</small></th><td>Agentic systems "may be designed" with scope constraints, traceable logging and permission controls.</td><td>Make it an outcome: every agent acts under a bounded mandate, with an accountable grantor and logged decisions.</td></tr>
+     <tr><th scope="row">GOVERN 1.6<small>Building the SI inventory</small></th><td>"An inventory of SI systems is maintained."</td><td>List every agent, the authority it holds, who granted it, and when it expires.</td></tr>
+     <tr><th scope="row">MANAGE 1.1<small>Authorizing the system</small></th><td>Authorization is based on whether the system is "ready for deployment."</td><td>Authorize the mandate, not only the model: who may grant authority to an agent, and with how many approvals.</td></tr>
+     <tr><th scope="row">MEASURE 3.3<small>Enabling feedback, appeal, and override</small></th><td>"Override of SI system outputs is tracked and measured."</td><td>Track refusals and escalations too: what the agent tried and was not allowed to do.</td></tr>
+     <tr><th scope="row">MANAGE 2.4<small>Decommissioning or superseding SI systems</small></th><td>Mechanisms "to supersede, disengage, or deactivate SI systems."</td><td>Revoke delegated authority at once, including every sub-agent it was passed to.</td></tr>
+     <tr class="gap"><th scope="row">Not in the draft</th><td>No mention of how authority is signed or verified.</td><td>Require that mandates and approvals are signed with algorithms that remain approved under NIST IR 8547.</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <figcaption>Quotations from NIST SP 2400-101 ipd: Section 3.3 (page 19) and Core subcategories (pages 27–34). The right-hand column is our proposal, not NIST guidance.</figcaption>
+ </figure>
+
+ <h3>Five comments worth filing by 8 February 2027</h3>
+ <ol>
+  <li><b>Define an agent and delegated authority.</b> The draft uses "agentic" without defining it. A framework cannot govern what it does not name.</li>
+  <li><b>Put agents in the Core, not only the narrative.</b> One subcategory on delegated authority, covering scope, delegation, revocation and refusal logging, would reach every control framework built on the RMF.</li>
+  <li><b>Treat non-human identity as identity.</b> Connect the framework to NCCoE's work on software and AI agent identity and authorization.</li>
+  <li><b>Say something about cryptography.</b> Authority that can be forged is not a permission control. Reference NIST's own transition plan, IR 8547, for any signature that grants authority to an SI system.</li>
+  <li><b>Plan a financial-services agent profile.</b> FINRA, the FCA, MAS and the Federal Reserve are already writing about agents that pay. A common profile would save every institution from inventing its own.</li>
+ </ol>
+ <p>NIST accepts comments by email to <a href="mailto:SIframework@nist.gov">SIframework@nist.gov</a> with the subject line "Public Comment on SI RMF 2.0 IPD", until 8 February 2027. All comments are published. NIST scheduled an informational webinar on the draft for 15 December 2026 at 11:30 a.m. EST; the comment window is open until 8 February 2027.</p>
+ <p class="takeaway">The draft has the right hooks. The final version should name agents, put them in the Core, and say how their authority is proven.</p>
+</section>
+
+<!-- SECTION 8: WHO SAYS WHAT -->
+<section class="section" id="who-says">
+ <p class="section-label">The debate</p>
+ <h2>What each framework actually asks, and who is saying what</h2>
+ <p>Regulators, standards bodies and banks are converging on the same idea from different directions: the agent's authority, not its intelligence, is what must be controlled. Mapped against the five conditions, each covers part of the test. None covers the fifth.</p>
+
+ <!-- VISUAL: regulator map -->
+ <figure class="card tbl" aria-label="Which of the five Bounded Authority Test conditions each framework addresses: NIST SI RMF 2.0 draft, FINRA, UK FCA, MAS, OWASP and bank customer terms. None addresses condition five, unforgeable authority.">
+  <p class="fig-t">Six frameworks, five conditions: nobody covers the signature</p>
+  <div class="table-wrap">
+   <table class="mx rm">
+    <thead><tr><th scope="col">Framework</th><th scope="col">What it asks of agents</th><th scope="col" class="c">1<small>No secret</small></th><th scope="col" class="c">2<small>Bounded</small></th><th scope="col" class="c">3<small>Stoppable</small></th><th scope="col" class="c">4<small>Recorded</small></th><th scope="col" class="c">5<small>Unforgeable</small></th></tr></thead>
+    <tbody>
+     <tr><th scope="row">NIST SI RMF 2.0 draft<small>December 2026</small></th><td>Agents "may be designed" with scope constraints, traceable logging and least-privilege permissions; systems can be deactivated; overrides are tracked.</td><td class="c"><i class="dot p" title="Partly"></i></td><td class="c"><i class="dot p" title="Partly"></i></td><td class="c"><i class="dot p" title="Partly"></i></td><td class="c"><i class="dot p" title="Partly"></i></td><td class="c"><i class="dot o" title="Not found"></i></td></tr>
+     <tr><th scope="row">FINRA<small>2027 oversight report</small></th><td>Keep AI from reaching trading, payment or account modification systems; log agent actions to reconstruct "what happened and why."</td><td class="c"><i class="dot p" title="Partly"></i></td><td class="c"><i class="dot y" title="Addressed"></i></td><td class="c"><i class="dot o" title="Not found"></i></td><td class="c"><i class="dot y" title="Addressed"></i></td><td class="c"><i class="dot o" title="Not found"></i></td></tr>
+     <tr><th scope="row">UK FCA<small>November 2026</small></th><td>Decide whether to accept payments instructed by an AI agent; responsibility stays with the firm and its senior managers.</td><td class="c"><i class="dot o" title="Not found"></i></td><td class="c"><i class="dot p" title="Partly"></i></td><td class="c"><i class="dot o" title="Not found"></i></td><td class="c"><i class="dot o" title="Not found"></i></td><td class="c"><i class="dot o" title="Not found"></i></td></tr>
+     <tr><th scope="row">MAS<small>SAFR, July 2026</small></th><td>Industry safeguards for agents at runtime: policy-bound execution, real-time validation and auditability.</td><td class="c"><i class="dot o" title="Not found"></i></td><td class="c"><i class="dot y" title="Addressed"></i></td><td class="c"><i class="dot o" title="Not found"></i></td><td class="c"><i class="dot y" title="Addressed"></i></td><td class="c"><i class="dot o" title="Not found"></i></td></tr>
+     <tr><th scope="row">OWASP<small>LLM06 and Agentic Top 10</small></th><td>Limit excessive functionality, permissions and autonomy; guard against identity and privilege abuse.</td><td class="c"><i class="dot p" title="Partly"></i></td><td class="c"><i class="dot y" title="Addressed"></i></td><td class="c"><i class="dot o" title="Not found"></i></td><td class="c"><i class="dot o" title="Not found"></i></td><td class="c"><i class="dot o" title="Not found"></i></td></tr>
+     <tr><th scope="row">Bank customer terms<small>Bank of America, Chase, 2026</small></th><td>Do not give AI agents your login credentials.</td><td class="c"><i class="dot y" title="Addressed"></i></td><td class="c"><i class="dot o" title="Not found"></i></td><td class="c"><i class="dot o" title="Not found"></i></td><td class="c"><i class="dot o" title="Not found"></i></td><td class="c"><i class="dot o" title="Not found"></i></td></tr>
+    </tbody>
+   </table>
+  </div>
+  <p class="rm-key"><span><i class="dot y"></i>Addressed</span><span><i class="dot p"></i>Partly or optional</span><span><i class="dot o"></i>Not found in the sections we reviewed</span></p>
+  <figcaption>Our reading of each document's published text on AI agents, December 2026. A blank does not mean a framework opposes a condition, only that we found no requirement for it. Sources in the references.</figcaption>
+ </figure>
+
+ <h3>In their own words</h3>
+ <div class="quotes">
+  <figure class="q"><blockquote>"proving that an agent has the authority to pay on the buyer's behalf"</blockquote><figcaption><b>Christopher Waller</b>, Federal Reserve Governor, on how payment authentication changes, September 2026</figcaption></figure>
+  <figure class="q"><blockquote>"ensuring AI cannot reach trading, payment or account modification systems"</blockquote><figcaption><b>FINRA</b>, 2027 Annual Regulatory Oversight Report, effective practices, December 2026</figcaption></figure>
+  <figure class="q"><blockquote>"whether it is appropriate to accept payments instructed by an AI agent"</blockquote><figcaption><b>UK Financial Conduct Authority</b>, agentic AI guidance for firms, November 2026</figcaption></figure>
+  <figure class="q"><blockquote>"agentic AI systems that can operate autonomously and access tools"</blockquote><figcaption><b>Monetary Authority of Singapore</b>, on its final AI risk management guidelines, October 2026</figcaption></figure>
+  <figure class="q"><blockquote>"you're responsible for activity resulting from that access"</blockquote><figcaption><b>Bank of America</b>, to customers sharing logins with AI agents, as reported by TechCrunch, October 2026</figcaption></figure>
+  <figure class="q"><blockquote>"It is unsafe, unsound, opaque — and a liability quagmire."</blockquote><figcaption><b>Ryan Miller</b>, ABA Banking Journal, on AI assistants using customers' passwords, November 2026</figcaption></figure>
+  <figure class="q"><blockquote>"damaging actions to be performed in response to unexpected, ambiguous or manipulated outputs from an LLM"</blockquote><figcaption><b>OWASP</b>, defining Excessive Agency (LLM06:2025)</figcaption></figure>
+  <figure class="q"><blockquote>"Agentic AI receives little coverage."</blockquote><figcaption><b>Cloud Security Alliance</b>, on the SI RMF 2.0 draft, December 2026</figcaption></figure>
+ </div>
+</section>
+
+<!-- SECTION 9: ACT -->
+<section class="section" id="act">
+ <p class="section-label">What to do</p>
+ <h2>Run the test on your own agent stack</h2>
+ <p>Answer these questions for every agent, pilot or vendor tool that can initiate a payment, approve a transaction, move collateral or change who controls an asset. Any "no" is a finding.</p>
+
+ <!-- VISUAL: self-test -->
+ <figure class="card ag-check" aria-label="Twelve-question self-test for AI agents that can move money">
+  <p class="fig-t">Twelve questions for every agent that can move value</p>
+  <ol class="chk">
+   <li>Do we have a list of every agent that can initiate or approve a movement of value?</li>
+   <li>For each, do we know exactly what authority it holds, who granted it, and when it expires?</li>
+   <li>Does any agent hold a password, API key, session cookie or private key that works without a mandate?</li>
+   <li>Is every agent action checked against limits, counterparties and expiry outside the agent itself?</li>
+   <li>Can an agent pass authority to another agent, and if so, can it only ever pass less?</li>
+   <li>Is a named legal entity accountable for each agent?</li>
+   <li>Can we revoke an agent's authority before its next action, including everything it delegated?</li>
+   <li>Do actions above a threshold need a human or second-system approval?</li>
+   <li>Do we record what agents tried and were refused, not only what they did?</li>
+   <li>Could we prove to an auditor that the agent's record is complete?</li>
+   <li>Which signature algorithm protects each mandate, approval and agent identity?</li>
+   <li>Will those signatures still be approved by NIST after 2035?</li>
+  </ol>
+  <figcaption>Questions 1–2 map to GOVERN 1.6, 7 to MANAGE 2.4, 9–10 to MEASURE 3.3. Questions 11–12 are not in the draft at all.</figcaption>
+ </figure>
+
+ <h3>A 90-day path</h3>
+ <div class="steps">
+  <div class="step"><time>Days 1–30</time><b>Inventory</b><span>Every agent, every credential, every path from an agent to value. Remove shared passwords first.</span></div>
+  <div class="step"><time>Days 31–60</time><b>Bound</b><span>Replace credentials with mandates: scope, limits, counterparties, expiry. Add human approval above thresholds. Start logging refusals.</span></div>
+  <div class="step"><time>Days 61–90</time><b>Harden</b><span>Run a revocation drill. Put post-quantum approvals on the highest-value authority path. File your comments with NIST.</span></div>
+ </div>
+ <p class="takeaway">Start with the inventory. Most institutions find agents with credentials they did not know existed.</p>
+</section>
+
+<!-- CLOSING: ETERNAX -->
+<section class="cta-block" id="eternax">
+ <h2>Where EternaX stands</h2>
+ <p>EternaX Labs builds the post-quantum authority layer for institutional digital assets: hash-based, crypto-agile approval for every action that can move value, wherever that action starts. Our view on agents follows from it. An agent should never hold authority. It should act inside bounds your institution sets, and the authority behind those bounds should be signed with cryptography that survives both quantum computers and AI-accelerated mathematics.</p>
+ <h3>What you can deploy today</h3>
+ <p class="cta-kicker">The Bounded Authority Test, applied to your payment path</p>
+ <p>Whoever or whatever starts a payment, a person, a script or an AI agent, EternaX Vault decides whether it moves:</p>
+ <table class="walk">
+  <tr><th>No standing secret</th><td>Approval keys stay in your own HSMs, MPC or custodians. EternaX never holds keys or funds, and nothing in the flow, an agent included, moves value without approvals from those keys.</td></tr>
+  <tr><th>Bounded</th><td>Every payment must fit your quorum, limits, address book and time locks.</td></tr>
+  <tr><th>Stoppable</th><td>Freeze halts the vault.</td></tr>
+  <tr><th>On the record</th><td>A tamper-evident audit trail of every payment.</td></tr>
+  <tr><th>Cannot be forged</th><td>Approvals use NIST post-quantum signatures: hash-based SLH-DSA (FIPS 205), with ML-DSA only alongside it. There is no ECDSA path to forge, and algorithm changes are governed key rotations.</td></tr>
+ </table>
+ <div class="cta-row">
+  <a class="cta-link" href="mailto:info@eternax.ai?subject=Agent%20authority%20readiness%20review">Request an agent-authority readiness review</a>
+ </div>
+ <p>A readiness review maps every agent and credential path that can move value in your institution, scores it against the Bounded Authority Test, and scopes a <a href="../../pilot.html">30-day pilot</a> that puts post-quantum approvals on the highest-risk path.</p>
+ <h3>Choose where to start</h3>
+ <div class="sol-grid">
+  <a class="sol" href="../../post-quantum-vault.html"><div><b>EternaX Vault</b><br><span>Post-quantum approvals, limits, time locks and freeze for ETH, stablecoins and ERC-20s, signed by your existing HSMs.</span></div><em>Request this solution →</em></a>
+  <a class="sol" href="../../post-quantum-stablecoins-and-tokenization.html"><div><b>Stablecoins &amp; Tokenization</b><br><span>SLH-DSA approval controls for issuance, compliance, permits and custody policy workflows.</span></div><em>Request this solution →</em></a>
+  <a class="sol" href="../../post-quantum-bitcoin-vault.html"><div><b>EternaX Bitcoin Vault</b><br><span>Post-quantum approval for Bitcoin custody on your existing HSM, with no fork.</span></div><em>Request this solution →</em></a>
+ </div>
+ <p class="small">EternaX assists FINRA member firms, G-SIBs, custody providers and tokenization platforms. EternaX does not provide legal advice or certify conformance with NIST frameworks.</p>
+</section>
+
+<!-- KEY TERMS -->
+<section class="section" id="terms">
+ <p class="section-label">Key terms</p>
+ <h2>Glossary</h2>
+ <div class="defs">
+  <div class="card"><b>AI agent</b>An AI system that can plan and take actions toward a goal on someone&#x27;s behalf, such as calling tools, sending messages or initiating payments, rather than only producing text. FINRA describes agents as systems &quot;capable of autonomously performing and completing tasks on behalf of a user.&quot;</div>
+  <div class="card"><b>Agentic payment</b>A payment initiated or completed by an AI agent on behalf of a person or institution, under some form of delegated authority.</div>
+  <div class="card"><b>Mandate</b>A signed instruction that grants an agent authority to act within stated bounds, for example a spending limit, a list of permitted counterparties and an expiry date.</div>
+  <div class="card"><b>Delegated authority</b>Authority one party grants another to act on its behalf. For agents, delegation can chain: a person to an agent, an agent to a sub-agent.</div>
+  <div class="card"><b>Bounded agent authority</b>An agent never holds authority of its own; it acts only inside a signed mandate from an accountable legal entity that can be narrowed but never widened, stopped at once, audited completely, and signed with signatures that survive both quantum computers and AI-accelerated mathematics.</div>
+  <div class="card"><b>Bounded Authority Test</b>Five conditions for any AI agent that can move institutional money: no standing secret, a bounded and accountable mandate, stoppable now, every decision on the record, and authority that cannot be forged. Proposed by EternaX Labs, December 2026.</div>
+  <div class="card"><b>Prompt injection</b>An attack that hides instructions in content an AI agent reads, such as a web page, email, document or memory, so the agent follows the attacker instead of its owner.</div>
+  <div class="card"><b>Know Your Agent (KYA)</b>Industry term for verifying an AI agent&#x27;s identity and the person or entity responsible for it before it is allowed to transact, by analogy with Know Your Customer.</div>
+  <div class="card"><b>SI RMF 2.0</b>NIST&#x27;s Super Intelligence Risk Management Framework 2.0, NIST SP 2400-101, the renamed successor to the AI Risk Management Framework. Initial public draft published 9 December 2026.</div>
+  <div class="card"><b>Trust now, forge later</b>The risk that digital signatures trusted today are forged once quantum computers can break classical public-key cryptography, undermining records and authority that must stay valid for years.</div>
+  <div class="card"><b>SLH-DSA (FIPS 205)</b>NIST&#x27;s stateless hash-based digital signature standard. Its security rests only on hash functions, which makes it the most conservative of NIST&#x27;s post-quantum signature standards.</div>
+ </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+ <p class="section-label">Questions institutions ask</p>
+ <h2>Frequently asked questions</h2>
+ <div class="faq-list">
+ <div class="faq-group">
+ <h3 class="faq-group-title">NIST SI RMF 2.0</h3>
+  <details class="faq-item" id="faq-what-is-nist-si-rmf-2-0"><summary><h3>What is NIST SI RMF 2.0?</h3></summary><div class="faq-answer"><p>SI RMF 2.0 is the Super Intelligence Risk Management Framework, NIST Special Publication 2400-101, the second version of NIST&#x27;s voluntary framework for managing risks from AI systems. NIST published the initial public draft on 9 December 2026. It keeps the four functions of the original AI RMF, GOVERN, MAP, MEASURE and MANAGE, and its 72 Core subcategories, now with short titles.</p></div></details>
+  <details class="faq-item" id="faq-what-does-si-stand-for-in-nist-s-new-framework"><summary><h3>What does SI stand for in NIST&#x27;s new framework?</h3></summary><div class="faq-answer"><p>SI stands for super intelligence. A 29 September 2026 executive order, Inaugurating the Era of Super Intelligence, directed federal agencies to use &quot;super intelligence&quot; in place of &quot;artificial intelligence.&quot; The draft defines an SI system with the same wording previously used for an AI system, so the framework covers the same systems as the AI RMF.</p></div></details>
+  <details class="faq-item" id="faq-what-does-the-si-rmf-2-0-draft-say-about-ai-agents"><summary><h3>What does the SI RMF 2.0 draft say about AI agents?</h3></summary><div class="faq-answer"><p>Very little. The word &quot;agentic&quot; appears twice. Section 3.3 says agentic SI systems &quot;may be designed with clear scope constraints, traceable logging, and comprehensive permission controls (e.g., identity management, least-privilege design).&quot; Appendix B lists generative and agentic SI among areas where additional guidelines may be needed. The draft does not define an agent.</p></div></details>
+  <details class="faq-item" id="faq-do-any-of-the-si-rmf-2-0-core-subcategories-cover-ai-agents"><summary><h3>Do any of the SI RMF 2.0 Core subcategories cover AI agents?</h3></summary><div class="faq-answer"><p>No. None of the 72 Core subcategories mentions agents, tool invocation, delegated authority, non-human identity or multi-agent interaction, as the Cloud Security Alliance also noted. Institutions can still apply GOVERN 1.6, MANAGE 1.1, MEASURE 3.3 and MANAGE 2.4 to agents, as the crosswalk in this article shows.</p></div></details>
+  <details class="faq-item" id="faq-does-the-si-rmf-2-0-draft-mention-cryptography-or-post-quantum-securit"><summary><h3>Does the SI RMF 2.0 draft mention cryptography or post-quantum security?</h3></summary><div class="faq-answer"><p>No. A text search of the draft finds no mention of cryptography, encryption, digital signatures, keys in the security sense, or quantum computing.</p></div></details>
+  <details class="faq-item" id="faq-is-the-nist-si-rmf-mandatory"><summary><h3>Is the NIST SI RMF mandatory?</h3></summary><div class="faq-answer"><p>No. The framework is voluntary. It is widely used as a reference for AI governance, and Foley &amp; Lardner describes it as &quot;fast becoming the benchmark against which regulators, contracting partners, insurers, and litigants measure &#x27;reasonable&#x27; AI governance.&quot;</p></div></details>
+  <details class="faq-item" id="faq-how-do-i-comment-on-the-si-rmf-2-0-draft-and-what-is-the-deadline"><summary><h3>How do I comment on the SI RMF 2.0 draft, and what is the deadline?</h3></summary><div class="faq-answer"><p>Email SIframework@nist.gov with the subject line &quot;Public Comment on SI RMF 2.0 IPD&quot; by 8 February 2027. NIST publishes all comments it receives, so do not include confidential information. NIST holds an informational webinar on 15 December 2026 at 11:30 a.m. EST.</p></div></details>
+  <details class="faq-item" id="faq-what-is-nist-doing-about-ai-agents-outside-the-si-rmf"><summary><h3>What is NIST doing about AI agents outside the SI RMF?</h3></summary><div class="faq-answer"><p>NIST&#x27;s Center for AI Standards and Innovation issued a request for information on securing AI agents in January 2026 and launched an AI Agent Standards Initiative in February 2026. The NCCoE published a concept paper on software and AI agent identity and authorization in February 2026. NIST&#x27;s SP 800-53 control overlays, now called COSIS, include single-agent and multi-agent use cases.</p></div></details>
+ </div>
+ <div class="faq-group">
+ <h3 class="faq-group-title">AI agents and money</h3>
+  <details class="faq-item" id="faq-can-ai-agents-make-payments-today"><summary><h3>Can AI agents make payments today?</h3></summary><div class="faq-answer"><p>Yes, in growing numbers of tests and products. Mastercard Agent Pay and Visa Intelligent Commerce launched in April 2025, Google&#x27;s AP2 in September 2025, and OpenAI and Stripe&#x27;s Agentic Commerce Protocol the same month. Santander and Mastercard completed what they called Europe&#x27;s first live end-to-end payment executed by an AI agent in March 2026, in a controlled environment.</p></div></details>
+  <details class="faq-item" id="faq-what-is-google-s-agent-payments-protocol-ap2"><summary><h3>What is Google&#x27;s Agent Payments Protocol (AP2)?</h3></summary><div class="faq-answer"><p>AP2 is an open protocol, launched by Google in September 2025 with more than 60 organizations, for AI agents to make payments using cryptographically signed mandates. Version 0.2 (April 2026) defines Checkout and Payment Mandates signed with ECDSA. In April 2026 Google donated AP2 to the FIDO Alliance.</p></div></details>
+  <details class="faq-item" id="faq-what-is-mastercard-verifiable-intent"><summary><h3>What is Mastercard Verifiable Intent?</h3></summary><div class="faq-answer"><p>Verifiable Intent is a specification, developed by Mastercard with Google and contributed to the FIDO Alliance, that records a chain of signed statements from the card issuer, the user and the agent about what the user intended an agent to buy. Its current version requires ES256, an ECDSA signature.</p></div></details>
+  <details class="faq-item" id="faq-what-is-visa-s-trusted-agent-protocol"><summary><h3>What is Visa&#x27;s Trusted Agent Protocol?</h3></summary><div class="faq-answer"><p>A framework launched by Visa with Cloudflare in October 2025 that lets merchants verify that a request comes from a trusted AI agent, using HTTP Message Signatures. Its reference implementation signs with Ed25519 or RSA-PSS.</p></div></details>
+  <details class="faq-item" id="faq-what-is-x402"><summary><h3>What is x402?</h3></summary><div class="faq-answer"><p>x402 is an open protocol, launched by Coinbase in 2025 and now governed by the x402 Foundation under the Linux Foundation, that lets AI agents and applications pay for resources over HTTP. On EVM chains its exact payment scheme uses EIP-712 signatures, which are ECDSA over secp256k1.</p></div></details>
+  <details class="faq-item" id="faq-what-is-know-your-agent-kya"><summary><h3>What is Know Your Agent (KYA)?</h3></summary><div class="faq-answer"><p>Know Your Agent is the industry term for verifying an AI agent and the person or entity responsible for it before it can transact, by analogy with Know Your Customer. Examples include Skyfire&#x27;s KYAPay token and Trulioo&#x27;s digital agent passport.</p></div></details>
+  <details class="faq-item" id="faq-should-i-give-an-ai-agent-my-bank-password"><summary><h3>Should I give an AI agent my bank password?</h3></summary><div class="faq-answer"><p>No. Banks including Bank of America have told customers not to share logins with AI agents and warn that the customer may be responsible for resulting activity. A password gives an agent everything you can do, indefinitely. Use services that give agents limited, revocable, signed authority instead.</p></div></details>
+  <details class="faq-item" id="faq-who-is-liable-when-an-ai-agent-makes-an-unauthorized-payment"><summary><h3>Who is liable when an AI agent makes an unauthorized payment?</h3></summary><div class="faq-answer"><p>It depends on the jurisdiction, the account agreement and how the agent was given access. Bank of America and J.P. Morgan have warned that customers who share credentials with agents may bear the losses, and the UK FCA says responsibility for agentic AI remains with the firm and its senior managers. This article is not legal advice.</p></div></details>
+  <details class="faq-item" id="faq-have-ai-agents-lost-money"><summary><h3>Have AI agents lost money?</h3></summary><div class="faq-answer"><p>Yes. Documented cases include Freysa (November 2024, about $47,000), AIXBT (March 2025, about 55 ETH) and the Grok and Bankr wallet incident (May 2026, roughly $150,000 to $200,000 in tokens). In each case the agent was manipulated into using its own authority; no cryptography was broken.</p></div></details>
+  <details class="faq-item" id="faq-what-is-prompt-injection-and-why-does-it-matter-for-payments"><summary><h3>What is prompt injection, and why does it matter for payments?</h3></summary><div class="faq-answer"><p>Prompt injection hides instructions in content an agent reads, such as a web page, email or stored memory, so that the agent acts for the attacker. For an agent that can pay, a successful injection becomes a payment. Research on ElizaOS found that prompt-level defenses offer only limited protection when stored context is corrupted.</p></div></details>
+  <details class="faq-item" id="faq-what-do-regulators-say-about-ai-agents-in-finance"><summary><h3>What do regulators say about AI agents in finance?</h3></summary><div class="faq-answer"><p>FINRA&#x27;s 2027 oversight report lists keeping AI away from trading, payment and account systems among effective practices and asks for agent actions to be logged in enough detail to reconstruct what happened. The FCA asks firms to consider whether to accept payments instructed by an AI agent. MAS&#x27;s final AI risk guidelines (October 2026) cover agentic systems, and Federal Reserve Governor Waller has described authentication shifting to proving an agent&#x27;s authority to pay.</p></div></details>
+ </div>
+ <div class="faq-group">
+ <h3 class="faq-group-title">Bounded authority</h3>
+  <details class="faq-item" id="faq-what-is-bounded-agent-authority"><summary><h3>What is bounded agent authority?</h3></summary><div class="faq-answer"><p>Bounded agent authority means an AI agent never holds authority of its own. It acts only inside a signed mandate from an accountable legal entity that can be narrowed but never widened, stopped at once, audited completely, and signed with signatures that survive both quantum computers and AI-accelerated mathematics.</p></div></details>
+  <details class="faq-item" id="faq-what-is-the-bounded-authority-test"><summary><h3>What is the Bounded Authority Test?</h3></summary><div class="faq-answer"><p>A five-condition test proposed by EternaX Labs for any AI agent that can move institutional money: no standing secret, a bounded and accountable mandate, stoppable now, every decision on the record, and authority that cannot be forged. An agent passes only if all five hold. The fifth condition is the PQAI standard: authority signed so that it survives both quantum computers and AI-accelerated mathematics. The test is free to use with attribution.</p></div></details>
+  <details class="faq-item" id="faq-what-is-an-agent-mandate"><summary><h3>What is an agent mandate?</h3></summary><div class="faq-answer"><p>A mandate is a signed grant of authority that tells an agent what it may do: which actions, up to what limits, with which counterparties, until when. Mandates let an agent act without holding the user&#x27;s credentials. AP2, Verifiable Intent and J.P. Morgan&#x27;s November 2026 Kinexys test all use signed mandates.</p></div></details>
+  <details class="faq-item" id="faq-why-should-delegation-only-narrow-authority"><summary><h3>Why should delegation only narrow authority?</h3></summary><div class="faq-answer"><p>Agents increasingly pass tasks to other agents. If a sub-agent could receive more authority than its parent, one compromised agent could escalate its own power. A rule that each delegation can only narrow scope, limits and time keeps the worst case bounded by the original grant.</p></div></details>
+  <details class="faq-item" id="faq-why-record-refused-actions-and-not-only-completed-ones"><summary><h3>Why record refused actions and not only completed ones?</h3></summary><div class="faq-answer"><p>Refusals show what an agent tried to do. A compromised or manipulated agent typically tries many disallowed actions before one succeeds. A record of successes alone hides that signal and cannot prove to an auditor that nothing is missing.</p></div></details>
+  <details class="faq-item" id="faq-how-fast-should-revoking-an-agent-s-authority-take-effect"><summary><h3>How fast should revoking an agent&#x27;s authority take effect?</h3></summary><div class="faq-answer"><p>Before the agent&#x27;s next action, and for every sub-agent it delegated to. Revocation that waits for a mandate to expire or a session to time out leaves a window an attacker can use.</p></div></details>
+  <details class="faq-item" id="faq-is-least-privilege-enough-for-ai-agents"><summary><h3>Is least privilege enough for AI agents?</h3></summary><div class="faq-answer"><p>It is necessary but not sufficient. Least privilege limits what a credential can do. Bounded authority also removes standing credentials, makes delegation narrow-only, requires immediate revocation, records refusals, and makes the authority itself unforgeable, including by a future quantum computer.</p></div></details>
+ </div>
+ <div class="faq-group">
+ <h3 class="faq-group-title">Quantum and cryptography</h3>
+  <details class="faq-item" id="faq-are-ai-agent-payment-mandates-quantum-safe"><summary><h3>Are AI agent payment mandates quantum-safe?</h3></summary><div class="faq-answer"><p>Not today. AP2 and Verifiable Intent sign with ECDSA, Visa&#x27;s Trusted Agent Protocol reference implementation with Ed25519 or RSA-PSS, and x402 with ECDSA on secp256k1. A large enough quantum computer could forge all of these. Skyfire&#x27;s KYAPay draft permits post-quantum algorithms but requires only ES256.</p></div></details>
+  <details class="faq-item" id="faq-why-does-the-signature-on-a-mandate-matter-more-than-on-a-single-payme"><summary><h3>Why does the signature on a mandate matter more than on a single payment?</h3></summary><div class="faq-answer"><p>A payment signature authorizes one payment. A mandate authorizes many actions over time, and agents act on it automatically. A forged mandate is standing authority over everything it covers until it expires or is revoked.</p></div></details>
+  <details class="faq-item" id="faq-what-does-trust-now-forge-later-mean"><summary><h3>What does trust now, forge later mean?</h3></summary><div class="faq-answer"><p>It is the signature counterpart of harvest now, decrypt later: records and authority signed today with classical algorithms may be forged once quantum computers can break them. The phrase was proposed by Mike Ounsworth on NIST&#x27;s post-quantum forum in July 2025.</p></div></details>
+  <details class="faq-item" id="faq-when-will-nist-stop-allowing-ecdsa-and-ed25519"><summary><h3>When will NIST stop allowing ECDSA and Ed25519?</h3></summary><div class="faq-answer"><p>NIST IR 8547, finalized in October 2026, says NIST will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow it under NIST standards and guidelines after 2035. US Executive Order 14412 and OMB M-26-15 require the government&#x27;s most sensitive systems to adopt post-quantum signatures by 31 December 2031.</p></div></details>
+  <details class="faq-item" id="faq-how-many-qubits-would-it-take-to-break-the-cryptography-agents-use"><summary><h3>How many qubits would it take to break the cryptography agents use?</h3></summary><div class="faq-answer"><p>Estimates have fallen sharply. In May 2025 Craig Gidney estimated RSA-2048 could be factored with fewer than a million noisy qubits. In 2026 researchers including Google Quantum AI estimated that 256-bit elliptic-curve keys could be broken in minutes with fewer than half a million physical qubits. No such machine exists yet, and nobody can reliably date one.</p></div></details>
+  <details class="faq-item" id="faq-which-post-quantum-signature-should-sign-agent-authority"><summary><h3>Which post-quantum signature should sign agent authority?</h3></summary><div class="faq-answer"><p>NIST has standardized ML-DSA (FIPS 204), SLH-DSA (FIPS 205) and, in draft, FN-DSA. EternaX&#x27;s position is that authority over money should be signed with hash-based SLH-DSA by preference, because its security rests only on hash functions and not on structured mathematical problems that AI-accelerated cryptanalysis might target.</p></div></details>
+  <details class="faq-item" id="faq-does-any-regulator-require-post-quantum-signatures-for-ai-agents"><summary><h3>Does any regulator require post-quantum signatures for AI agents?</h3></summary><div class="faq-answer"><p>Not that we found. As of December 2026, none of NIST&#x27;s SI RMF 2.0 draft, FINRA, the UK FCA, MAS or OWASP requires that the authority given to AI agents be signed with post-quantum cryptography, and the live agent-payment standards sign with classical algorithms. NIST&#x27;s own IR 8547 deprecates those algorithms after 2030.</p></div></details>
+  <details class="faq-item" id="faq-what-is-pqai"><summary><h3>What is PQAI?</h3></summary><div class="faq-answer"><p>PQAI, post-quantum and post-AI, is EternaX&#x27;s term for security that holds against both quantum computers and AI-accelerated mathematics. It favors hash-based cryptography and is tested by the Dual-Break Test, described in EternaX&#x27;s PQAI report.</p></div></details>
+ </div>
+ <div class="faq-group">
+ <h3 class="faq-group-title">Putting it into practice</h3>
+  <details class="faq-item" id="faq-how-should-a-bank-or-custodian-start-controlling-ai-agents"><summary><h3>How should a bank or custodian start controlling AI agents?</h3></summary><div class="faq-answer"><p>Start with an inventory of every agent that can initiate or approve a movement of value and the credentials it holds. Remove shared passwords, replace credentials with bounded mandates, add human approval above thresholds, log refusals, run a revocation drill, and put post-quantum approvals on the highest-value authority path.</p></div></details>
+  <details class="faq-item" id="faq-how-does-the-si-rmf-2-0-draft-map-to-agent-controls"><summary><h3>How does the SI RMF 2.0 draft map to agent controls?</h3></summary><div class="faq-answer"><p>GOVERN 1.6 (the SI inventory) can list every agent and the authority it holds; MANAGE 1.1 (authorizing the system) can cover who may grant authority to agents; MEASURE 3.3 (override tracking) can extend to refused and escalated actions; and MANAGE 2.4 (deactivating systems) can require immediate revocation of delegated authority.</p></div></details>
+  <details class="faq-item" id="faq-what-should-the-final-si-rmf-2-0-add-for-ai-agents"><summary><h3>What should the final SI RMF 2.0 add for AI agents?</h3></summary><div class="faq-answer"><p>EternaX suggests five things: define an agent and delegated authority; add a Core subcategory on delegated authority covering scope, delegation, revocation and refusal logging; treat non-human identity as identity; require that authority be signed with algorithms that remain approved under NIST IR 8547; and plan a financial-services agent profile.</p></div></details>
+ </div>
+ <div class="faq-group">
+ <h3 class="faq-group-title">EternaX</h3>
+  <details class="faq-item" id="faq-how-does-eternax-help-institutions-control-ai-agents-that-move-money"><summary><h3>How does EternaX help institutions control AI agents that move money?</h3></summary><div class="faq-answer"><p>EternaX Vault applies the Bounded Authority Test to the payment path, whoever starts the payment: approval keys stay in the institution&#x27;s own HSMs, MPC or custodians, every payment must fit its quorum, limits, address book and time locks, freeze halts the vault, every payment is on a tamper-evident audit trail, and approvals use hash-based SLH-DSA. EternaX offers an agent-authority readiness review and 30-day pilots.</p></div></details>
+  <details class="faq-item" id="faq-does-eternax-hold-keys-or-funds"><summary><h3>Does EternaX hold keys or funds?</h3></summary><div class="faq-answer"><p>No. EternaX never holds keys or funds. Keys stay in the institution&#x27;s own HSMs, MPC or custodians, and EternaX provides the post-quantum approval and policy layer.</p></div></details>
+  <details class="faq-item" id="faq-is-eternax-certifying-nist-si-rmf-conformance"><summary><h3>Is EternaX certifying NIST SI RMF conformance?</h3></summary><div class="faq-answer"><p>No. EternaX does not certify conformance with NIST frameworks. The crosswalk and comments in this article are EternaX&#x27;s proposals for applying the draft to agents, not NIST guidance.</p></div></details>
+ </div>
+ </div>
+ <div class="card ag-cite" id="cite">
+  <h3>Cite this article</h3>
+  <p>Birla, P. (2026, December 15). <i>Agents can now move money. NIST's new framework gives them one sentence.</i> EternaX Labs. https://eternax.ai/blogs/nist-si-rmf-ai-agents-bounded-authority/index.html</p>
+ </div>
+ <div class="share">
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Feternax.ai%2Fblogs%2Fnist-si-rmf-ai-agents-bounded-authority%2Findex.html">Share on LinkedIn</a>
+  <a href="https://x.com/intent/post?text=NIST%27s%20new%20AI%20framework%20gives%20agents%20one%20sentence.%20Agents%20can%20already%20move%20money.%20The%20Bounded%20Authority%20Test%2C%20by%20%40EternaXlabs&amp;url=https%3A%2F%2Feternax.ai%2Fblogs%2Fnist-si-rmf-ai-agents-bounded-authority%2Findex.html">Share on X</a>
+ </div>
+</section>
+
+</div>
+</article>
+
+<section class="refs">
+ <div class="container">
+  <h3>References</h3>
+  <ol>
+   <li>NIST, &quot;Super Intelligence Risk Management Framework (SI RMF 2.0), Initial Public Draft,&quot; NIST SP 2400-101 ipd, 9 December 2026. <a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf">nvlpubs.nist.gov</a></li>
+   <li>NIST, announcement of the SI RMF 2.0 draft and public comment period, December 2026. <a href="https://www.nist.gov/node/1914251">nist.gov</a></li>
+   <li>NIST, &quot;Informational Webinar on Draft Updates to the SI Risk Management Framework,&quot; 15 December 2026. <a href="https://www.nist.gov/news-events/events/2026/12/nist-informational-webinar-draft-updates-si-risk-management-framework-si">nist.gov</a></li>
+   <li>The White House, Executive Order &quot;Inaugurating the Era of Super Intelligence,&quot; 29 September 2026. <a href="https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/">whitehouse.gov</a></li>
+   <li>Cloud Security Alliance AI Safety Initiative, &quot;NIST SI RMF 2.0 Draft: What Changes and How to Comment,&quot; 11 December 2026. <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-nist-si-rmf-2-0-draft-20261211-csa-styled/">labs.cloudsecurityalliance.org</a></li>
+   <li>Peter Z. Stockburger, Foley &amp; Lardner, &quot;From AI to &#x27;SI&#x27;: What NIST&#x27;s Draft Risk Management Framework 2.0 Means for Your AI Governance Program,&quot; 11 December 2026. <a href="https://www.foley.com/insights/publications/2026/12/from-ai-to-si-what-nists-draft-risk-management-framework-2-0-means-for-your-ai-governance-program/">foley.com</a></li>
+   <li>NIST CAISI, &quot;Announcing the AI Agent Standards Initiative,&quot; 17 February 2026; &quot;CAISI Issues Request for Information About Securing AI Agent Systems,&quot; 12 January 2026. <a href="https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure">nist.gov</a></li>
+   <li>NIST NCCoE, &quot;Accelerating the Adoption of Software and Artificial Intelligence Agent Identity and Authorization,&quot; concept paper, 5 February 2026. <a href="https://csrc.nist.gov/pubs/other/2026/02/05/accelerating-the-adoption-of-software-and-ai-agent/ipd">csrc.nist.gov</a></li>
+   <li>NIST, SP 800-53 Control Overlays for Super Intelligence Systems (COSIS), project page. <a href="https://csrc.nist.gov/projects/cosais">csrc.nist.gov</a></li>
+   <li>NIST IR 8547, &quot;Transition to Post-Quantum Cryptography Standards,&quot; final, October 2026. <a href="https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf">nvlpubs.nist.gov</a></li>
+   <li>BCG, &quot;Operationalizing AI Governance: The Advantage in Scaling AI,&quot; press release, 13 November 2026. <a href="https://www.bcg.com/press/13november2026-operationalizing-ai-governance-advantage-scaling-ai">bcg.com</a></li>
+   <li>Google Cloud, &quot;Announcing Agent Payments Protocol (AP2),&quot; September 2025; AP2 specification v0.2. <a href="https://ap2-protocol.org/ap2/specification/">ap2-protocol.org</a></li>
+   <li>Google, &quot;Donating the Agent Payments Protocol to the FIDO Alliance,&quot; 28 April 2026; FIDO Alliance, &quot;FIDO Alliance to develop standards for trusted AI agent interactions,&quot; 28 April 2026. <a href="https://fidoalliance.org/fido-alliance-to-develop-standards-for-trusted-ai-agent-interactions/">fidoalliance.org</a></li>
+   <li>Universal Commerce Protocol, AP2 mandates extension (&quot;AP2 v0.2 requires ECDSA&quot;). <a href="https://ucp.dev/specification/payment/extensions/ap2-mandates/">ucp.dev</a></li>
+   <li>Mastercard, &quot;Mastercard unveils Agent Pay,&quot; 29 April 2025; Verifiable Intent specification. <a href="https://github.com/agent-intent/verifiable-intent">github.com/agent-intent</a></li>
+   <li>Visa, &quot;Visa Intelligent Commerce,&quot; 30 April 2025; &quot;Visa Introduces Trusted Agent Protocol,&quot; 14 October 2025; trusted-agent-protocol reference implementation. <a href="https://github.com/visa/trusted-agent-protocol">github.com/visa</a></li>
+   <li>Cloudflare, &quot;Secure agentic commerce,&quot; 24 October 2025. <a href="https://blog.cloudflare.com/secure-agentic-commerce/">blog.cloudflare.com</a></li>
+   <li>Linux Foundation, operational launch of the x402 Foundation, 14 July 2026; x402 specification. <a href="https://github.com/coinbase/x402/tree/main/specs">github.com/coinbase/x402</a></li>
+   <li>Stripe, &quot;Stripe and OpenAI launch Instant Checkout and the Agentic Commerce Protocol,&quot; 29 September 2025; ACP repository. <a href="https://github.com/agentic-commerce-protocol/agentic-commerce-protocol">github.com</a></li>
+   <li>Skyfire, &quot;KYAPay token,&quot; draft-skyfire-oauth-kyapay-token-04, IETF, 16 November 2026. <a href="https://datatracker.ietf.org/doc/html/draft-skyfire-oauth-kyapay-token-04">datatracker.ietf.org</a></li>
+   <li>Santander, &quot;Santander and Mastercard complete Europe&#x27;s first live end-to-end payment executed by an AI agent,&quot; 2 March 2026. <a href="https://www.santander.com/en/press-room/press-releases/2026/03/santander-and-mastercard-complete-europes-first-live-end-to-end-payment-executed-by-an-ai-agent">santander.com</a></li>
+   <li>J.P. Morgan Payments, Hyundai Card and Kinexys agentic payments test, 18 November 2026. <a href="https://www.jpmorgan.com/payments/newsroom/hyundai-card-kinexys-agentic-payments">jpmorgan.com</a></li>
+   <li>Monetary Authority of Singapore, supervisory expectations on responsible AI adoption, 7 October 2026; &quot;MAS partners industry to develop safeguards for AI agents in finance,&quot; 3 July 2026. <a href="https://www.mas.gov.sg/news/media-releases/2026/mas-sets-out-supervisory-expectations-on-responsible-ai-adoption-by-financial-institutions">mas.gov.sg</a></li>
+   <li>FINRA, 2026 Annual Regulatory Oversight Report, 9 December 2025; 2027 Annual Regulatory Oversight Report, AI section, 7 December 2026. <a href="https://www.finra.org/rules-guidance/guidance/reports/2027-finra-annual-regulatory-oversight-report/ai">finra.org</a></li>
+   <li>UK Financial Conduct Authority, &quot;Agentic AI,&quot; 24 November 2026. <a href="https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai">fca.org.uk</a></li>
+   <li>Christopher J. Waller, speech, Board of Governors of the Federal Reserve System, September 2026. <a href="https://www.federalreserve.gov/newsevents/speech/waller20260928a.htm">federalreserve.gov</a></li>
+   <li>TechCrunch, &quot;Bank of America kindly asks that you don&#x27;t share your banking password with your AI assistant,&quot; 27 October 2026. <a href="https://techcrunch.com/2026/10/27/bank-of-america-kindly-asks-that-you-dont-share-your-banking-password-with-your-AI-assistant/">techcrunch.com</a></li>
+   <li>American Banker, &quot;JPMorgan warns of risks to consumers who rely on AI agents,&quot; 13 October 2026. <a href="https://www.americanbanker.com/news/jpmorgan-warns-of-risks-to-consumers-who-rely-on-ai-agents">americanbanker.com</a></li>
+   <li>Ryan Miller, &quot;Screen scraping must be destroyed,&quot; ABA Banking Journal, 24 November 2026. <a href="https://bankingjournal.aba.com/2026/11/screen-scraping-must-be-destroyed/">bankingjournal.aba.com</a></li>
+   <li>OWASP GenAI Security Project, &quot;OWASP Top 10 for Agentic Applications,&quot; 9 December 2025; &quot;LLM06:2025 Excessive Agency.&quot; <a href="https://genai.owasp.org/llmrisk/llm062025-excessive-agency/">genai.owasp.org</a></li>
+   <li>The Block, &quot;Human player outwits Freysa AI agent in $47,000 crypto challenge,&quot; 29 November 2024. <a href="https://www.theblock.co/post/328747/human-player-outwits-freysa-ai-agent-in-47000-crypto-challenge">theblock.co</a></li>
+   <li>The Block, AIXBT dashboard compromise, 18 March 2025. <a href="https://www.theblock.co/post/346911/">theblock.co</a></li>
+   <li>Patlan, Sheng, Hebbar, Mittal and Viswanath, &quot;Real AI Agents with Fake Memories: Fatal Context Manipulation Attacks on Web3 Agents,&quot; arXiv 2503.16248, 2025. <a href="https://arxiv.org/abs/2503.16248">arxiv.org</a></li>
+   <li>Brave, &quot;Agentic browser security: indirect prompt injection in Perplexity Comet,&quot; 20 August 2025. <a href="https://brave.com/blog/comet-prompt-injection/">brave.com</a></li>
+   <li>Cointelegraph Magazine, Grok and Bankr wallet drain, 13 May 2026; OECD AI Incidents Monitor, 4 May 2026. <a href="https://oecd.ai/en/incidents/2026-05-04-4a73">oecd.ai</a></li>
+   <li>Fortune, reporting OpenAI&#x27;s disclosure of a research model spending from another wallet, 16 October 2026. <a href="https://fortune.com/2026/10/16/rogue-openai-agent-crypto-wallet-funds-task/">fortune.com</a></li>
+   <li>Craig Gidney, &quot;How to factor 2048 bit RSA integers with less than a million noisy qubits,&quot; arXiv 2505.15917, May 2025. <a href="https://arxiv.org/abs/2505.15917">arxiv.org</a></li>
+   <li>Google Quantum AI and co-authors, resource estimates for breaking 256-bit elliptic-curve cryptography, arXiv 2603.28846, 2026. <a href="https://arxiv.org/abs/2603.28846">arxiv.org</a></li>
+   <li>Mike Ounsworth, &quot;Trust-Now-Forge-Later,&quot; NIST pqc-forum, 15 July 2025. <a href="https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/dhVMKBhMy0g">groups.google.com</a></li>
+   <li>NIST, FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA), 13 August 2024. <a href="https://csrc.nist.gov/pubs/fips/205/final">csrc.nist.gov</a></li>
+  </ol>
+ </div>
+</section>
+</main>
+
+
+{% include footer.html %}
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        var menuButton = document.getElementById('mobile-menu-button');
+        var mobileMenu = document.getElementById('mobile-menu');
+        var iconMenu = document.getElementById('icon-menu');
+        var iconClose = document.getElementById('icon-close');
+        function closeMenu() {
+            if (!mobileMenu) return;
+            mobileMenu.classList.add('hidden');
+            if (menuButton) menuButton.setAttribute('aria-expanded', 'false');
+            if (iconMenu) iconMenu.classList.remove('hidden');
+            if (iconClose) iconClose.classList.add('hidden');
+        }
+        function openMenu() {
+            if (!mobileMenu) return;
+            mobileMenu.classList.remove('hidden');
+            if (menuButton) menuButton.setAttribute('aria-expanded', 'true');
+            if (iconMenu) iconMenu.classList.add('hidden');
+            if (iconClose) iconClose.classList.remove('hidden');
+        }
+        if (menuButton && mobileMenu) {
+            menuButton.addEventListener('click', function() {
+                if (mobileMenu.classList.contains('hidden')) openMenu(); else closeMenu();
+            });
+            mobileMenu.querySelectorAll('a').forEach(function(a) { a.addEventListener('click', closeMenu); });
+            document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeMenu(); });
+            window.addEventListener('resize', function() { if (window.innerWidth >= 768) closeMenu(); });
+        }
+        // Open a FAQ answer when its anchor is linked directly.
+        var target = location.hash && document.getElementById(location.hash.slice(1));
+        if (target && target.matches('details.faq-item')) target.open = true;
+    });
+</script>
+</body>
+</html>
