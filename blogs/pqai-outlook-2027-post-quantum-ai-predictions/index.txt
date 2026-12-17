@@ -1,0 +1,388 @@
+# Quantum set the deadline. AI moved it. EternaX PQAI Outlook 2027: five predictions
+
+> Five evidence-backed predictions for 2027 on post-quantum cryptography, AI cryptanalysis and digital assets, each with conviction and what would prove it wrong.
+
+Canonical page: https://eternax.ai/blogs/pqai-outlook-2027-post-quantum-ai-predictions/index.html
+Authors: Paarrthhh Birla, Dariia Porechna and Dr. Chen Feng, EternaX Labs
+Published: 22 December 2026. Figures checked 17 December 2026. Predictions graded on 31 December 2027.
+
+## The 90-second version
+
+- The trigger was AI, not quantum. On 2 December the White House, NSA and CISA said American AI companies "have disclosed discoveries that impact the security of some cryptography currently in use." No algorithm was named, and no paper has been published.
+- The deadlines are already set. Chrome, Edge and Apple stop trusting P-256 certificate-authority keys on 15 March 2027. Cloudflare moved its full post-quantum target from 2029 to 2027. Anthropic and OpenAI moved their own migrations to the first half of 2027.
+- No quantum computer is close. The best demonstration is 96 logical qubits. Published estimates for breaking a 256-bit elliptic curve need about 835 to 1,200, running tens of millions of operations in sequence.
+- Post-quantum standards held. NIST, the UK NCSC, Cloudflare and the AI labs all say the new results do not affect ML-KEM, ML-DSA or SLH-DSA. Hash-based signatures rest on the fewest assumptions, which is why Bitcoin's leading design rests on SHA-256 alone.
+- Custodians are moving faster than blockchains. Coinbase plans to protect 85% of assets by the end of February. Bitcoin developers plan draft proposals by the end of January, with no activation date. The gap between custody-safe and protocol-safe defines 2027.
+
+## The whole story in one chart
+
+Quantum set the deadline. AI moved it. AI-assisted results in 2026: HAWK broken (Jul); AES-128 attacked on 7 of 10 rounds (Jul); SHA-256 on 39 of 64 steps (Oct); a lattice attack, theory only (Nov); flaws disclosed in some cryptography currently in use (Dec).
+Deadlines in 2027: Coinbase 85% of assets (Feb); Chrome, Edge and Apple distrust P-256 CA keys (15 Mar); Anthropic and OpenAI migrations (H1); Cloudflare fully post-quantum by end of 2027, moved from 2029. NIST has promised dates earlier than 2030; the UK NCSC keeps 2031.
+Quantum: a 2025 expert survey rates a code-breaking quantum computer within 10 years 'quite possible (28-49%)' and within 15 years 'likely (51-70%)'. Best demonstration: 96 logical qubits; estimates to break a 256-bit curve: about 835 to 1,200.
+
+## Prediction 1 · Conviction: very high: Deadlines, not a public break, start retiring 256-bit elliptic curves from the roles that anchor trust
+
+Claim: In 2027, P-256 and other 256-bit elliptic curves begin to be removed from certificate authorities, roots of trust and other high-value signing roles because of fixed deadlines, whether or not an attack is ever published.
+
+Evidence:
+- Browsers set the first hard date. "As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA P-256." Microsoft Edge set the same date on 4 December. Apple's root program will block CA certificates with P-256 keys on 15 March 2027 and, from 15 January, bars CAs from using P-256 keys to sign subscriber certificates.
+- The NSA's inventory list flags them. The 2 December advisory tells owners of national security systems to inventory "elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA", and to anchor roots of trust in RSA-3072 or P-384.
+- Infrastructure is moving ahead of the date. Cloudflare will reissue managed certificates on "a chain that uses only P-384 CA keys" by 15 January. Let's Encrypt recommends 384-bit ECDSA certificates by default.
+- NIST is tightening. It "will soon release a revised and more aggressive deprecation timeline" than the one in its October 2026 report, which set deprecation of quantum-vulnerable algorithms after 2030 and removal by 2035.
+
+What would prove us wrong: Chrome, Edge and Apple all postpone their 15 March cutoff beyond 2027, and no other major trust store or government sets a 2027 date for retiring P-256 from a trust role.
+
+## Prediction 2 · Conviction: very high: No quantum computer breaks RSA-2048, P-256 or secp256k1 in 2027
+
+Claim: No credible public demonstration in 2027 shows a quantum computer recovering an RSA-2048 key or a 256-bit elliptic-curve private key.
+
+Evidence:
+- The hardware is far short. Quantinuum reported 48 error-corrected logical qubits in February 2026. A Harvard, QuEra and MIT team showed up to 96 logical qubits active at once in November 2025. Both results rely on postselection, discarding runs where errors were detected.
+- The target keeps getting cheaper, but not that cheap. A March 2026 paper by Babbush, Gidney, Boneh, Drake and others estimates breaking secp256k1 with under 1,200 logical qubits and under 90 million Toffoli gates, "in minutes using fewer than half a million physical qubits." A July 2026 preprint lowers the logical count to 835. Gidney's 2025 estimate for RSA-2048 is under a million physical qubits running for less than a week.
+- The roadmaps say 2029. IBM's Starling, planned for 2029, targets 100 million gates on 200 logical qubits. Quantinuum's Apollo is also planned for 2029.
+- Experts agree. The Global Risk Institute's 2025 survey rates a cryptographically relevant quantum computer within 10 years as "quite possible (28-49%)" and within 15 years as "likely (51-70%)."
+
+What would prove us wrong: A credible, independently checked demonstration in 2027 of a quantum computer recovering an RSA-2048 key or a 256-bit elliptic-curve private key.
+
+## Prediction 3 · Conviction: high: AI stays the main source of surprises in cryptanalysis
+
+Claim: In 2027, AI-assisted cryptanalysis, not quantum hardware, is what moves cryptographic deadlines.
+
+Evidence:
+- Two labs, separately. Anthropic and OpenAI say researchers at each company "separately found weaknesses in some of the cryptography that protects the internet" while testing unreleased models. The weaknesses are "in the underlying mathematics and have always existed."
+- The capability is becoming controlled. From 8 December, Anthropic's usage policy bars using Claude to "develop novel or improved methods to break widely used cryptography deployed in real-world systems." Reuters reported on 6 December, citing two anonymous sources, that the NSA is weighing clearances for AI-industry cryptography staff and a "first look at any significant findings."
+- Open research continued until December. Our co-author Dariia Porechna pushed collision attacks on 39-step SHA-256 below generic search in October, on the open HashSmash board, with every package written by AI coding agents. It is a safety-margin result, not a break: full SHA-256 has 64 steps.
+
+What would prove us wrong: No government, standards body or major browser sets or moves a cryptographic deadline during 2027 citing AI-assisted cryptanalysis, including the December 2026 findings. Or a deadline set during 2027 cites a demonstration on quantum hardware as its reason. New estimates of what a future quantum computer would need do not count as a demonstration.
+
+## Prediction 4 · Conviction: high: Custody moves in weeks, protocols in quarters
+
+Claim: By 31 December 2027, at least one major custodian or exchange completes a published post-quantum or quantum-exposure milestone, while Bitcoin has not activated a post-quantum soft fork.
+
+Evidence:
+- Custodians set weeks. Coinbase says "85% of assets on Coinbase will be resistant to quantum and other known cryptographic attacks by the end of February 2027", with bitcoin around 19 January and 100% by the end of 2027. Its method is single-use addresses whose public keys stay hidden until spent: a mitigation that works today, not a post-quantum signature.
+- Exposure is already falling. Glassnode reported that bitcoin supply with a visible public key "fell by 383K BTC in 3 days", led by Binance and Coinbase. Press reports of Glassnode data put exposed supply at about 6.35 million BTC on 13 December, down from about 7.27 million on 3 December. Glassnode's May 2026 research put it at 6.04 million (30.2%).
+- Protocols set quarters. Bitcoin developers "intend to draft a set of proposals by the end of January 2027." Drafting is the first step; activation needs broad agreement and has no date. Solana targets a post-quantum recovery-key registry on mainnet by March 2027 and post-quantum consensus by the end of 2027. Ethereum's post-quantum signature work, such as EIP-8288, is still a draft.
+
+What would prove us wrong: Bitcoin locks in or activates a post-quantum soft fork on mainnet in 2027. Or no major custodian or exchange completes a published post-quantum or exposure-reduction milestone. By major we mean one of the ten largest exchanges or custodians by assets, or a regulated custodian of similar size.
+
+## Prediction 5 · Conviction: high: NIST's post-quantum standards hold, and hash-based designs win the highest-value keys
+
+Claim: No practical break of ML-KEM, ML-DSA or SLH-DSA appears in 2027, and at least two major networks or custodians formally adopt hash-based or hybrid signatures for their highest-value keys.
+
+Evidence:
+- Every official reviewer says the standards stand. NIST "remains confident in the security of our post-quantum cryptography standards." The UK NCSC left its advice unchanged. Cloudflare: the lattice research "does not impact the security of deployed cryptosystems." The labs: "These findings do not affect NIST's post-quantum standards."
+- The independent review is measured, not complacent. The Cryptography Incident Review Group, 21 cryptographers acting in a personal capacity, says the lattice attack "falls far short of compromising the current NIST standards", and adds: "It is reasonable to expect that the attack will be improved in the near future."
+- The most conservative designs choose hashes. Bitcoin's leading upgrade design uses a scheme "designed so that its security rests only on SHA256." Solana's consensus plan uses hash-based signatures. Ethereum's draft EIP-8288 defines a slot for leanSPHINCS, a hash-based scheme. NIST is adding HQC, a non-lattice backup, with release planned for 2027.
+
+What would prove us wrong: A practical break of ML-KEM, ML-DSA or SLH-DSA at standardized parameters in 2027. Or fewer than two major networks or custodians formally adopt hash-based or hybrid signatures for their highest-value keys. Formally adopt means a published specification accepted for mainnet, or a production deployment. A draft proposal does not count.
+
+## Which assumptions held in 2026
+
+- RSA. Classical and AI-assisted: Theory New factoring proofs, no practical speed-up. Quantum: Broken by Shor Under 1M physical qubits (est.). Status: Deprecated after 2030; NIST promises an earlier timeline.
+- 256-bit elliptic curves. Classical and AI-assisted: Weakened Subexponential attacks in theory; unpublished December finding on "some cryptography". Quantum: Broken by Shor About 835 to 1,200 logical qubits (est.). Status: P-256 CA keys distrusted 15 Mar 2027; NSA flags curves below P-384.
+- BN254. Classical and AI-assisted: Insecure "Including against classical, non-quantum attackers". Quantum: Broken by Shor. Status: Ethereum Foundation: stop relying on it.
+- Structured lattices. Classical and AI-assisted: Pressure HAWK, a non-standard lattice signature, withdrawn. Quantum: Theory Quasi-polynomial attack, "galactic" in scale. Status: NIST, NCSC and labs: standards not affected.
+- Hash-based. Classical and AI-assisted: Holds Reduced-step results only: 39 of 64 steps. Quantum: Holds Grover's speed-up only. Status: Standardized (FIPS 205); fewest assumptions.
+- Symmetric. Classical and AI-assisted: Holds Reduced-round results only: 7 of 10 rounds. Quantum: Holds Grover's speed-up only. Status: No change.
+
+## Ten claims to stop repeating
+
+- "AI broke Bitcoin" or "AI broke RSA." No official source names either. The US statement says the discoveries "do not present an immediate and widespread threat."
+- "secp256k1 is broken." Not named by any official source. Bitcoin developers: "We are not aware of any concrete attacks."
+- "P-256 is officially broken." The public claims are secondhand. Browsers are retiring P-256 CA keys on a deadline, which is not the same thing.
+- "Post-quantum cryptography is compromised." NIST, the NCSC, Cloudflare and both labs say the standards are not affected.
+- "Chrome will block every P-256 certificate." Only certificate-authority keys in publicly trusted chains. Site keys and private networks are not covered.
+- "P-384 is post-quantum." Cloudflare, which is moving to it: "P-384 elliptic curves are not post-quantum." It is a stopgap.
+- "Coinbase is now post-quantum." Coinbase is hiding public keys until coins are spent, a mitigation that works now. Post-quantum signatures still need protocol support.
+- "Ethereum is broken." The Ethereum Foundation: "Ethereum L1 is not at risk." BN254-based apps, rollups and bridges are.
+- "6.9 million BTC are exposed." Out of date. Glassnode's May 2026 figure was 6.04 million, and exposure fell sharply in December.
+- "A quantum computer already broke RSA." The best-known claim factored a 22-bit number on an annealer. RSA-2048 is 2,048 bits.
+
+## The PQAI 2027 Readiness Test (EternaX Labs, December 2026; free to use with attribution)
+
+Score one point for each criterion met today. 7/7 ready, 4-6 exposed, 0-3 act now.
+
+1. Full inventory: Every key and algorithm that can move value is listed, including custody, bridges, oracles and admin keys.
+2. No single point of mathematical failure: No single algorithm family protects the highest-value keys alone.
+3. A hash-based root: The keys that can move everything can be approved with hash-based signatures (SLH-DSA, FIPS 205).
+4. Switch without moving assets: Algorithms can be rotated by governed key change, not by migrating funds to new addresses.
+5. Full-stack coverage: Certificates, wallets, proofs, bridges, consensus, admin keys and custody are all in the plan.
+6. Proven, not only audited: The code that enforces approvals is formally verified.
+7. Watching the research: A named owner tracks new cryptanalysis and can act within days, not quarters.
+
+## How the predictions will be graded on 31 December 2027
+
+- 1. Deadlines retire 256-bit curves from trust roles (conviction: Very high). Right if: At least one of Chrome, Edge or Apple's 15 March P-256 CA cutoffs takes effect, or a major trust store or government sets another 2027 date. Check: Chrome, Edge and Apple root program pages.
+- 2. No quantum break of RSA-2048, P-256 or secp256k1 (conviction: Very high). Right if: No credible, independently checked quantum demonstration recovering such a key. Check: arXiv, IACR ePrint, NIST and NSA statements.
+- 3. AI, not quantum hardware, moves the deadlines (conviction: High). Right if: At least one government, standards body or major browser sets or moves a deadline during 2027 citing AI-assisted cryptanalysis, and none cites a quantum-hardware demonstration. Check: NIST, NSA, NCSC, browser and root-program announcements.
+- 4. Custody moves in weeks, protocols in quarters (conviction: High). Right if: A major custodian or exchange completes a published milestone, and Bitcoin has not activated a post-quantum soft fork. Check: Custodian announcements; Bitcoin Core release notes.
+- 5. Standards hold; hash-based wins top keys (conviction: High). Right if: No practical break of ML-KEM, ML-DSA or SLH-DSA, and at least two major networks or custodians formally adopt hash-based or hybrid signatures for their highest-value keys. Check: NIST, CIRG; network and custodian specifications.
+
+## Frequently asked questions
+
+**What happened to cryptography in December 2026?**
+
+AI labs disclosed weaknesses in some cryptography in use today, found while testing unreleased models. On 2 December the White House, NSA and CISA said the discoveries "impact the security of some cryptography currently in use" but are not an immediate and widespread threat. Browsers, infrastructure providers, blockchains and custodians then set 2027 deadlines. No quantum computer was involved, and no attack has been published.
+
+**What did the NSA say on 2 December 2026?**
+
+The NSA published an advisory titled Immediate Actions to Push Toward Post-Quantum. It told owners of national security systems to accelerate their move to post-quantum cryptography immediately, to inventory algorithms such as elliptic curves other than P-384 or P-521, and to anchor roots of trust in RSA-3072 or P-384. It did not name any algorithm as broken and set no deadline.
+
+**What did Anthropic and OpenAI say about cryptography?**
+
+In a joint statement on 5 December 2026, Anthropic and OpenAI said researchers at each company separately found weaknesses in some of the cryptography that protects the internet. They restricted access, are not publishing methods, reported the findings to the US government, and said the findings do not affect NIST's post-quantum standards and are not an immediate threat to the public.
+
+**Which algorithm did AI break in December 2026?**
+
+No official source has said. The White House statement, the NSA advisory and the labs' joint statement name no algorithm. The New York Times, citing anonymous sources, reported that elliptic-curve cryptography is involved; the labs have not confirmed this. We treat it as reported, not established.
+
+**Is P-256 broken?**
+
+No official source says so. Bruce Schneier wrote on 3 December 2026 that he had heard from a reliable source that P-256 was broken, and said he did not know the details. Separately, Chrome, Edge and Apple will stop trusting P-256 certificate-authority keys on 15 March 2027, a deadline-driven change that does not by itself mean P-256 is broken.
+
+**Why will Chrome stop trusting P-256 certificates?**
+
+On 3 December 2026 Google said Chrome intends to stop trusting certificate-authority keys using ECDSA P-256 from 15 March 2027, as part of accelerating post-quantum migration. The rule covers CA keys in publicly trusted chains, roots and intermediates, not a website's own key, and not privately trusted networks. Edge and Apple set the same date.
+
+**What did NIST say in December 2026?**
+
+On 3 December 2026 NIST said it will soon release a revised and more aggressive deprecation timeline that emphasizes post-quantum deployment, and that it remains confident in the security of its post-quantum standards. Its October 2026 report set deprecation of quantum-vulnerable algorithms after 2030 and removal by 2035.
+
+**Is my crypto safe after the December 2026 AI findings?**
+
+No attack on a deployed system has been published, and US officials said the findings are not an immediate and widespread threat. The risk is highest for keys whose public keys are already visible on a blockchain, for applications built on BN254, and for high-value admin and custody keys. Avoid reusing addresses, and follow your custodian's migration schedule.
+
+**Did AI break Bitcoin?**
+
+No. No official source names Bitcoin's curve, secp256k1, as affected, and Bitcoin developers said on 3 December 2026 that they are not aware of any concrete attacks. They plan to draft post-quantum proposals by the end of January 2027.
+
+**Is secp256k1 broken?**
+
+Not publicly. No official source has named secp256k1. It is the same size as curves that browsers and the NSA are moving away from, which is why Bitcoin and Ethereum developers are accelerating post-quantum plans.
+
+**Should I move my bitcoin?**
+
+If your coins sit on an address whose public key is already visible on the blockchain, such as a reused address, moving them to a fresh address reduces exposure. This is general information, not investment advice. Custodians such as Coinbase are doing this at scale.
+
+**How many bitcoin are exposed to quantum or AI attacks?**
+
+Glassnode's May 2026 research put about 6.04 million BTC, 30.2% of supply, on addresses whose public keys are visible. Press reports of Glassnode data put the figure at about 6.35 million BTC on 13 December 2026, after a sharp fall as exchanges moved coins off reused addresses.
+
+**Is Coinbase post-quantum?**
+
+Not yet in the sense of post-quantum signatures. Coinbase said 85% of assets will be resistant to quantum and other known cryptographic attacks by the end of February 2027, by using single-use addresses whose public keys stay hidden until spent. That is an effective mitigation; post-quantum signatures still need protocol support.
+
+**Will quantum computers break Bitcoin in 2027?**
+
+We predict not, with very high conviction. The best demonstration is 96 logical qubits; published estimates for breaking secp256k1 need about 835 to 1,200 logical qubits running tens of millions of operations. Hardware roadmaps such as IBM's Starling target 2029 with 200 logical qubits.
+
+**When will Bitcoin become post-quantum?**
+
+Not in 2027, in our view. Bitcoin developers intend to draft proposals by the end of January 2027, but a soft fork needs broad agreement and has no activation date. We predict Bitcoin will not activate a post-quantum soft fork in 2027.
+
+**What is SHRINCS?**
+
+SHRINCS is a hash-based signature scheme in a Bitcoin upgrade design posted on Delving Bitcoin on 7 December 2026. The design says it is meant so that its security rests only on SHA-256. Signatures are larger than today's, up to about 5,777 bytes, or 548 bytes on a stateful path.
+
+**Will early bitcoin be frozen?**
+
+Nothing has been decided. Proposals to freeze coins whose keys cannot be migrated, such as BIP-361, have drawn opposition since April 2026. We expect the debate to return with the January 2027 draft proposals.
+
+**Can I protect bitcoin from quantum attacks without a fork?**
+
+Partly. Keeping public keys hidden until coins are spent reduces exposure at rest. Custody designs such as hash-protected vaults with post-quantum approval in the HSM can add protection without changing Bitcoin, though full protection of a spend still needs protocol changes.
+
+**Is Ethereum broken?**
+
+No. On 6 December 2026 the Ethereum Foundation said Ethereum L1 is not at risk and ordinary ETH and tokens need no action. It said BN254, a curve used in zero-knowledge proofs, should be treated as insecure, which affects privacy applications, rollups and bridges that use BN254 proofs.
+
+**What is BN254 and why is it insecure?**
+
+BN254 is a pairing-friendly elliptic curve used in zero-knowledge proofs on Ethereum and other chains. The Ethereum Foundation said on 6 December 2026 that it should now be treated as insecure, including against classical, non-quantum attackers, and advised affected users to withdraw calmly from applications such as Tornado Cash.
+
+**Which crypto apps are affected by BN254?**
+
+According to the Ethereum Foundation, privacy applications such as Tornado Cash, RAILGUN and Privacy Pools, and rollups, bridges and applications using BN254 proofs on any chain. Ethereum's base layer and ordinary wallets are not affected.
+
+**What is Solana's post-quantum plan?**
+
+Solana announced in December 2026 that a post-quantum recovery-key registry targets mainnet by March 2027, with post-quantum consensus using hash-based signatures targeted for the end of 2027. It said no action is needed by users today.
+
+**Why does the full stack matter for post-quantum security?**
+
+Because an asset is only as safe as its weakest layer. The BN254 warning showed Ethereum's base layer was safe while proofs, rollups and bridges were not. Certificates, wallets, consensus, bridges, admin keys and custody each need a plan.
+
+**Can AI break encryption?**
+
+AI has helped find weaknesses: a withdrawn lattice signature candidate (HAWK), faster attacks on reduced-round AES and reduced-step SHA-256, and, in December 2026, unpublished weaknesses in some cryptography in use. No deployed standard has been publicly broken. Full AES and full SHA-256 hold.
+
+**What is AI cryptanalysis?**
+
+AI cryptanalysis is the use of AI models to find or develop attacks on cryptography, from writing attack code to discovering new mathematics. In 2026 it produced more surprises than quantum computing, which produced none.
+
+**What was the HAWK attack?**
+
+In July 2026 Anthropic reported that Claude found an unexploited symmetry in HAWK, a lattice signature candidate in NIST's additional signatures process, cutting estimated HAWK-512 key recovery from 2^150 to 2^108. The HAWK team withdrew it. The attack does not affect ML-DSA or Falcon.
+
+**Did AI break AES?**
+
+No. In July 2026 Anthropic reported a key-recovery attack on 7-round AES-128 that is 200 to 800 times faster than before but needs 2^105 chosen plaintexts, which is impractical. Full AES-128 has 10 rounds and is not broken.
+
+**Is SHA-256 safe?**
+
+Yes. The best public 2026 results reach reduced versions: a collision attack on 39 of SHA-256's 64 steps costs about 2^118, below generic search at about 2^124.8. Full SHA-256 holds, and hash functions keep the widest safety margin of the families attacked in 2026.
+
+**Why did Anthropic ban using Claude for cryptanalysis?**
+
+From 8 December 2026, Anthropic's usage policy bars developing novel or improved methods to break widely used cryptography deployed in real-world systems, or new techniques for the mathematical problems such cryptography relies on. Learning published work, implementing cryptography and designing new schemes remain allowed.
+
+**Is the NSA restricting AI cryptanalysis?**
+
+Reuters reported on 6 December 2026, citing two anonymous sources, that the NSA is weighing measures such as security clearances for AI-industry cryptography staff and a first look at significant findings. Nothing has been announced officially.
+
+**How many qubits are needed to break Bitcoin's cryptography?**
+
+Published 2026 estimates for breaking a 256-bit elliptic curve range from about 835 logical qubits (a July 2026 preprint) to under 1,200 logical qubits and under 90 million Toffoli gates, which Babbush, Gidney and co-authors estimate could run in minutes on fewer than half a million physical qubits.
+
+**What is the largest quantum computer today?**
+
+Measured in error-corrected logical qubits, Quantinuum reported 48 in February 2026, and a Harvard, QuEra and MIT team showed up to 96 active at once in November 2025. Both relied on postselection. Neither ran an algorithm of the depth needed to break cryptography.
+
+**When will a quantum computer break RSA?**
+
+Nobody knows. The Global Risk Institute's 2025 expert survey rates it "quite possible (28-49%)" within 10 years and "likely (51-70%)" within 15 years. Hardware roadmaps target fault-tolerant machines around 2029. We predict no break in 2027.
+
+**Has a quantum computer ever broken RSA?**
+
+No. The best-known claim, from a Chinese team in 2024, factored a 22-bit number on a D-Wave annealer using optimization, not Shor's algorithm. RSA-2048 uses a 2,048-bit modulus.
+
+**What is harvest now, decrypt later?**
+
+Recording encrypted data today in order to decrypt it once a quantum computer or new attack exists. Its signature equivalent, trust now, forge later, means a key trusted today can be forged later if its algorithm falls while the key is still in use.
+
+**Are NIST's post-quantum standards still safe?**
+
+Yes, according to NIST, the UK NCSC, Cloudflare and the AI labs. Anthropic's November 2026 lattice papers describe an attack the Cryptography Incident Review Group called galactic in scale and far short of compromising the NIST standards, while noting it may improve.
+
+**What is the CIRG?**
+
+The Cryptography Incident Review Group is an independent group of 21 cryptographers, acting in a personal capacity, formed in late November 2026 to assess advances in code-breaking research and advise on disclosure. Its first statement assessed Anthropic's lattice papers.
+
+**What is CNSA 2.0 and what happens on 1 January 2027?**
+
+CNSA 2.0 is the NSA's post-quantum algorithm suite for US national security systems. From 1 January 2027, new acquisitions for those systems must be CNSA 2.0 compliant unless otherwise noted.
+
+**What does EO 14412 require?**
+
+Executive Order 14412, signed 22 June 2026, sets federal deadlines for high-value systems to use post-quantum cryptography for key establishment by 31 December 2030 and for signatures by 31 December 2031, orders a NIST post-quantum pilot by 31 December 2027, and directs a proposed acquisition rule requiring contractors to comply.
+
+**Is the UK changing its post-quantum timeline?**
+
+Not as of December 2026. The NCSC said the November lattice research does not threaten ML-KEM or ML-DSA and kept 2031 as its target for high-priority migrations, while US agencies accelerated.
+
+**What is HQC?**
+
+HQC is a code-based key-establishment algorithm NIST selected in March 2025 as a backup to the lattice-based ML-KEM. NIST planned to finalize the standard for release in 2027, giving a non-lattice alternative.
+
+**Are hash-based signatures safer than lattice signatures?**
+
+They rest on fewer assumptions: SLH-DSA's security relies only on hash functions, which held in 2026. Lattices remain the mainstream recommendation and are smaller and faster. Hash-based signatures are the most conservative choice for the few keys that can move everything, not a guarantee.
+
+**Why is Bitcoin's post-quantum design hash-based?**
+
+Because its designers want security that rests only on SHA-256, which Bitcoin already depends on. The December 2026 design proposes SHRINCS, a hash-based scheme, with hybrid P-521 options. It adds no new mathematical assumption.
+
+**What does P-384 have to do with post-quantum?**
+
+P-384 is a larger elliptic curve that browsers and Cloudflare are moving certificate authorities to as an interim step. Cloudflare notes that P-384 elliptic curves are not post-quantum; post-quantum certificates follow later.
+
+**What is PQAI?**
+
+PQAI stands for post-quantum and post-AI: cryptography and its implementations designed to stay secure if large quantum computers arrive and if AI accelerates mathematical discovery. The term is used by crypto media and Ethereum researchers; EternaX publishes the PQAI 2027 Readiness Test to give it a checkable standard.
+
+**What is the PQAI 2027 Readiness Test?**
+
+Seven criteria for any digital-asset stack: a full inventory of keys, no single algorithm family protecting top keys alone, a hash-based root, algorithm changes without moving assets, full-stack coverage, formal verification of the approval code, and an owner tracking new cryptanalysis. Score one point each.
+
+**What should institutions do about post-quantum in 2027?**
+
+Within 30 days, name an owner and run a readiness test. Before 15 March, check certificate chains for P-256 CA keys. By the end of Q1, complete a key inventory including admin keys. By mid-2027, put hash-based or hybrid approval on the highest-value keys and test algorithm rotation.
+
+**What should stablecoin issuers do?**
+
+List every key that can mint, burn, freeze or upgrade, move those roles off single ECDSA keys, and put post-quantum approval in front of them during 2027. These roles can create or destroy money, so they belong at the top of any migration plan.
+
+**What are the 2027 post-quantum predictions?**
+
+Ranked by conviction: deadlines retire 256-bit elliptic curves from trust roles; no quantum computer breaks RSA-2048, P-256 or secp256k1; AI stays the main source of cryptanalytic surprises; custody moves faster than protocols; and NIST's post-quantum standards hold while hash-based designs win the highest-value keys.
+
+**What does EternaX do?**
+
+EternaX Labs builds post-quantum, crypto-agile approval for institutional digital assets, led by hash-based SLH-DSA signatures verified in the institution's own HSMs. Products include EternaX Vault, Vault for Issuers, EternaX Bitcoin Vault, tokenization modules, Post-Quantum Besu and EternaX Chain.
+
+**Does EternaX hold keys or funds?**
+
+No. Approval keys stay in the institution's own HSMs, MPC or custodians, and EternaX never holds keys or funds.
+
+**Will EternaX grade these predictions?**
+
+Yes. We will mark each prediction right or wrong against its published test on 31 December 2027 and publish the result in the EternaX PQAI Outlook 2028.
+
+**How do I request a PQAI exposure review?**
+
+Email info@eternax.ai. A review scores your stack against the PQAI 2027 Readiness Test, maps every key that can move value, and scopes a 30-day pilot on the highest-risk path.
+
+## References
+
+- The White House, NSA, CISA. Statement on encryption, 2 December 2026. https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf
+- NSA. Immediate Actions to Push Toward Post-Quantum, cybersecurity advisory, December 2026. https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF
+- Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle. Joint statement on post-quantum cryptography, 2 December 2026. https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+- Anthropic and OpenAI. Joint statement on recent advances in cryptography, 5 December 2026. https://www.anthropic.com/news/joint-statement-cryptography
+- OpenAI. Joint statement on recent advances in cryptography, 5 December 2026. https://openai.com/index/joint-statement-recent-advances-cryptography/
+- NIST. Statement on implications of recent research for cryptographic security, 3 December 2026. https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security
+- UK NCSC. Statement on recent post-quantum cryptography research, 1 December 2026. https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research
+- NSA. CNSA 2.0 FAQ. https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0__FAQ_v2.2.PDF
+- Executive Order 14412, Securing the Nation Against Advanced Cryptographic Attacks, Federal Register, 25 June 2026. https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks
+- Reuters. US NSA weighs sweeping restrictions on AI cryptography research, 6 December 2026 (syndicated). https://www.yahoo.com/news/politics/articles/us-nsa-weighs-sweeping-restrictions-213901050.html
+- The New York Times, 7 December 2026 (anonymous sources; reported, not confirmed). https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html
+- Google Chrome Security Team. Keeping HTTPS connections safe in Chrome, 3 December 2026, updated 11 December. https://blog.google/security/keeping-https-connections-safe-in-chrome/
+- Microsoft Edge. Post-quantum certificate changes coming to Microsoft Edge, 4 December 2026. https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/
+- Apple Root Certificate Program policy, version 2.1, effective 10 December 2026. https://github.com/apple/apple-root-program/blob/main/policy.md
+- Mozilla. Post-quantum transition, 3 December 2026. https://blog.mozilla.org/en/mozilla/post-quantum-transition/
+- Let's Encrypt. Cryptographic algorithms, 3 December 2026. https://letsencrypt.org/2026/12/03/crypto-algorithms
+- Cloudflare. Post-quantum cryptography is still safe, 1 December 2026. https://blog.cloudflare.com/pq-is-still-safe/
+- Cloudflare. Project Quantum Leap: Cloudflare will be fully post-quantum in 2027, 3 December 2026. https://blog.cloudflare.com/project-quantum-leap/
+- Cloudflare. Ahead of the deadline, 11 December 2026. https://blog.cloudflare.com/pq-your-domain/
+- Anthropic. Discovering cryptographic weaknesses with Claude, 28 July 2026. https://www.anthropic.com/research/discovering-cryptographic-weaknesses
+- NIST. Post-quantum digital signature schemes, additional signatures round (HAWK withdrawn). https://csrc.nist.gov/Projects/pqc-dig-sig/round-3-additional-signatures
+- Cryptography Incident Review Group. Statement 1, 30 November 2026. https://cirg.org/statements/1
+- Anthropic. Lattice papers and Lean formalizations, 30 November 2026. https://github.com/anthropics/formal-math/tree/main/lattices
+- Anthropic. Usage policy, effective 8 December 2026. https://www.anthropic.com/legal/aup
+- Claude changelog. Cyber safeguards: cryptanalysis, December 2026. https://claude.com/changelog/cyber-safeguards-cryptanalysis
+- Bruce Schneier. NSA urging transition to post-quantum cryptography, 3 December 2026 (secondhand remark; unverified). https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html
+- D. Porechna. Pushing collision attacks on 39-step SHA-256 below generic search, EternaX Labs, 21 October 2026. https://eternax.ai/blogs/sha-256-39-step-collisions-below-generic-search/index.html
+- Ethereum Foundation (J. Drake, A. Sanso). BN254 security warning, 6 December 2026. https://blog.ethereum.org/2026/12/06/bn254-security-warning
+- Bitcoin developers (posted by P. Wuille). Joint statement on post-quantum signature prioritization, Delving Bitcoin, 3 December 2026. https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166
+- AntoineP and collaborators. Design for a Bitcoin cryptography upgrade, Delving Bitcoin, 7 December 2026. https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338
+- Coinbase. Product readiness for post-quantum and other cryptography updates, 10 December 2026. https://www.coinbase.com/blog/coinbases-product-readiness-for-post-quantum-and-other-cryptography-updates
+- Glassnode. Measuring Bitcoin's quantum-exposed supply, 20 May 2026. https://research.glassnode.com/measuring-bitcoins-quantum-exposed-supply/
+- Solana. Solana is going post-quantum, December 2026. https://solana.com/news/solana-is-going-post-quantum
+- Solana. Post-quantum update, 14 December 2026. https://solana.com/news/post-quantum-update-december-14
+- EIP-8288: In-mempool signature and proof aggregation (draft). https://eips.ethereum.org/EIPS/eip-8288
+- NIST. NIST selects HQC as fifth algorithm for post-quantum encryption, 11 March 2025. https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption
+- Quantinuum. 48 error-corrected logical qubits, 4 March 2026; arXiv 2602.22211. https://arxiv.org/abs/2602.22211
+- Harvard, QuEra and MIT. Up to 96 logical qubits, Nature 649, November 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12727508
+- R. Babbush, C. Gidney, D. Boneh, J. Drake et al. Resource estimates for breaking secp256k1, arXiv 2603.28846, March 2026. https://arxiv.org/abs/2603.28846
+- Luo et al. Logical-qubit estimate of 835 for 256-bit elliptic curves, arXiv 2607.13816, July 2026. https://arxiv.org/abs/2607.13816
+- Chevignard et al. Eurocrypt 2026, IACR ePrint 2026/280. https://eprint.iacr.org/2026/280
+- C. Gidney. How to factor 2048-bit RSA with less than a million noisy qubits, arXiv 2505.15917, May 2025. https://arxiv.org/abs/2505.15917
+- IBM. Starling fault-tolerant quantum computer roadmap, 10 June 2025. https://newsroom.ibm.com/2025-06-10-IBM-Sets-the-Course-to-Build-Worlds-First-Large-Scale,-Fault-Tolerant-Quantum-Computer-at-New-IBM-Quantum-Data-Center
+- Global Risk Institute. Quantum Threat Timeline Report 2025, published March 2026. https://globalriskinstitute.org/publication/quantum-threat-timeline-report-2025b/
+- ETSI. Wait and see is not an option (M. Mosca), 22 June 2026. https://www.etsi.org/newsroom/news/wait-see-is-not-an-option-q-day-is-here/
+- M. Ounsworth. Trust-Now-Forge-Later, NIST pqc-forum, 15 July 2025. https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/dhVMKBhMy0g
+- TechTarget. Experts slam Chinese research on quantum encryption attack, October 2024. https://www.techtarget.com/searchsecurity/news/366613737/Experts-slam-Chinese-research-on-quantum-encryption-attack
+- Cointelegraph. Bitcoin's race to PQAI, 9 December 2026. https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time
+- Fortune. Cloudflare CEO Matthew Prince on AI and encryption, 3 December 2026. https://fortune.com/2026/12/03/cloudflare-ceo-matthew-prince-ai-encryption-threat/
+- NIST IR 8547, Transition to Post-Quantum Cryptography Standards, October 2026. https://csrc.nist.gov/pubs/ir/8547/final
+- iShares Bitcoin Trust, Form 10-Q, filed 6 November 2026. https://www.sec.gov/Archives/edgar/data/1980994/000143774926035539/ibit20260930_10q.htm
